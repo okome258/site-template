@@ -8610,11 +8610,13 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,komean-sugasawa:10000106,genmai,4299,10.0,True,1,129,4.5,True,こめ庵
 2026-11-29,komean-sugasawa:10000004,genmai,8590,20.0,True,1,425,4.63,True,こめ庵
 2026-11-29,okomeabe:10000360,musen,12980,30.0,True,1,70,4.76,True,阿部ベイコク
+2026-11-29,yutakarice-miyagi:10000017,hakumai,13005,30.0,False,1,3,5.0,True,豊ライスみやぎ
 2026-11-29,maruhi0924:10000001,hakumai,4380,10.0,False,1,2915,4.81,True,お米のまるひ 楽天市場店
 2026-11-29,komean-sugasawa:10000181,musen,10999,25.0,True,1,20,4.5,True,こめ庵
 2026-11-29,komean-sugasawa:10000161,musen,10999,25.0,True,1,1,5.0,True,こめ庵
 2026-11-29,komean-sugasawa:10000159,musen,10999,25.0,True,1,3,3.0,True,こめ庵
 2026-11-29,komean-sugasawa:10000149,hakumai,10999,25.0,True,1,8,4.5,True,こめ庵
+2026-11-29,itamimai:10000006,hakumai,2230,5.0,True,1,51,4.71,True,お米くらぶ
 2026-11-29,komeminori:10000016,hakumai,13400,30.0,True,1,0,0,True,米のみのり屋
 2026-11-29,okomeabe:10000022,hakumai,4480,10.0,True,1,7529,4.56,True,阿部ベイコク
 2026-11-29,komean-sugasawa:10000185,musen,8999,20.0,True,1,9,4.0,True,こめ庵
@@ -8627,6 +8629,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,komean-sugasawa:10000158,musen,11499,25.0,True,1,51,4.76,True,こめ庵
 2026-11-29,auc-nihei-aizu:10000012,genmai,11500,25.0,False,1,975,4.8,True,会津の米蔵 二瓶商店
 2026-11-29,tenma-farm:10000002,hakumai,4660,10.0,True,1,325,4.81,True,天間ファーム 楽天市場店
+2026-11-29,okomeabe:10000291,musen,4680,10.0,True,1,1869,4.61,True,阿部ベイコク
 2026-11-29,auc-inouebeikoku:10000017,genmai,4680,10.0,True,1,53,3.79,True,井上米穀
 2026-11-29,komean-sugasawa:10000125,musen,4699,10.0,True,1,961,4.21,True,こめ庵
 2026-11-29,komean-sugasawa:10000079,hakumai,4699,10.0,True,1,68,4.57,True,こめ庵
@@ -8643,14 +8646,15 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,yamamotoyasuo-saketen:10000009,hakumai,4950,10.0,False,1,101,4.51,True,山本靖雄酒店 楽天市場店
 2026-11-29,kimsho:10000695,hakumai,4980,10.0,True,1,12553,4.47,True,近江の国から木村商店
 2026-11-29,ebisu-murayama:10000003,hakumai,4980,10.0,True,1,3518,4.83,True,丸公楽天市場店
-2026-11-29,kyusyukome:10000128,hakumai,4980,10.0,True,1,2699,4.45,True,九州米大将
+2026-11-29,kyusyukome:10000128,hakumai,4980,10.0,True,1,2700,4.45,True,九州米大将
 2026-11-29,yahagishouten:10000202,hakumai,4980,10.0,True,1,4058,4.59,True,山形のお米とさくらんぼの矢萩商店
-2026-11-29,ajiwainoasa:10000011,hakumai,4980,10.0,True,1,94,4.78,True,お米・菓子の直売所あじわいの朝
 2026-11-29,rs-takeo:10000165,hakumai,4980,10.0,True,1,242,4.56,True,有限会社 佐藤米穀商店楽天市場店
-2026-11-29,rs-takeo:10000120,hakumai,4980,10.0,True,1,235,4.47,True,有限会社 佐藤米穀商店楽天市場店
+2026-11-29,ajiwainoasa:10000011,hakumai,4980,10.0,True,1,94,4.78,True,お米・菓子の直売所あじわいの朝
 2026-11-29,yahagishouten:10000204,hakumai,4980,10.0,False,1,295,4.54,True,山形のお米とさくらんぼの矢萩商店
 2026-11-29,yutakarice-miyagi:10000019,hakumai,4980,10.0,False,1,50,4.34,True,豊ライスみやぎ
 2026-11-29,ebisu-murayama:10000321,hakumai,4980,10.0,True,1,440,4.8,True,丸公楽天市場店
+2026-11-29,rs-takeo:10000120,hakumai,4980,10.0,True,1,235,4.47,True,有限会社 佐藤米穀商店楽天市場店
+2026-11-29,rs-takeo:10000124,hakumai,4980,10.0,True,1,32,4.34,True,有限会社 佐藤米穀商店楽天市場店
 2026-11-29,mizuhonokuni:10001014,genmai,4980,10.0,False,1,763,4.55,True,純米処 瑞穂の国
 2026-11-29,rice-life-eto:10000004,genmai,4980,10.0,False,1,55,4.62,True,お米の専門店 【rice-lifeえとう】
 2026-11-29,komedonya-kaneko:10000058,genmai,4980,10.0,True,1,61,4.49,True,米問屋 金子商店 楽天市場店
@@ -8658,9 +8662,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,marukichi-kayano:10000021,genmai,14980,30.0,True,1,2982,4.66,True,丸吉 茅野商店 北海道
 2026-11-29,auc-inouebeikoku:10000013,hakumai,4990,10.0,False,1,100,4.64,True,井上米穀
 2026-11-29,fuchigami:10000074,hakumai,13480,27.0,True,1,1315,4.58,True,こめたつ
-2026-11-29,komean-sugasawa:10000115,hakumai,4999,10.0,True,1,629,4.47,True,こめ庵
 2026-11-29,komean-sugasawa:10000092,mochi,4999,10.0,True,1,5,5.0,True,こめ庵
-2026-11-29,rice-nemoto:10000017,hakumai,10088,20.0,True,1,0,0,True,お米とせんべい生地の根本商店
 2026-11-29,halloday:10001855,musen,10110,20.0,False,1,9,4.44,True,ハローデイ楽天市場店
 2026-11-29,fuchigami:10000276,hakumai,5080,10.0,True,1,1932,4.67,True,こめたつ
 2026-11-29,fuchigami:10000176,hakumai,13780,27.0,True,1,517,4.74,True,こめたつ
@@ -8676,7 +8678,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,ricetanaka:10000029,musen,5180,10.0,True,1,292,4.91,True,こめた 楽天市場店
 2026-11-29,agripartner:10001231,genmai,5180,10.0,False,1,188,4.68,True,東北の農産特産品アグリパートナー
 2026-11-29,fuchigami:10000028,hakumai,9380,18.0,True,1,15093,4.59,True,こめたつ
-2026-11-29,rakuten24:10907924,musen,2620,5.0,True,1,15,4.0,True,楽天24
 2026-11-29,okomeabe:10000348,mochi,10480,20.0,True,1,10,4.7,True,阿部ベイコク
 2026-11-29,kyusyukome:10000047,musen,5280,10.0,True,1,7728,4.65,True,九州米大将
 2026-11-29,okomeabe:10000034,genmai,5280,10.0,True,1,5948,4.7,True,阿部ベイコク
@@ -8687,7 +8688,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,anzai-rice:10000522,genmai,5280,10.0,True,1,38,4.55,True,まんま屋
 2026-11-29,noukamai:10000008,genmai,5280,10.0,False,1,61,4.85,True,食卓に笑顔をお届け【農家の米】
 2026-11-29,agripartner:10001230,genmai,5280,10.0,False,1,130,4.68,True,東北の農産特産品アグリパートナー
-2026-11-29,agripartner:10001834,genmai,5280,10.0,False,1,154,4.82,True,東北の農産特産品アグリパートナー
 2026-11-29,rice-akita:10000038,mochi,10580,20.0,False,1,108,4.73,True,ライス秋田
 2026-11-29,tenma-farm:10000000,hakumai,2650,5.0,True,1,153,4.73,True,天間ファーム 楽天市場店
 2026-11-29,daisukiaizu:10000872,hakumai,5299,10.0,True,1,186,4.83,True,ごはん大好き 会津米
@@ -8700,6 +8700,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,kyusyukome:10000034,musen,5380,10.0,True,1,3197,4.68,True,九州米大将
 2026-11-29,agripartner:10002303,genmai,5380,10.0,False,1,29,4.86,True,東北の農産特産品アグリパートナー
 2026-11-29,rice-smile:10000163,hakumai,5380,10.0,True,1,102,4.55,True,ライスマイルねっとショップ
+2026-11-29,agripartner:10000035,genmai,5380,10.0,False,1,170,4.69,True,東北の農産特産品アグリパートナー
 2026-11-29,okomeyuki:10000069,genmai,5380,10.0,True,1,97,4.85,True,雪の中のお米屋
 2026-11-29,agripartner:10001728,genmai,5380,10.0,False,1,298,4.77,True,東北の農産特産品アグリパートナー
 2026-11-29,mizuhonokuni:10002048,genmai,5380,10.0,False,1,301,4.53,True,純米処 瑞穂の国
@@ -8713,7 +8714,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,hseason:10000180,musen,5499,10.0,False,1,3561,4.64,True,ハーベストシーズン
 2026-11-29,rice-miyagi:10005708,musen,10990,20.0,False,1,71,4.61,True,ライス宮城
 2026-11-29,kururinokome:10000543,genmai,5498,10.0,True,1,1205,4.51,True,くるりのお米屋
-2026-11-29,mizuhorice:10000034,hakumai,11000,20.0,True,1,0,0,True,お米のみずほ
 2026-11-29,kururinokome:10000507,genmai,5499,10.0,True,1,646,4.46,True,くるりのお米屋
 2026-11-29,yamayoshikome:10000081,mochi,5499,10.0,True,1,3,5.0,True,福島の米屋やまよし
 2026-11-29,rakuten24:11386855,hakumai,2773,5.0,True,1,5,4.8,True,楽天24
@@ -8723,6 +8723,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,rice-miyagi:10005758,musen,5590,10.0,False,1,21,4.62,True,ライス宮城
 2026-11-29,daisukiaizu:10000207,hakumai,5599,10.0,True,1,1724,4.77,True,ごはん大好き 会津米
 2026-11-29,jayamagata:10000041,genmai,5600,10.0,True,1,12,4.58,True,JAやまがた楽天市場店
+2026-11-29,santoyo:10000058,hakumai,5620,10.0,True,1,171,4.62,True,京丹後のお米 三浦豊蔵商店
 2026-11-29,myoko-koide:10000179,genmai,5640,10.0,False,1,4,5.0,True,こしひかりの郷 小出農場
 2026-11-29,kyusyukome:10000059,hakumai,5680,10.0,True,1,227,4.39,True,九州米大将
 2026-11-29,fuchigami:10000359,hakumai,5680,10.0,True,1,1925,4.62,True,こめたつ
@@ -8736,6 +8737,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,fuchigami:10000375,hakumai,5780,10.0,True,1,2353,4.7,True,こめたつ
 2026-11-29,agripartner:10000026,genmai,5780,10.0,False,1,169,4.7,True,東北の農産特産品アグリパートナー
 2026-11-29,dakko:10000283,genmai,5780,10.0,True,1,586,4.64,True,創業90年の米屋ますや
+2026-11-29,hokubei-shop:10000221,hakumai,17400,30.0,True,1,1,5.0,True,ほくべい
 2026-11-29,okomenokakizaki:10000010,genmai,17500,30.0,True,1,933,4.72,True,秋田のお米農家 柿崎屋
 2026-11-29,yokogoshi:10001024,hakumai,5850,10.0,False,1,1564,4.6,True,越後雪国地酒連峰(新潟店)
 2026-11-29,kodawari-komachi:10000009,genmai,5850,10.0,True,2,34,4.79,True,秋田県こだわり農場 楽天市場店
@@ -8745,7 +8747,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,kimsho:10000566,genmai,5890,10.0,True,1,2403,4.54,True,近江の国から木村商店
 2026-11-29,adachi-umai:10000130,hakumai,5898,10.0,True,1,20751,4.57,True,あだちねっと 美米屋
 2026-11-29,hseason:10000780,musen,11860,20.0,False,1,21,4.95,True,ハーベストシーズン
-2026-11-29,rakuten24:11193099,musen,2980,5.0,True,1,12,4.58,True,楽天24
 2026-11-29,santa-gift:10000096,hakumai,2980,5.0,True,1,10,4.3,True,サンタの贈り物
 2026-11-29,rakuten24:11195561,musen,5962,10.0,False,1,39,4.44,True,楽天24
 2026-11-29,kimsho:10000929,hakumai,2980,5.0,True,1,73,4.15,True,近江の国から木村商店
@@ -8756,20 +8757,20 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,kimsho:10000920,genmai,5980,10.0,True,1,892,4.49,True,近江の国から木村商店
 2026-11-29,kimsho:10000144,genmai,5980,10.0,True,1,861,4.55,True,近江の国から木村商店
 2026-11-29,komenouka:10000009,genmai,5980,10.0,True,1,147,4.73,True,農家からの贈り物 楽天市場店
-2026-11-29,komeyakatagiri:10000039,hakumai,11980,20.0,False,1,48,4.79,True,米屋かたぎり
 2026-11-29,beikokukan:10000477,mochi,5990,10.0,True,1,56,4.79,True,無洗米とお米の「米穀館」
 2026-11-29,beikokukan:10000674,mochi,5990,10.0,True,1,8,4.88,True,無洗米とお米の「米穀館」
 2026-11-29,rice-miyagi:10005759,hakumai,3000,5.0,False,1,35,4.83,True,ライス宮城
+2026-11-29,takizawa:10000188,hakumai,3000,5.0,False,1,457,4.79,True,滝沢米穀店
 2026-11-29,yamagatanougei:10000115,genmai,5999,10.0,True,1,25,4.92,True,山形農芸 楽天市場店
 2026-11-29,yamagatanougei:10000016,hakumai,5999,10.0,True,1,13,4.85,True,山形農芸 楽天市場店
 2026-11-29,minatofarm:10000005,hakumai,6030,10.0,True,1,885,4.77,True,水菜土農園
 2026-11-29,kodawari-komachi:10000025,hakumai,6050,10.0,True,2,166,4.94,True,秋田県こだわり農場 楽天市場店
+2026-11-29,akutagawa-foods:10000045,mochi,6048,10.0,True,1,15,5.0,True,里山農家のおいしいお米
 2026-11-29,okomeyuki:10000039,hakumai,6060,10.0,True,1,910,4.86,True,雪の中のお米屋
 2026-11-29,hseason:10000260,musen,6080,10.0,True,1,65293,4.68,True,ハーベストシーズン
 2026-11-29,hseason:10000377,musen,6080,10.0,False,1,5014,4.58,True,ハーベストシーズン
 2026-11-29,hseason:10001188,musen,6080,10.0,True,1,5,4.6,True,ハーベストシーズン
 2026-11-29,kimsho:10001085,hakumai,6080,10.0,True,1,212,4.42,True,近江の国から木村商店
-2026-11-29,myoko-koide:10000192,hakumai,3040,5.0,False,1,23,4.87,True,こしひかりの郷 小出農場
 2026-11-29,hseason:10000777,musen,12260,20.0,False,1,23,4.61,True,ハーベストシーズン
 2026-11-29,hseason:10000142,musen,3080,5.0,True,1,568,4.65,True,ハーベストシーズン
 2026-11-29,rakuten24:10322448,hakumai,3107,5.0,False,1,55,4.07,True,楽天24
@@ -8779,6 +8780,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,auc-yamanoraisu:10000436,hakumai,3180,5.0,True,1,57,4.46,True,ヤマノライス 楽天市場店
 2026-11-29,okomeabe:10000411,genmai,6380,10.0,True,1,74,4.82,True,阿部ベイコク
 2026-11-29,eekome:10000241,genmai,6380,10.0,True,1,623,4.78,True,京の米職人
+2026-11-29,furusato-plan:10000103,hakumai,6400,10.0,True,1,0,0,True,株式会社plan 楽天市場店
 2026-11-29,ajitukami:10000022,genmai,6400,10.0,True,1,151,4.68,True,お米専門店あじつかみ
 2026-11-29,haratafarm:10000020,genmai,6417,10.0,True,1,21,4.76,True,原田佐渡島ファーム 楽天市場店
 2026-11-29,yamatorice:10000184,hakumai,6480,10.0,False,1,4296,4.51,True,ヤマトライス
@@ -8810,19 +8812,17 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,okomenohizenya:10000109,hakumai,6880,10.0,True,1,34,4.85,True,お米のひぜん屋
 2026-11-29,eekome:10000701,genmai,6880,10.0,True,1,855,4.83,True,京の米職人
 2026-11-29,hseason:10000255,musen,3450,5.0,True,1,2026,4.58,True,ハーベストシーズン
+2026-11-29,okomekometouji:10000049,genmai,6910,10.0,True,1,257,4.74,True,お米屋 米杜氏 楽天市場店
 2026-11-29,kodawari-komachi:10000024,hakumai,3460,5.0,True,2,121,4.93,True,秋田県こだわり農場 楽天市場店
 2026-11-29,rakuten24:10907923,hakumai,3476,5.0,True,1,4,4.75,True,楽天24
 2026-11-29,yamagatanougei:10000009,genmai,3480,5.0,True,1,19,4.84,True,山形農芸 楽天市場店
 2026-11-29,rice-akita:10000024,mochi,3480,5.0,True,1,471,4.79,True,ライス秋田
-2026-11-29,komedokoro:10000013,mochi,3480,5.0,True,1,48,4.79,True,米処 稲穂屋
 2026-11-29,yokogoshi:10001026,hakumai,6980,10.0,False,1,622,4.46,True,越後雪国地酒連峰(新潟店)
 2026-11-29,kimsho:10001175,mochi,13980,20.0,True,1,5,4.8,True,近江の国から木村商店
-2026-11-29,kururinokome:10000432,genmai,6996,10.0,True,1,526,4.52,True,くるりのお米屋
 2026-11-29,oga-tama:10000067,genmai,7000,10.0,True,1,6,4.33,True,小川の玉手箱「おがたま」
 2026-11-29,kawabe-nousan:10000130,mochi,20988,30.0,True,1,4,4.25,True,農家新鮮ひろば カワベ
 2026-11-29,rakuten24:10736872,hakumai,3525,5.0,False,1,85,4.2,True,楽天24
 2026-11-29,rakuten24:10978994,hakumai,7050,10.0,True,1,93,3.96,True,楽天24
-2026-11-29,morinoen:10000034,genmai,7090,10.0,True,1,63,4.89,True,森農園産直店
 2026-11-29,kougobeikoku:10000397,hakumai,7126,10.0,True,1,73,4.7,True,お米の向後米穀楽天市場店
 2026-11-29,rakuten24:10736879,hakumai,3587,5.0,True,1,31,4.74,True,楽天24
 2026-11-29,marukichi-kayano:10000022,genmai,7180,10.0,True,1,1509,4.79,True,丸吉 茅野商店 北海道
@@ -8834,20 +8834,25 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,hseason:10000382,musen,3700,5.0,True,1,278,4.53,True,ハーベストシーズン
 2026-11-29,yamatorice:10000040,musen,7480,10.0,False,1,106,4.56,True,ヤマトライス
 2026-11-29,yokogoshi:10000947,hakumai,3750,5.0,False,1,798,4.68,True,越後雪国地酒連峰(新潟店)
-2026-11-29,komeyasyoten:10000049,hakumai,7500,10.0,True,1,19,4.84,True,米屋商店 楽天市場店
+2026-11-29,rakuten24:10907924,musen,3772,5.0,True,1,15,4.0,True,楽天24
 2026-11-29,satounouen:10000047,mochi,15100,20.0,True,1,18,4.94,True,農家直送 佐藤農園
 2026-11-29,toyorice:10000262,genmai,6800,9.0,True,10,13693,4.78,True,金芽米・オンラインショップ
-2026-11-29,yamamotoyasuo-saketen:10000042,mochi,3780,5.0,False,1,491,4.59,True,山本靖雄酒店 楽天市場店
+2026-11-29,yamamotoyasuo-saketen:10000042,mochi,3780,5.0,False,1,492,4.59,True,山本靖雄酒店 楽天市場店
 2026-11-29,ajitukami:10000087,genmai,3800,5.0,True,1,87,4.75,True,お米専門店あじつかみ
+2026-11-29,hokubei-shop:10000039,hakumai,3800,5.0,True,1,3,5.0,True,ほくべい
+2026-11-29,ricey-miyagi:10000042,hakumai,7700,10.0,True,1,27,4.41,True,株式会社ライシー宮城
+2026-11-29,agripartner:10001163,genmai,23200,30.0,False,1,55,4.76,True,東北の農産特産品アグリパートナー
 2026-11-29,toyorice:10000012,genmai,7800,10.0,True,10,12562,4.7,True,金芽米・オンラインショップ
 2026-11-29,toyorice:10000388,musen,7800,10.0,True,1,1445,4.79,True,金芽米・オンラインショップ
 2026-11-29,rakuten24:10736878,hakumai,3943,5.0,True,1,79,4.59,True,楽天24
 2026-11-29,hseason:10000254,musen,1580,2.0,False,1,79,4.59,True,ハーベストシーズン
-2026-11-29,okomeyuki:10000032,hakumai,3960,5.0,True,1,59,4.83,True,雪の中のお米屋
+2026-11-29,myoko-koide:10000217,hakumai,3950,5.0,False,1,4,4.25,True,こしひかりの郷 小出農場
 2026-11-29,myoko-koide:10000008,mochi,3970,5.0,False,1,120,4.76,True,こしひかりの郷 小出農場
+2026-11-29,nitsuma-yuki-nouen:10000013,hakumai,3980,5.0,True,1,349,4.88,True,株式会社新妻有機農園
 2026-11-29,ocomeya3:10001027,hakumai,3980,5.0,True,1,78,4.74,True,越後の米穀商高田屋
 2026-11-29,okome-gensenmai:10000291,mochi,3980,5.0,True,1,2,4.5,True,米 通販 厳選米本舗
 2026-11-29,naire-donya:10000523,hakumai,7980,10.0,True,1,2,4.5,True,MARUCHUU
+2026-11-29,revives01:10000043,hakumai,7980,10.0,False,1,7,4.71,True,ふるさとファーム2021
 2026-11-29,eekome:10000093,genmai,7980,10.0,True,1,603,4.74,True,京の米職人
 2026-11-29,eekome:10000311,genmai,7980,10.0,True,1,563,4.77,True,京の米職人
 2026-11-29,toyorice:10000206,musen,7200,9.0,True,1,4565,4.8,True,金芽米・オンラインショップ
@@ -8864,34 +8869,36 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2026-11-29,ocomeya3:10000123,mochi,8600,10.0,True,1,25,4.64,True,越後の米穀商高田屋
 2026-11-29,komeyakatagiri:10000054,mochi,4300,5.0,False,1,15,4.93,True,米屋かたぎり
 2026-11-29,toyorice:10000001,genmai,4350,5.0,True,10,2428,4.61,True,金芽米・オンラインショップ
-2026-11-29,irankarapte:10000600,genmai,8780,10.0,False,1,4,4.5,True,北海道の美食逸品 イランカラプテ
 2026-11-29,rakuten24:10338519,hakumai,4401,5.0,True,1,44,4.34,True,楽天24
 2026-11-29,marukichi-kayano:10000110,genmai,8880,10.0,True,1,969,4.72,True,丸吉 茅野商店 北海道
-2026-11-29,miyagiokomeshop:10000050,hakumai,3573,4.0,False,1,1,5.0,True,宮城商事
 2026-11-29,serebunakomeya:10002326,hakumai,4520,5.0,False,1,220,4.76,True,吟米本舗
+2026-11-29,kaitakunojo:10000035,mochi,21900,24.0,True,1,40,4.83,True,山本開拓農場
 2026-11-29,okome-nakano:10000064,mochi,4580,5.0,True,1,14,4.64,True,お米の専門店中野商店
 2026-11-29,auc-umaiwa-iwate:10001518,hakumai,4638,5.0,True,1,11,4.45,True,らら・いわて 楽天市場店
 2026-11-29,toyorice:10000018,genmai,9300,10.0,True,10,660,4.71,True,金芽米・オンラインショップ
 2026-11-29,eekome:10000360,genmai,9980,10.0,True,1,2127,4.82,True,京の米職人
 2026-11-29,kyusyukome:10000073,mochi,9980,10.0,True,1,37,4.95,True,九州米大将
-2026-11-29,eekome:10000829,genmai,29980,30.0,True,1,15,4.93,True,京の米職人
 2026-11-29,eekome:10000155,mochi,10044,10.0,True,1,66,4.85,True,京の米職人
 2026-11-29,genki-genmai:10000071,genmai,4600,4.5,False,1,5589,4.76,True,玄米・雑穀米の通販 川島米穀店
 2026-11-29,eekome:10000558,genmai,10380,10.0,True,1,1128,4.83,True,京の米職人
 2026-11-29,eekome:10000634,genmai,10380,10.0,True,1,585,4.84,True,京の米職人
 2026-11-29,eekome:10000445,genmai,10580,10.0,True,1,1090,4.79,True,京の米職人
+2026-11-29,eekome:10000453,genmai,10580,10.0,True,1,620,4.79,True,京の米職人
+2026-11-29,genki-genmai:10000039,genmai,5300,5.0,False,1,625,4.82,True,玄米・雑穀米の通販 川島米穀店
+2026-11-29,komeyasyoten:10000005,hakumai,5500,5.0,True,1,17,5.0,True,米屋商店 楽天市場店
 2026-11-29,kaitakunojo:10000016,mochi,5500,5.0,True,1,80,4.86,True,山本開拓農場
 2026-11-29,genki-genmai:10000006,genmai,17100,15.0,False,1,1793,4.88,True,玄米・雑穀米の通販 川島米穀店
 2026-11-29,eekome:10000138,genmai,4580,4.0,True,1,2024,4.73,True,京の米職人
-2026-11-29,niigata-shop:10004587,mochi,3500,3.0,True,1,1,3.0,True,新潟県公式ショップ 新潟直送計画
+2026-11-29,fusanoeki:10000134,genmai,5788,5.0,False,1,6,4.83,True,通心販売 房の駅
 2026-11-29,genki-genmai:10000005,genmai,10600,9.0,False,1,1899,4.84,True,玄米・雑穀米の通販 川島米穀店
-2026-11-29,uchino-b:10000615,hakumai,4780,4.0,True,1,1,5.0,True,内野米穀
 2026-11-29,hokkarimochi:10000158,mochi,5980,5.0,False,1,1,4.0,True,お米の専門店 穂っかりもち
-2026-11-29,yokogoshi:10001266,mochi,2400,2.0,False,1,6,4.83,True,越後雪国地酒連峰(新潟店)
 2026-11-29,genki-genmai:10000004,genmai,5480,4.5,False,1,11210,4.79,True,玄米・雑穀米の通販 川島米穀店
 2026-11-29,komedokoro:10000011,mochi,2580,2.0,False,1,0,0,True,米処 稲穂屋
+2026-11-29,i-gochisou:10004473,hakumai,6700,5.0,True,1,1,5.0,True,イワタニアイコレクト ごちそうch
 2026-11-29,uonumanoukousha:10000001,hakumai,13800,10.0,True,1,39,4.64,True,魚沼のこしひかり 魚沼農耕舎
-2026-11-29,niigata-shop:10003655,hakumai,14000,10.0,True,1,0,0,True,新潟県公式ショップ 新潟直送計画
-2026-11-29,hoshiprint-syokuhin:10000041,hakumai,3500,2.0,True,1,4,5.0,True,米穀旬菜 天の恵農園
+2026-11-29,gift-tanabe:10000160,hakumai,2840,2.0,True,1,1,5.0,True,真心ギフト工房タナベ楽天市場店
+2026-11-29,hondafarm:10000455,genmai,3580,2.0,True,1,7,4.57,True,ほんだ農場楽天市場店
 2026-11-29,okaman:10000110,hakumai,1880,1.0,True,1,2378,3.65,True,ももたろう印の岡萬 楽天市場店
+2026-11-29,sendai-date-farm:10000004,hakumai,3980,2.0,True,1,2,5.0,True,komete お米ギフト専門店
+2026-11-29,soarshop:10000803,hakumai,2200,1.0,False,1,2,5.0,True,SOAR(そあ)ショップ
 2026-11-29,eekome:10000516,hakumai,2630,1.0,False,1,208,4.8,True,京の米職人
