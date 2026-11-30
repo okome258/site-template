@@ -1197,6 +1197,12 @@ def pages(cfg: dict, data: dict) -> list[dict]:
               "fc_rank": fc_rank, "focus_rank": focus_rank, "fc_focus": fc_focus,
               "max_focus": max((r["hourly"] for r in focus_rank), default=1)}
 
+    # 2026-11-30 検索対策(サイト内リンク): 検索に載せる厚いページ(予想・AI時代・都道府県)は Google に「検出」止まりで
+    # まだ読まれていないので、全ページのフッターからリンクする(業界・業種ページは noindex でもリンクはたどられる)
+    common["hubs"] = ([{"path": "yosoku/", "label": f"{to_year}年の年収・時給予想"}] if fc_rank else []) + \
+        ([{"path": "ai/", "label": "AIに食われにくい仕事・資格"}] if common["occ"] else []) + \
+        ([{"path": "chiiki/", "label": "都道府県別 実質時給ランキング"}] if pref_rank else [])
+
     out = [{"path": "index.html", "template": "index.html",
             "title": f"業界別 実質時給ランキング{latest['year']}｜年収÷労働時間で比べる",
             "context": common}]

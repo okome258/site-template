@@ -56,7 +56,7 @@
 {% if rank["items"] %}
 <ol class="rank-list">
 {% for it in rank["items"] %}
-  <li class="rank-item{% if loop.first %} first{% endif %}">
+  <li class="rank-item{% if loop.first %} first{% endif %}" id="r{{ loop.index }}">
     {% if loop.first %}<p class="pick-say"><img src="{{ page.root }}fukusuke-face.png" alt="" width="28" height="28">いちばん量が多いのはこれチュン</p>{% endif %}
     <div class="rank-top">
       <a class="rank-thumb" href="{{ it.url }}" target="_blank" rel="sponsored noopener">
@@ -93,6 +93,20 @@
 </ol>
 {% else %}
 <p class="card">ただいま集計中です。しばらくしてからご覧ください。</p>
+{% endif %}
+
+{% if bands %}
+<section class="bands" aria-label="寄付額別" style="margin:24px 0">
+  <h2>寄付額別、{{ cat.name }}の量がいちばん多い返礼品</h2>
+  <p class="small">寄付したい金額が決まっているときの目安です。上のランキングから、寄付額の帯ごとに1万円あたりの量がいちばん多いものを抜き出しました。</p>
+  <div style="overflow-x:auto"><table class="board">
+    <thead><tr><th>寄付額</th><th>自治体</th><th class="num">寄付額・量</th><th class="num">1万円あたり</th></tr></thead>
+    <tbody>{% for b in bands %}{% set it = b.item %}
+      <tr><th>{{ b.label }}</th><td><a href="#r{{ b.rank }}">{{ it.town or it.shop }}</a><small style="color:var(--muted)">（{{ b.rank }}位）</small></td><td class="num">{{ it.price | yen }}で{{ "%g" | format(it.qty) }}{{ cat.unit }}</td><td class="num"><b>{{ it.per10k | num(d) }}{{ cat.unit }}</b></td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+  {% set b0 = bands[0] %}<p class="small">{{ b0.label }}の寄付で{{ cat.name }}を選ぶなら、{{ b0.item.town or b0.item.shop }}の返礼品（寄付{{ b0.item.price | yen }}で{{ "%g" | format(b0.item.qty) }}{{ cat.unit }}）がいちばん量が多くなります。{% if b0.item.wakeari %}訳あり品なので、気になる方は商品ページで理由を確認してください。{% endif %}</p>
+</section>
 {% endif %}
 
 {% set rl = data.ranking_links or {} %}

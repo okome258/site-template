@@ -490,6 +490,22 @@ def _by_pref(data: dict, cats: list) -> dict:
 # 検索に載せるのは中身の厚いページだけにする。比較できた返礼品がこの件数未満のカテゴリは noindex・サイトマップ除外
 CAT_INDEX_MIN = 15
 
+# 2026-11-30 検索対策(独自データを厚くする): 「ふるさと納税 米 1万円」のように寄付額で探す人向けに、
+# 寄付額の帯ごとに1万円あたりの量がいちばん多い返礼品を出す。items は量が多い順なので、帯の最初の1件がその帯の1位
+PRICE_BANDS = [(0, 10_000, "1万円以下"), (10_001, 20_000, "1万円超〜2万円"),
+               (20_001, 30_000, "2万円超〜3万円"), (30_001, None, "3万円超")]
+
+
+def _bands(items: list[dict]) -> list[dict]:
+    out = []
+    for lo, hi, label in PRICE_BANDS:
+        for i, it in enumerate(items, 1):
+            if it.get("price", 0) >= lo and (hi is None or it["price"] <= hi):
+                out.append({"label": label, "rank": i, "item": it})
+                break
+    # 帯が1つしかないと表にする意味がない
+    return out if len(out) >= 2 else []
+
 
 def pages(cfg: dict, data: dict) -> list[dict]:
     allc = cfg["categories"]
@@ -535,6 +551,7 @@ def pages(cfg: dict, data: dict) -> list[dict]:
             "description": desc,
             "context": {"cats": cats, "nav": nav, "cat": c, "rank": r, "ym": ym,
                         "pick": _pick(c, r.get("items", []), data, cfg),
+                        "bands": _bands(r.get("items", [])),
                         "cat_changes": [x for x in changes if x["cat"]["id"] == c["id"]][:5], "jsonld": {
                 "@context": "https://schema.org", "@type": "ItemList",
                 "name": f"{c['name']}のふるさと納税 内容量ランキング",
