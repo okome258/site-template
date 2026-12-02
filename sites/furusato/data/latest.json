@@ -171,26 +171,6 @@
      "market_pct": 59
     },
     {
-     "code": "f406023-soeda:10001410",
-     "name": "福岡県産 夢つくし 5kg 配送日時指定不可 30営業日以内に発送 [a0821] 九州米star 【返礼品】添田町 ふるさと納税",
-     "price": 6400,
-     "qty": 5.0,
-     "evidence": "5kg",
-     "per10k": 7.812,
-     "unit_price": 1280,
-     "shop": "福岡県添田町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbefo.ia330273.g00tbefo.ia331627/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff406023-soeda%2Fa0821%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff406023-soeda%2Fi%2F10001410%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "添田町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f406023-soeda/cabinet/14060249/6afa642e7e8e14792054.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 1,
-     "wakeari": false,
-     "vs_median": 1.33,
-     "market_yen": 3700.0,
-     "market_pct": 58
-    },
-    {
      "code": "f092100-ohtawara:10000787",
      "name": "令和8年産 栃木県大田原市産コシヒカリ「富米」 無洗米 10キロ｜米 お米 無洗米 コメ こしひかり 10kg 大田原いそ農園 | お米 こめ 白米 食品 人気 おすすめ 送料無料",
      "price": 13000,
@@ -685,10 +665,30 @@
      "vs_median": 0.89,
      "market_yen": 7400.0,
      "market_pct": 39
+    },
+    {
+     "code": "f062049-sakata:10002452",
+     "name": "無洗米 ひとめぼれ 計10kg 5kg×2袋 令和8年産米 山形県産 ご希望時期頃お届け 精米 白米 米 東北 山形県 酒田市 庄内 産地直送 農家直送",
+     "price": 19000,
+     "qty": 10.0,
+     "evidence": "計10kg",
+     "per10k": 5.263,
+     "unit_price": 1900,
+     "shop": "山形県酒田市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sixao.ia33079a.g00sixao.ia331c77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff062049-sakata%2F8921-30011284%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff062049-sakata%2Fi%2F10002452%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "酒田市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f062049-sakata/cabinet/8921/8921-30011284-01-00.jpg?_ex=240x240",
+     "review_avg": 4.5,
+     "review_count": 2,
+     "wakeari": false,
+     "vs_median": 0.89,
+     "market_yen": 7400.0,
+     "market_pct": 39
     }
    ],
-   "candidates": 164,
-   "ranked": 47,
+   "candidates": 163,
+   "ranked": 46,
    "dropped": {
     "選択式": 94,
     "対象外の商品": 11,
@@ -700,9 +700,9 @@
     "median_unit_price": 1700,
     "min_unit_price": 950,
     "max_unit_price": 3385,
-    "towns": 31
+    "towns": 30
    },
-   "popularity": 2090
+   "popularity": 2089
   },
   "beef": {
    "items": [
@@ -2139,26 +2139,6 @@
      "market_pct": 62
     },
     {
-     "code": "f454010-takanabe:10000577",
-     "name": "＜宮崎県産若鶏4種 総重量8kgセット＞ 鶏肉 もも むね ささみ 手羽元 特産品 宮崎県 高鍋町【冷凍】",
-     "price": 23000,
-     "qty": 8.0,
-     "evidence": "総重量8kg",
-     "per10k": 3.478,
-     "unit_price": 2875,
-     "shop": "宮崎県高鍋町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sj6go.ia33055a.g00sj6go.ia331cf9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff454010-takanabe%2Fdm_25%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff454010-takanabe%2Fi%2F10000577%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "高鍋町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f454010-takanabe/cabinet/dm/c624_dm_01c.jpg?_ex=240x240",
-     "review_avg": 4.25,
-     "review_count": 4,
-     "wakeari": false,
-     "vs_median": 1.91,
-     "market_yen": 12960.0,
-     "market_pct": 56
-    },
-    {
      "code": "f452025-miyakonojo:10007038",
      "name": "宮崎県産若鶏 むね肉＆ささみのヘルシーセット(4kg) - 鶏ムネ肉 ササミ 各1kg×2 鶏肉 セット 真空 業務用 ヘルシー 脂身が少ない部位 鶏ささ身 淡白であっさりとした味わい 送料無料 G3-006【宮崎県都城市】",
      "price": 12000,
@@ -2685,12 +2665,32 @@
      "vs_median": 0.42,
      "market_yen": 1620.0,
      "market_pct": 12
+    },
+    {
+     "code": "f393649-okawa:10000005",
+     "name": "土佐はちきん地鶏 もも肉1kg＋むね肉1kgセット 地鶏 モモ肉 ムネ肉 胸肉 鶏肉 とり肉 とりにく 肉 高知県 大川村 F6R-034",
+     "price": 16000,
+     "qty": 1.0,
+     "evidence": "1kg",
+     "per10k": 0.625,
+     "unit_price": 16000,
+     "shop": "高知県大川村",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6iqo.ia3303ce.g00t6iqo.ia331fe0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff393649-okawa%2F20300-30017488%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff393649-okawa%2Fi%2F10000005%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "大川村",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f393649-okawa/cabinet/f6r-0001-0199/r_f6r_034_1.jpg?_ex=240x240",
+     "review_avg": 4.75,
+     "review_count": 4,
+     "wakeari": false,
+     "vs_median": 0.34,
+     "market_yen": 1620.0,
+     "market_pct": 10
     }
    ],
    "candidates": 165,
-   "ranked": 33,
+   "ranked": 32,
    "dropped": {
-    "対象外の商品": 78,
+    "対象外の商品": 79,
     "選択式": 46,
     "量が複数": 4,
     "量なし": 3,
@@ -2698,12 +2698,12 @@
    },
    "summary": {
     "median_per10k": 1.818,
-    "median_unit_price": 5500,
+    "median_unit_price": 6000,
     "min_unit_price": 2250,
     "max_unit_price": 19000,
-    "towns": 22
+    "towns": 21
    },
-   "popularity": 1516
+   "popularity": 1512
   },
   "scallop": {
    "items": [
@@ -4013,6 +4013,24 @@
   "crab": {
    "items": [
     {
+     "code": "f016098-erimo:10000643",
+     "name": "高評価 訳あり 北海道産 活 オオズワイガニ 姿 2kg 冷蔵 | 蟹 カニ かに 大ズワイ 大ズワイガニ ズワイガニ ズワイ 味噌 カニ味噌 訳アリ 不揃い 規格外 魚介類 魚介 海鮮 海の幸 海産物 生 姿 国産 送料無料 えりも産 北海道 えりも町",
+     "price": 17500,
+     "qty": 2.0,
+     "evidence": "2kg",
+     "per10k": 1.143,
+     "unit_price": 8750,
+     "shop": "北海道えりも町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tdrso.ia330b25.g00tdrso.ia331bdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff016098-erimo%2Fer004-043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff016098-erimo%2Fi%2F10000643%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "えりも町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f016098-erimo/cabinet/er004/er004-043-01rrv2.jpg?_ex=240x240",
+     "review_avg": 4.6,
+     "review_count": 88,
+     "wakeari": true,
+     "vs_median": 2.74
+    },
+    {
      "code": "f052116-katagami:10000219",
      "name": "【2027年3月以降発送】冷蔵 訳あり ズワイガニ 約 3kg 紅ズワイガニ ベニズワイガニ ずわい ズワイ蟹 ずわいがに ずわい蟹 姿 ボイル 蟹 カニ かに かに爪 カニ爪 国産 蟹 不揃い 潟上市 ランキング【安田水産】",
      "price": 27000,
@@ -4561,42 +4579,24 @@
      "review_count": 13,
      "wakeari": false,
      "vs_median": 0.34
-    },
-    {
-     "code": "f312037-kurayoshi:10000234",
-     "name": "【魚倉】タグ付きボイル松葉ガニ（特大950g）冷蔵 カニ ボイル 松葉ガニ タグ付き 新鮮 ボイル ズワイガニ ずわいがに 鮮度抜群 高級 特大 国産 限定価格 限定寄付額 鳥取県 倉吉市",
-     "price": 100000,
-     "qty": 0.95,
-     "evidence": "950g",
-     "per10k": 0.095,
-     "unit_price": 105263,
-     "shop": "鳥取県倉吉市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u24lo.ia330d43.g00u24lo.ia33162a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff312037-kurayoshi%2F60a0090000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff312037-kurayoshi%2Fi%2F10000234%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "倉吉市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f312037-kurayoshi/cabinet/10414456/10420502/10608506/imgrc0080931431.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 0.23
     }
    ],
    "candidates": 131,
-   "ranked": 30,
+   "ranked": 31,
    "dropped": {
-    "選択式": 68,
     "対象外の商品": 14,
+    "選択式": 67,
     "量が複数": 6,
     "量なし": 13
    },
    "summary": {
     "median_per10k": 0.417,
-    "median_unit_price": 25000,
-    "min_unit_price": 9000,
+    "median_unit_price": 24000,
+    "min_unit_price": 8750,
     "max_unit_price": 105263,
-    "towns": 14
+    "towns": 15
    },
-   "popularity": 672
+   "popularity": 760
   },
   "ikura": {
    "items": [
@@ -4826,8 +4826,8 @@
    "ranked": 10,
    "dropped": {
     "選択式": 15,
-    "量が範囲外": 1,
     "対象外の商品": 78,
+    "量が範囲外": 1,
     "量が複数": 3,
     "量なし": 2
    },
@@ -5645,26 +5645,6 @@
      "market_pct": 52
     },
     {
-     "code": "f303615-yuasa:10000354",
-     "name": "【2026年11月下旬頃より発送】完熟 有田みかん 約10kg 厳選 美味しい コク深い 味わい 酸味甘み 濃厚 完熟みかん ミネラル フルーツ 柑橘 果物 果実 温州みかん みかん お取り寄せ お取り寄せフルーツ 産地直送 和歌山県湯浅町 紀州有田産 送料無料",
-     "price": 16000,
-     "qty": 10.0,
-     "evidence": "10kg",
-     "per10k": 6.25,
-     "unit_price": 1600,
-     "shop": "和歌山県湯浅町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00s7ijo.ia33097c.g00s7ijo.ia331e1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff303615-yuasa%2F5605-30005489%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff303615-yuasa%2Fi%2F10000354%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "湯浅町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f303615-yuasa/cabinet/10789896/g7047-s01-240221.jpg?_ex=240x240",
-     "review_avg": 3.74,
-     "review_count": 81,
-     "wakeari": false,
-     "vs_median": 1.33,
-     "market_yen": 8360.0,
-     "market_pct": 52
-    },
-    {
      "code": "f302015-wakayama:10001833",
      "name": "和歌山産 みかん 5kg ［ご自宅用・サイズ不揃い・キズ等あり］［ヤマタ大谷商店］ | みかん 柑橘 蜜柑 和歌山 フルーツ 果物 ふるさと納税 返礼品",
      "price": 8000,
@@ -5925,8 +5905,8 @@
      "market_pct": 6
     }
    ],
-   "candidates": 107,
-   "ranked": 21,
+   "candidates": 106,
+   "ranked": 20,
    "dropped": {
     "選択式": 47,
     "対象外の商品": 25,
@@ -5936,12 +5916,12 @@
    },
    "summary": {
     "median_per10k": 4.706,
-    "median_unit_price": 2125,
+    "median_unit_price": 2200,
     "min_unit_price": 1000,
     "max_unit_price": 14074,
     "towns": 10
    },
-   "popularity": 1329
+   "popularity": 1248
   },
   "apple": {
    "items": [
@@ -6744,8 +6724,8 @@
    "candidates": 88,
    "ranked": 20,
    "dropped": {
-    "選択式": 43,
     "量が複数": 9,
+    "選択式": 43,
     "量が範囲外": 8,
     "量なし": 1,
     "対象外の商品": 7
@@ -9469,8 +9449,8 @@
    "candidates": 97,
    "ranked": 21,
    "dropped": {
-    "選択式": 41,
-    "量なし": 29,
+    "選択式": 40,
+    "量なし": 30,
     "対象外の商品": 4,
     "量が複数": 2
    },
@@ -12479,8 +12459,8 @@
    "candidates": 119,
    "ranked": 11,
    "dropped": {
-    "対象外の商品": 85,
     "選択式": 16,
+    "対象外の商品": 85,
     "量なし": 4,
     "量が複数": 3
    },
@@ -13191,26 +13171,6 @@
      "market_pct": 13
     },
     {
-     "code": "f302040-arida:10000529",
-     "name": "★1月も順次発送★ いちご まりひめ 大粒 約280g×2パック 和歌山 苺 イチゴ 産地直送 濃厚 甘い フルーツ 果物 くだもの 人気 おすすめ 送料無料 国産 和歌山県有田市 （A462-2）",
-     "price": 10000,
-     "qty": 0.56,
-     "evidence": "280g×2",
-     "per10k": 0.56,
-     "unit_price": 17857,
-     "shop": "和歌山県有田市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00s7eqo.ia33014f.g00s7eqo.ia331781/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff302040-arida%2F0462%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff302040-arida%2Fi%2F10000529%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "有田市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f302040-arida/cabinet/05814210/marihime/marihimesamune_280x2.jpg?_ex=240x240",
-     "review_avg": 4.86,
-     "review_count": 7,
-     "wakeari": false,
-     "vs_median": 0.73,
-     "market_yen": 1190.0,
-     "market_pct": 12
-    },
-    {
      "code": "f452084-saito:10001541",
      "name": "苺大野屋「やよいひめ」4パック（約1kg）宮崎県 西都市産 いちご 訳あり ご家庭用 ふぞろい さいと サイト 先行予約 果物 フルーツ＜28-5a＞",
      "price": 22000,
@@ -13399,21 +13359,21 @@
     }
    ],
    "candidates": 105,
-   "ranked": 24,
+   "ranked": 23,
    "dropped": {
-    "量なし": 15,
     "選択式": 37,
-    "対象外の商品": 27,
+    "量なし": 15,
+    "対象外の商品": 28,
     "量が複数": 2
    },
    "summary": {
     "median_per10k": 0.769,
-    "median_unit_price": 14375,
+    "median_unit_price": 13000,
     "min_unit_price": 5750,
     "max_unit_price": 160000,
     "towns": 19
    },
-   "popularity": 878
+   "popularity": 871
   },
   "peach": {
    "items": [
@@ -14409,8 +14369,8 @@
    "candidates": 97,
    "ranked": 22,
    "dropped": {
-    "量なし": 32,
     "対象外の商品": 27,
+    "量なし": 32,
     "選択式": 14,
     "量が複数": 1,
     "量が範囲外": 1
@@ -15191,24 +15151,6 @@
      "vs_median": 1.67
     },
     {
-     "code": "f222232-omaezaki:10000450",
-     "name": "お～いお茶 玄米茶 2L×12本セット［おーいお茶 ペットボトル ケース 箱 伊藤園 静岡］",
-     "price": 12500,
-     "qty": 24.0,
-     "evidence": "2L×12",
-     "per10k": 19.2,
-     "unit_price": 521,
-     "shop": "静岡県御前崎市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tmswo.ia330735.g00tmswo.ia3311cd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff222232-omaezaki%2Fat058%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff222232-omaezaki%2Fi%2F10000450%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "御前崎市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f222232-omaezaki/cabinet/frp_goods/frp001/22034734.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 1.6
-    },
-    {
      "code": "f402061-tagawashi:10001108",
      "name": "お茶 トライアルのおいし〜い緑茶（500ml×48本） お茶 ペットボトル 48本 緑茶 500ml ドリンク 常温 備蓄 保存 福岡県 飲料",
      "price": 14000,
@@ -15728,10 +15670,35 @@
      "review_count": 1,
      "wakeari": false,
      "vs_median": 0.83
+    },
+    {
+     "code": "f215066-shirakawa:10000175",
+     "name": "緑茶 ペットボトル 高級銘茶 白川茶 500ml×24本 / お茶 緑茶 ペットボトル 日本茶 煎茶 国産 飲料 飲み物 飲料水 ペットボトル飲料 箱買い まとめ買い 備蓄 保存 防災 熱中症対策 500ml 24本 岐阜県 白川町 / 白川園本舗[AWAT001]",
+     "price": 14000,
+     "qty": 12.0,
+     "evidence": "500ml×24",
+     "per10k": 8.571,
+     "unit_price": 1167,
+     "shop": "岐阜県白川町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sckjo.ia330232.g00sckjo.ia331cbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff215066-shirakawa%2Fshirakawa61%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff215066-shirakawa%2Fi%2F10000175%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "白川町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f215066-shirakawa/cabinet/item/awat/awat001-n.jpg?_ex=240x240",
+     "review_avg": 4.5,
+     "review_count": 2,
+     "wakeari": false,
+     "vs_median": 0.71,
+     "change": {
+      "price": 12000,
+      "qty": 12.0,
+      "since": "2026-10-10",
+      "changed": "2026-10-17",
+      "per10k_pct": -14
+     }
     }
    ],
-   "candidates": 91,
-   "ranked": 42,
+   "candidates": 90,
+   "ranked": 41,
    "dropped": {
     "選択式": 16,
     "量が範囲外": 16,
@@ -16172,24 +16139,6 @@
      }
     },
     {
-     "code": "f282014-himeji:10000871",
-     "name": "日本酒 大吟醸 隠し酒 非流通 1800ml 名城酒造 地酒 お酒 酒 アルコール 一升瓶 1800 希少 大吟醸酒 生原酒 無濾過生原酒 フルーティー フルーティーな香り 家飲み 兵庫 兵庫県 姫路市",
-     "price": 18000,
-     "qty": 1.8,
-     "evidence": "1800ml",
-     "per10k": 1.0,
-     "unit_price": 10000,
-     "shop": "兵庫県姫路市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tz0ro.ia3302cd.g00tz0ro.ia331255/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff282014-himeji%2F52581018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff282014-himeji%2Fi%2F10000871%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "姫路市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f282014-himeji/cabinet/d_202403/52581018_01_web_s.jpg?_ex=240x240",
-     "review_avg": 4.0,
-     "review_count": 1,
-     "wakeari": false,
-     "vs_median": 1.11
-    },
-    {
      "code": "f302015-wakayama:10001202",
      "name": "紀土 純米大吟醸酒 1.8L | 和歌山市 日本酒 純米大吟醸 紀土 地酒 高級酒 人気 おすすめ お酒 アルコール 一升瓶 ギフト プレゼント お取り寄せ 送料無料 ふるさと納税",
      "price": 18500,
@@ -16303,14 +16252,32 @@
      "review_count": 5,
      "wakeari": false,
      "vs_median": 1.0
+    },
+    {
+     "code": "f393037-tano:10000241",
+     "name": "美丈夫 純米吟醸 純麗たまラベル＆特別純米酒 720ml ×2本 ふるさと納税 日本酒 720ml セット 贈答用 日本酒 一升瓶 お酒 酒 おさけ 0.72リットル 度数 15度 おいしい 地酒 男性 父 誕生日 お祝い ギフト 高知県 高知 16000円 一升 アルコール プレゼント",
+     "price": 16000,
+     "qty": 1.44,
+     "evidence": "720ml×2",
+     "per10k": 0.9,
+     "unit_price": 11111,
+     "shop": "高知県田野町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sajzo.ia330d77.g00sajzo.ia3317ac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff393037-tano%2F00224%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff393037-tano%2Fi%2F10000241%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "田野町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f393037-tano/cabinet/00224_tmb.jpg?_ex=240x240",
+     "review_avg": 5.0,
+     "review_count": 1,
+     "wakeari": false,
+     "vs_median": 1.0
     }
    ],
    "candidates": 168,
-   "ranked": 56,
+   "ranked": 55,
    "dropped": {
     "対象外の商品": 82,
     "量なし": 9,
-    "選択式": 18,
+    "選択式": 19,
     "量が複数": 2,
     "量が範囲外": 1
    },
@@ -16321,7 +16288,7 @@
     "max_unit_price": 76389,
     "towns": 32
    },
-   "popularity": 281
+   "popularity": 280
   },
   "detergent": {
    "items": [
@@ -16689,24 +16656,6 @@
      "vs_median": 0.26
     },
     {
-     "code": "f282286-kato:10000854",
-     "name": "ファーファ ストーリー ドリーミー 洗濯用洗剤 液体 850g 詰め替え用 6個セット / ファーファ 無添加 洗濯洗剤 液体 洗剤 衣類用洗剤 詰め替え 部屋干し お花の香り 赤ちゃんから大人まで 日本製",
-     "price": 20000,
-     "qty": 0.85,
-     "evidence": "850g",
-     "per10k": 0.425,
-     "unit_price": 23529,
-     "shop": "兵庫県加東市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tdzoo.ia330fb0.g00tdzoo.ia331016/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff282286-kato%2F59721277%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff282286-kato%2Fi%2F10000854%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "加東市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f282286-kato/cabinet/product_page/product05/155259047.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 0.22
-    },
-    {
      "code": "f282286-kato:10000681",
      "name": "ファーファ 乾燥機で服が縮むのを防ぐ洗剤 詰め替え用 1500g 6個セット / ファーファ 乾燥機 洗剤 洗濯洗剤 液体 衣類用洗剤 詰め替え ドラム式 自動投入 浴室乾燥機 日本製",
      "price": 37000,
@@ -16816,12 +16765,12 @@
     }
    ],
    "candidates": 75,
-   "ranked": 26,
+   "ranked": 25,
    "dropped": {
     "選択式": 18,
     "量なし": 11,
     "対象外の商品": 19,
-    "量が複数": 1
+    "量が複数": 2
    },
    "summary": {
     "median_per10k": 1.897,
@@ -17214,5 +17163,5 @@
    }
   }
  },
- "fetched_at": "2026-12-03T00:13+09:00"
+ "fetched_at": "2026-12-03T01:30+09:00"
 }
