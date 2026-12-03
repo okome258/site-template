@@ -6421,26 +6421,6 @@
      "market_pct": 18
     },
     {
-     "code": "f062090-nagai:10001019",
-     "name": "【2026年発送】蜜入りだけ厳選！蜜入サンふじりんご3kg_H126(R8)",
-     "price": 15000,
-     "qty": 3.0,
-     "evidence": "3kg",
-     "per10k": 2.0,
-     "unit_price": 5000,
-     "shop": "山形県長井市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00spz7o.ia330c6d.g00spz7o.ia331212/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff062090-nagai%2F10001019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff062090-nagai%2Fi%2F10001019%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "長井市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f062090-nagai/cabinet/seika/ringo/h126-1.jpg?_ex=240x240",
-     "review_avg": 4.1,
-     "review_count": 41,
-     "wakeari": false,
-     "vs_median": 0.48,
-     "market_yen": 2160.0,
-     "market_pct": 14
-    },
-    {
      "code": "f022012-aomori:10000220",
      "name": "【りんご品評会最高賞】上位1%の最高級/贈答用 糖度14度以上保証「サンふじ」3kg りんご_ りんご リンゴ 林檎 サンふじ 贈答用 高級 特選 果物 フルーツ 青森県産 美味しい 人気 ギフト 送料無料 【配送不可地域：離島】【1085322】",
      "price": 20000,
@@ -6501,8 +6481,8 @@
      "market_pct": 9
     }
    ],
-   "candidates": 98,
-   "ranked": 22,
+   "candidates": 97,
+   "ranked": 21,
    "dropped": {
     "選択式": 57,
     "量が複数": 4,
@@ -6511,12 +6491,12 @@
    },
    "summary": {
     "median_per10k": 4.167,
-    "median_unit_price": 2667,
+    "median_unit_price": 2400,
     "min_unit_price": 1600,
     "max_unit_price": 8000,
     "towns": 12
    },
-   "popularity": 877
+   "popularity": 836
   },
   "toilet": {
    "items": [
@@ -11116,8 +11096,8 @@
    "candidates": 80,
    "ranked": 13,
    "dropped": {
-    "選択式": 23,
     "対象外の商品": 24,
+    "選択式": 23,
     "量なし": 18,
     "量が範囲外": 1,
     "量が複数": 1
@@ -16005,13 +15985,13 @@
      }
     }
    ],
-   "candidates": 89,
+   "candidates": 88,
    "ranked": 41,
    "dropped": {
     "量が範囲外": 18,
     "選択式": 16,
     "量なし": 5,
-    "対象外の商品": 9
+    "対象外の商品": 8
    },
    "summary": {
     "median_per10k": 12.0,
@@ -16295,6 +16275,24 @@
      "vs_median": 1.33
     },
     {
+     "code": "f342076-fukuyama:10000214",
+     "name": "福山城築城四百年記念酒『天寶一 福山。』 特別純米酒 (1.8L) おすすめ 人気 一升瓶 広島の酒 食中酒 冷酒 熱燗 ぬる燗 プレゼント 日本酒 酒 純米酒 アルコール 贈り物 ギフト 贈答 城 福山城 蔵元 天寶一 広島県福山市/株式会社酒商山田[BAFR006]",
+     "price": 15000,
+     "qty": 1.8,
+     "evidence": "1.8L",
+     "per10k": 1.2,
+     "unit_price": 8333,
+     "shop": "広島県福山市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sx0oo.ia330cd1.g00sx0oo.ia33159f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff342076-fukuyama%2Ffu39011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff342076-fukuyama%2Fi%2F10000214%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "福山市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f342076-fukuyama/cabinet/item/bafr/bafr006.jpg?_ex=240x240",
+     "review_avg": 5.0,
+     "review_count": 1,
+     "wakeari": false,
+     "vs_median": 1.33
+    },
+    {
      "code": "f152269-minamiuonuma:10005021",
      "name": "八海山の上質な食中酒セット(1800ml×6本)【八海山 一升瓶 6本 セット 日本酒 1800ml 新潟 地酒 厳選 晩酌 熱燗 お酒 酒 さけ お中元 お歳暮 贈答】",
      "price": 91000,
@@ -16559,28 +16557,10 @@
      "review_count": 1,
      "wakeari": false,
      "vs_median": 1.0
-    },
-    {
-     "code": "f152269-minamiuonuma:10002783",
-     "name": "越後の名酒「八海山」純米大吟醸【一升瓶1800ml】【八海山 純米大吟醸 一升瓶 1本 日本酒 1800ml 新潟 地酒 厳選 晩酌 熱燗 お酒 酒 さけ お中元 お歳暮 贈答】",
-     "price": 21000,
-     "qty": 1.8,
-     "evidence": "1800ml",
-     "per10k": 0.857,
-     "unit_price": 11667,
-     "shop": "新潟県南魚沼市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tobvo.ia330389.g00tobvo.ia331b7c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff152269-minamiuonuma%2Fcn288-r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff152269-minamiuonuma%2Fi%2F10002783%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "南魚沼市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f152269-minamiuonuma/cabinet/frp_goods/frp015/8692064.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 1,
-     "wakeari": false,
-     "vs_median": 0.95
     }
    ],
-   "candidates": 165,
-   "ranked": 54,
+   "candidates": 167,
+   "ranked": 56,
    "dropped": {
     "対象外の商品": 82,
     "選択式": 19,
@@ -16593,9 +16573,9 @@
     "median_unit_price": 11111,
     "min_unit_price": 2500,
     "max_unit_price": 76389,
-    "towns": 29
+    "towns": 30
    },
-   "popularity": 277
+   "popularity": 279
   },
   "detergent": {
    "items": [
@@ -16615,7 +16595,7 @@
      "review_avg": 4.0,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 6.25
+     "vs_median": 5.37
     },
     {
      "code": "f141305-kawasaki:10001163",
@@ -16633,7 +16613,7 @@
      "review_avg": 4.59,
      "review_count": 32,
      "wakeari": false,
-     "vs_median": 2.25
+     "vs_median": 1.93
     },
     {
      "code": "f141305-kawasaki:10001164",
@@ -16651,7 +16631,7 @@
      "review_avg": 4.83,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 2.14
+     "vs_median": 1.84
     },
     {
      "code": "f141305-kawasaki:10001827",
@@ -16669,7 +16649,7 @@
      "review_avg": 4.75,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 2.12
+     "vs_median": 1.83
     },
     {
      "code": "f100005-gunma:10000244",
@@ -16687,7 +16667,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.7
+     "vs_median": 1.46
     },
     {
      "code": "f302015-wakayama:10004002",
@@ -16705,7 +16685,7 @@
      "review_avg": 5.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 1.55
+     "vs_median": 1.33
     },
     {
      "code": "f302015-wakayama:10002488",
@@ -16723,7 +16703,7 @@
      "review_avg": 4.82,
      "review_count": 44,
      "wakeari": false,
-     "vs_median": 1.5
+     "vs_median": 1.29
     },
     {
      "code": "f302015-wakayama:10004003",
@@ -16741,7 +16721,7 @@
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": false,
-     "vs_median": 1.45
+     "vs_median": 1.25
     },
     {
      "code": "f302015-wakayama:10002489",
@@ -16759,7 +16739,7 @@
      "review_avg": 4.88,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 1.4
+     "vs_median": 1.2
     },
     {
      "code": "f141305-kawasaki:10000890",
@@ -16777,7 +16757,7 @@
      "review_avg": 4.7,
      "review_count": 30,
      "wakeari": false,
-     "vs_median": 1.38
+     "vs_median": 1.18
     },
     {
      "code": "f082082-ryugasaki:10000930",
@@ -16795,7 +16775,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.21,
+     "vs_median": 1.04,
      "change": {
       "price": 48000,
       "qty": 12.0,
@@ -16820,7 +16800,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.16
+     "vs_median": 1.0
     },
     {
      "code": "f302015-wakayama:10003992",
@@ -16838,7 +16818,7 @@
      "review_avg": 5.0,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 1.16
+     "vs_median": 1.0
     },
     {
      "code": "f292010-nara:10000998",
@@ -16856,7 +16836,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.0
+     "vs_median": 0.86
     },
     {
      "code": "f102024-takasaki:10000228",
@@ -16874,7 +16854,7 @@
      "review_avg": 4.4,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 0.95,
+     "vs_median": 0.82,
      "change": {
       "price": 28000,
       "qty": 5.88,
@@ -16899,7 +16879,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.95,
+     "vs_median": 0.82,
      "change": {
       "price": 28000,
       "qty": 5.88,
@@ -16924,7 +16904,7 @@
      "review_avg": 4.77,
      "review_count": 13,
      "wakeari": false,
-     "vs_median": 0.5
+     "vs_median": 0.43
     },
     {
      "code": "f282286-kato:10000680",
@@ -16942,7 +16922,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.39
+     "vs_median": 0.34
     },
     {
      "code": "f282286-kato:10000842",
@@ -16960,7 +16940,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.39
+     "vs_median": 0.33
     },
     {
      "code": "f282286-kato:10000224",
@@ -16978,7 +16958,7 @@
      "review_avg": 5.0,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 0.33
+     "vs_median": 0.29
     },
     {
      "code": "f282286-kato:10000678",
@@ -16996,7 +16976,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.25
+     "vs_median": 0.21
     },
     {
      "code": "f282286-kato:10000681",
@@ -17014,7 +16994,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.2
+     "vs_median": 0.17
     },
     {
      "code": "f282286-kato:10000447",
@@ -17032,7 +17012,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.19
+     "vs_median": 0.16
     },
     {
      "code": "f292010-nara:10001744",
@@ -17050,7 +17030,7 @@
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": false,
-     "vs_median": 0.16
+     "vs_median": 0.13
     },
     {
      "code": "f282286-kato:10000679",
@@ -17068,7 +17048,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.14
+     "vs_median": 0.12
     },
     {
      "code": "f282286-kato:10000843",
@@ -17086,29 +17066,11 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.11
-    },
-    {
-     "code": "f282286-kato:10000446",
-     "name": "ファーファ ココロ 洗濯用洗剤 液体 800g 詰め替え用 12個セット / ファーファ 洗濯洗剤 液体 洗剤 衣類用洗剤 詰め替え おしゃれ着 抗菌 防臭 汚れ落ち ドラム式 日本製",
-     "price": 40000,
-     "qty": 0.8,
-     "evidence": "800g",
-     "per10k": 0.2,
-     "unit_price": 50000,
-     "shop": "兵庫県加東市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tdzoo.ia330fb0.g00tdzoo.ia331016/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff282286-kato%2F59720738%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff282286-kato%2Fi%2F10000446%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "加東市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f282286-kato/cabinet/product_page/product05/155259011.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 0.1
+     "vs_median": 0.09
     }
    ],
-   "candidates": 74,
-   "ranked": 27,
+   "candidates": 73,
+   "ranked": 26,
    "dropped": {
     "選択式": 17,
     "対象外の商品": 15,
@@ -17116,10 +17078,10 @@
     "量が複数": 2
    },
    "summary": {
-    "median_per10k": 2.0,
+    "median_per10k": 2.327,
     "median_unit_price": 5000,
     "min_unit_price": 800,
-    "max_unit_price": 50000,
+    "max_unit_price": 45882,
     "towns": 8
    },
    "popularity": 157
@@ -17506,5 +17468,5 @@
    }
   }
  },
- "fetched_at": "2026-12-04T04:11+09:00"
+ "fetched_at": "2026-12-04T04:37+09:00"
 }
