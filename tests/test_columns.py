@@ -97,8 +97,19 @@ def test_generate_retries_timeout_and_drops_thinking(monkeypatch):
             raise requests.ReadTimeout()
         if len(calls) == 2:
             return R(400)
-        return R(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": 1}'}]}}]})
+        return R(200, {"candidates": [{"content": {"parts": [{"text": '{"thinking": 1}', "thought": True},
+                                                                {"text": '{"ok": 1}'}]}}]})
 
     monkeypatch.setattr(gemini.requests, "post", fake_post)
     assert gemini.generate_json("p", model="m") == {"ok": 1}
     assert calls == [True, True, False]
+
+
+def test_generate_gives_up_before_deadline(monkeypatch):
+    import time as _t
+    import pytest
+    from core import gemini
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(gemini.requests, "post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("呼ばない")))
+    with pytest.raises(gemini.GeminiError):
+        gemini.generate_json("p", model="m", deadline=_t.monotonic() + 10)

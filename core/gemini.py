@@ -61,12 +61,14 @@ def model_name() -> str:
 
 
 def generate_json(prompt: str, model: str | None = None, temperature: float = 0.6, retries: int = 1,
-                  timeout: int = 200) -> dict:
+                  timeout: int = 200, deadline: float | None = None) -> dict:
     """プロンプトを送り、JSONとして返ってきた答えを dict で返す。
 
     時間切れ・接続エラー・429/500/503 は待ってやり直す。考える量(thinking)は少なめを頼む
     (新しい flash は考える時間が長く、2分で切れたことがある 2026-12-04)。その指定が通らない
     モデル(HTTP 400)なら、指定を外してやり直す。
+    deadline(time.monotonic() の値)を渡すと、それまでに終わるよう待ち時間を縮め、間に合わなければ諦めて例外にする
+    (Actions のステップ上限で強制終了されると失敗の通知も出ないため)。
     """
     model = model or model_name()
     gen = {"temperature": temperature, "responseMimeType": "application/json",
@@ -74,10 +76,14 @@ def generate_json(prompt: str, model: str | None = None, temperature: float = 0.
     last = ""
     i = 0
     while i <= retries:
+        left = (deadline - time.monotonic()) if deadline else timeout
+        if left < 30:
+            last = last or "持ち時間切れ"
+            break
         body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen}
         try:
             r = requests.post(f"{API}/models/{model}:generateContent", json=body,
-                              headers={"x-goog-api-key": _key()}, timeout=timeout)
+                              headers={"x-goog-api-key": _key()}, timeout=min(timeout, left))
         except requests.RequestException as e:
             last = type(e).__name__
         else:
@@ -90,6 +96,7 @@ def generate_json(prompt: str, model: str | None = None, temperature: float = 0.
                     last = f"答えを読めませんでした({type(e).__name__})"
             elif r.status_code == 400 and "thinkingConfig" in gen:
                 gen = {k: v for k, v in gen.items() if k != "thinkingConfig"}  # 回数に数えずにやり直す
+                print("thinkingConfig を外して再試行します(HTTP 400)")
                 last = "HTTP 400(thinkingConfig を外して再試行)"
                 continue
             else:
@@ -97,6 +104,9 @@ def generate_json(prompt: str, model: str | None = None, temperature: float = 0.
                 if r.status_code not in (429, 500, 503):
                     break
         if i < retries:
-            time.sleep(20 * (i + 1))
+            wait = 20 * (i + 1)
+            if deadline and deadline - time.monotonic() - wait < 30:
+                break
+            time.sleep(wait)
         i += 1
     raise GeminiError(f"Gemini 呼び出し失敗: {last}(model={model})")
