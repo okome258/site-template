@@ -1,0 +1,8 @@
+{% extends "_layout.html" %}
+{% block content %}
+<h1>ふるさと納税の疑問にデータで答えるコラム</h1>
+<p class="lead">「1万円で何キロ届く？」「値上がりしてる？」のような疑問に、このサイトが毎日集めている返礼品の量・寄付額・変更の記録で答えます。</p>
+<ul class="col-rel" style="padding-left:1.2em">
+{% for x in docs %}<li style="margin:10px 0"><a href="{{ page.root }}column/{{ x.id }}/">{{ x.title }}</a> <span class="small">{{ x.date | replace("-", "/") }}</span></li>{% endfor %}
+</ul>
+{% endblock %}

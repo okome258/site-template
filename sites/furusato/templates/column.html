@@ -1,0 +1,53 @@
+{% extends "_layout.html" %}
+{% block head %}
+<script type="application/ld+json">{{ jsonld | tojson }}</script>
+<style>
+.col-meta{font-size:12px;color:var(--muted);margin:-6px 0 14px}
+.col-answer{border-left:4px solid var(--accent);background:#fff;border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 20px}
+.col-answer b{display:block;font-size:13px;color:var(--accent);margin-bottom:4px}
+.col-body h2{font-size:18px;margin:26px 0 8px}
+.col-body p{line-height:1.85;margin:0 0 12px}
+.col-next{border:2px solid var(--accent);border-radius:12px;padding:14px 16px;margin:28px 0 16px;background:#fff}
+.col-next h2{font-size:17px;margin:0 0 10px}
+.col-next .btns{display:grid;gap:8px}
+.col-rel{padding-left:1.2em}.col-rel li{margin:6px 0}
+</style>
+{% endblock %}
+{% block content %}
+<p class="small"><a href="{{ page.root }}">トップ</a> › <a href="{{ page.root }}column/">コラム</a> › {{ ccat.name }}</p>
+<h1>{{ doc.title }}</h1>
+<p class="col-meta">{{ doc.date | replace("-", "/") }} 公開・データは{{ (doc.facts_date or doc.date) | replace("-", "/") }}時点の「ふるさと納税 量くらべ」の集計</p>
+
+<div class="col-answer"><b>先に答え</b>{{ doc.lead }}</div>
+
+{% if doc.table %}
+{% set keys = doc.table[0].keys() | list %}
+<div style="overflow-x:auto;margin:0 0 8px"><table class="board">
+  <thead><tr>{% for k in keys %}<th>{{ k }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for r in doc.table %}<tr>{% for k in keys %}<td>{{ r[k] }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+</table></div>
+<p class="small">表は{{ (doc.facts_date or doc.date) | replace("-", "/") }}時点。寄付額と内容量は変わることがあるので、最新は下のランキングで確認してください。</p>
+{% endif %}
+
+<div class="col-body">
+{% for s in doc.paras %}
+  <h2>{{ s.h2 }}</h2>
+  {% for t in s.ps %}<p>{{ t }}</p>{% endfor %}
+{% endfor %}
+</div>
+
+<section class="col-next" aria-label="次に見るページ">
+  <h2>{{ ccat.name }}の最新の量ランキングを見る</h2>
+  <div class="btns">
+    <a class="btn btn-block" href="{{ page.root }}c/{{ ccat.id }}/">{{ ccat.name }}の量が多い順ランキング（毎日更新）</a>
+    {% if doc.kind == "changes" %}<a class="btn btn-block" href="{{ page.root }}changes/">値上げ・減量の記録をすべて見る</a>
+    {% else %}<a class="btn btn-block" href="{{ page.root }}simulator/">寄付できる上限額を計算する</a>{% endif %}
+  </div>
+</section>
+
+{% if related %}
+<h2 style="font-size:16px">{{ ccat.name }}のほかのコラム</h2>
+<ul class="col-rel">{% for y in related %}<li><a href="{{ page.root }}column/{{ y.id }}/">{{ y.title }}</a></li>{% endfor %}</ul>
+{% endif %}
+<p class="small">この記事は、サイトが毎日集めているデータをもとにAIで下書きし、数字がデータと一致するかを機械で点検してから公開しています。味・品質・配送時期は比べていません。<a href="{{ page.root }}about/">計算方法</a></p>
+{% endblock %}

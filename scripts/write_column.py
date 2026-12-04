@@ -1,0 +1,96 @@
+"""疑問に答えるコラムを1日1本書く(Gemini API 無料枠)。
+
+使い方:
+    python scripts/write_column.py furusato            # 今日まだ書いていなければ、次の話題を1本書いて保存
+    python scripts/write_column.py furusato --dry-run  # 次の話題と、渡す事実だけ表示(APIを呼ばない)
+
+失敗してもサイトの更新は止めない(Actions 側は continue-on-error)。点検に通らない文章は保存しない。
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from core.build import load_site, now_jst  # noqa: E402
+from core import gemini  # noqa: E402
+
+
+def notify(text: str) -> None:
+    url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+    if not url:
+        return
+    try:
+        requests.post(url, json={"content": text[:1900]}, timeout=15)
+    except requests.RequestException:
+        pass
+
+
+def next_topic(cfg: dict, mod, data: dict, cdir: Path):
+    import columns  # sites/<slug>/columns.py(load_site がサイトのフォルダを sys.path に入れている)
+    allc = cfg["categories"]
+    byid = {c["id"]: c for c in allc}
+    order = [byid[i] for i in cfg.get("top", []) if i in byid] + [c for c in allc if c["id"] not in cfg.get("top", [])]
+    done = {p.stem for p in cdir.glob("*.json")} if cdir.exists() else set()
+    changes = mod._changes(cfg, data, order)
+    for t in columns.topic_list(order):
+        if t["id"] in done:
+            continue
+        made = columns.build_facts(t, byid[t["cat"]], data, changes, mod)
+        if made:
+            return columns, t, made
+    return columns, None, None
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="今日すでに書いていても書く")
+    a = ap.parse_args(argv)
+
+    cfg, mod = load_site(a.slug)
+    cdir = cfg["_dir"] / "columns"
+    today = now_jst().date().isoformat()
+    if not a.force and cdir.exists():
+        for p in cdir.glob("*.json"):
+            if json.loads(p.read_text(encoding="utf-8")).get("date") == today:
+                print(f"今日({today})は書き済み: {p.name}")
+                return 0
+    data = json.loads((cfg["_dir"] / "data" / "latest.json").read_text(encoding="utf-8"))
+    columns, topic, made = next_topic(cfg, mod, data, cdir)
+    if not topic:
+        print("書ける話題が残っていません")
+        return 0
+    print(f"話題: {topic['id']} / {topic['title']}")
+    if a.dry_run:
+        print(json.dumps(made["facts"], ensure_ascii=False, indent=1))
+        return 0
+
+    model = gemini.model_name()
+    print(f"モデル: {model}")
+    base = columns.prompt(topic, made["facts"])
+    p, probs = base, []
+    for i in range(3):
+        out = gemini.generate_json(p, model=model)
+        probs = columns.check(out, topic, made["facts"])
+        if not probs:
+            path = columns.save(cdir, topic, made, out, model, today)
+            url = f"{cfg['site']['base_url']}/column/{topic['id']}/"
+            print(f"保存: {path.relative_to(cfg['_dir'])}")
+            notify(f"📝 {cfg['site']['name']} 今日のコラムを公開\n{topic['title']}\n{url}")
+            return 0
+        print(f"{i + 1}回目の点検で不合格: {probs}")
+        p = base + "\n前回の答えには次の問題がありました。直して書き直してください: " + " / ".join(probs)
+    notify(f"⚠️ {cfg['site']['name']} コラムを書けませんでした（{topic['id']}）: {' / '.join(probs)[:300]}")
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -35,6 +35,14 @@ jobs:
       - run: pip install -r requirements.txt pytest
       - name: テスト
         run: python -m pytest -q
+      - name: 疑問に答えるコラムを1本書く(1日1本・Gemini無料枠)
+        # 定時実行のときだけ。今日すでに書いていれば何もしない(2回目の予備実行は素通り)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true   # 書けなくてもサイトの更新は続ける
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python scripts/write_column.py furusato
       - name: サイトを生成
         id: build
         continue-on-error: true   # 1サイト失敗しても他サイトの更新はコミットする
