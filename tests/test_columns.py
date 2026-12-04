@@ -58,3 +58,20 @@ def test_pick_model():
           {"name": "models/gemini-4.0-flash-preview", "supportedGenerationMethods": ["generateContent"]},
           {"name": "models/gemini-3.8-pro", "supportedGenerationMethods": ["generateContent"]}]
     assert pick_model(ms) == "gemini-3.8-flash"
+
+
+def test_mixup_rejected():
+    labels = {"1位|最大|いちばん多": "10.5kg", "中央値|真ん中|平均": "5.9kg"}
+    o = _out("真ん中は10.5kgです。")
+    assert any("別の値" in p for p in columns.check(o, TOPIC, FACTS, labels))
+    assert columns.check(_out(), TOPIC, FACTS, labels) == []  # 1位=10.5、真ん中=5.9 と正しく書いた文は通る
+
+
+def test_load_skips_broken(tmp_path):
+    (tmp_path / "bad.json").write_text('{"id": "x"}', encoding="utf-8")
+    (tmp_path / "broken.json").write_text("{", encoding="utf-8")
+    ok = {"id": "a", "cat": "rice", "title": "t", "date": "2026-12-05", "lead": "l", "summary": "s",
+          "sections": [{"h2": "h", "body": "b1\nb2"}]}
+    (tmp_path / "a.json").write_text(json.dumps(ok, ensure_ascii=False), encoding="utf-8")
+    docs = columns.load(tmp_path)
+    assert [d["id"] for d in docs] == ["a"] and docs[0]["paras"][0]["ps"] == ["b1", "b2"]

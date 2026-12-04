@@ -8,7 +8,7 @@ on:
     - cron: "47 20 * * *"   # 5:47 JST(予備。データが同じなら変更なしで終わる)
   push:
     branches: [main]
-    paths-ignore: ["sites/*/public/**", "sites/*/data/**", "**.md"]
+    paths-ignore: ["sites/*/public/**", "sites/*/data/**", "sites/*/columns/**", "**.md"]
   workflow_dispatch:
     inputs:
       site:
@@ -37,8 +37,9 @@ jobs:
         run: python -m pytest -q
       - name: 疑問に答えるコラムを1本書く(1日1本・Gemini無料枠)
         # 定時実行のときだけ。今日すでに書いていれば何もしない(2回目の予備実行は素通り)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (inputs.site == '' || inputs.site == 'furusato'))
         continue-on-error: true   # 書けなくてもサイトの更新は続ける
+        timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

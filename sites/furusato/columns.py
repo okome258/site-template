@@ -73,7 +73,7 @@ def _row(it: dict, rank: int, cat: dict) -> dict:
             "訳あり": "はい" if it.get("wakeari") else "いいえ"}
 
 
-def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers) -> dict | None:
+def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers, hist_start: str = "2026-10-10") -> dict | None:
     """話題ごとに、文章に使ってよい事実(このサイトのデータ)をまとめる。足りなければ None(書かない)。"""
     r = data.get("categories", {}).get(cat["id"]) or {}
     items = r.get("items") or []
@@ -87,6 +87,7 @@ def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers
             "1万円あたりの量の計算": "商品名に書かれた総量 ÷ 寄付額 × 10,000"}
     k = topic["kind"]
     table: list[dict] = []
+    labels: dict[str, str] = {}
     if k == "per10k":
         s = r.get("summary") or {}
         prefs: dict[str, int] = {}
@@ -99,6 +100,9 @@ def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers
         bands = [{"寄付額の帯": b["label"], "自治体": b["item"].get("town") or b["item"].get("shop", ""),
                   "寄付額": f"{b['item']['price']:,}円", "内容量": f"{b['item']['qty']:g}{unit}",
                   "1万円あたり": f"{_q(b['item']['per10k'], d)}{unit}"} for b in helpers._bands(items)]
+        labels = {"1位|最大|いちばん多": f"{_q(items[0]['per10k'], d)}{unit}"}
+        if s.get("median_per10k"):
+            labels["中央値|真ん中|平均"] = f"{_q(s['median_per10k'], d)}{unit}"
         facts = {**base, "1万円あたりの量 1位": f"{_q(items[0]['per10k'], d)}{unit}",
                  "1万円あたりの量 中央値": (f"{_q(s['median_per10k'], d)}{unit}" if s.get("median_per10k") else "不明"),
                  f"上位{len(items)}件に多い都道府県": [f"{p}{n}件" for p, n in top_prefs],
@@ -129,6 +133,7 @@ def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers
         pcts = sorted(it["market_pct"] for _, it in rows if it.get("market_pct"))
         table = [{**_row(it, rk, cat), "お店で買うと": f"約{int(it['market_yen']):,}円",
                   "寄付額に対して": f"{it['market_pct']}%分"} for rk, it in rows[:5]]
+        labels = {"いちばん高|最大|最も高": f"{pcts[-1]}%分", "真ん中|中央値|平均": f"{pcts[len(pcts) // 2]}%分"}
         facts = {**base, "お店の値段の出どころ": f"総務省 小売物価統計調査({(data.get('market') or {}).get('area', '')}・{mk.get('ym', '')})の「{mk.get('name', '')}」",
                  "お店の平均価格": f"{int(mk['yen']):,}円／{mk.get('per', '')}",
                  "比べられた返礼品の数": f"{len(rows)}件",
@@ -145,10 +150,10 @@ def build_facts(topic: dict, cat: dict, data: dict, changes: list[dict], helpers
         table = [{"自治体": x["town"], "変わった日": x["date"], "変化": x["kind"],
                   "変更前": f"{x['p0']:,}円で{x['q0']:g}{unit}", "変更後": f"{x['p1']:,}円で{x['q1']:g}{unit}",
                   "1万円あたりの量": (f"{x['pct']:+d}%" if x["pct"] is not None else "不明")} for x in rows[:6]]
-        facts = {**base, "記録を始めた日": "2026-10-10", "寄付額か量が変わった返礼品": f"{len(rows)}件",
+        facts = {**base, "記録を始めた日": hist_start, "寄付額か量が変わった返礼品": f"{len(rows)}件",
                  "実質値上げ(1万円あたりの量が減った)": f"{bad}件", "お得になった(1万円あたりの量が増えた)": f"{good}件",
                  "新しい順の変更": table}
-    return {"facts": facts, "table": table}
+    return {"facts": facts, "table": table, "labels": labels}
 
 
 def prompt(topic: dict, facts: dict) -> str:
@@ -192,13 +197,29 @@ def _nums(text: str) -> set[str]:
     return out
 
 
-def check(out: dict, topic: dict, facts: dict) -> list[str]:
+def _mixups(text: str, labels: dict[str, str]) -> list[str]:
+    """「1位」「中央値」などの言葉と数字の取り違え。ある言葉を含む文に、別の言葉の値(同じ単位)だけが出ていたら不合格。"""
+    if len(labels) < 2:
+        return []
+    out = []
+    for sent in re.split(r"[。\n！？]", text):
+        for words, val in labels.items():
+            if not re.search(words, sent) or val in sent:
+                continue
+            for w2, v2 in labels.items():
+                if w2 != words and v2 != val and v2 in sent and not re.search(w2, sent):
+                    out.append(f"「{words.split('|')[0]}」の文に別の値 {v2}")
+    return out
+
+
+def check(out: dict, topic: dict, facts: dict, labels: dict[str, str] | None = None) -> list[str]:
     """書かれた文章の点検。問題があれば理由のリスト(空なら合格)。"""
     probs = []
     if not isinstance(out, dict) or not isinstance(out.get("sections"), list):
         return ["形が違う"]
     lead, summary = str(out.get("lead", "")), str(out.get("summary", ""))
     secs = [s for s in out["sections"] if isinstance(s, dict) and s.get("h2") and s.get("body")]
+    # 指示(見出し3〜4・800〜1400字)より少しゆるく見る。指示どおりでないだけで毎日落ちるのを避け、明らかな外れだけ弾く
     if not (3 <= len(secs) <= 5):
         probs.append(f"見出しの数が{len(secs)}個")
     text = "\n".join([lead, summary] + [f"{s['h2']}\n{s['body']}" for s in secs])
@@ -214,6 +235,7 @@ def check(out: dict, topic: dict, facts: dict) -> list[str]:
     extra = sorted(_nums(text) - allowed)
     if extra:
         probs.append("データに無い数字: " + ", ".join(extra[:8]))
+    probs += _mixups(text, labels or {})
     return probs
 
 
@@ -236,11 +258,17 @@ def load(cdir: Path) -> list[dict]:
         return []
     docs = []
     for p in cdir.glob("*.json"):
+        # 1本が壊れていてもサイト全体の生成は止めない(その1本だけ飛ばす)
         try:
-            docs.append(json.loads(p.read_text(encoding="utf-8")))
-        except ValueError:
-            continue
+            x = json.loads(p.read_text(encoding="utf-8"))
+            x["paras"] = [{"h2": str(s["h2"]), "ps": [t for t in str(s["body"]).split("\n") if t.strip()]}
+                          for s in x["sections"]]
+            for k in ("id", "cat", "title", "date", "lead", "summary"):
+                if not isinstance(x.get(k), str) or not x[k]:
+                    raise KeyError(k)
+            x.setdefault("table", [])
+            docs.append(x)
+        except (ValueError, KeyError, TypeError) as e:
+            print(f"::warning::コラム {p.name} を読めないので飛ばしました({type(e).__name__}: {e})")
     docs.sort(key=lambda x: (x.get("date", ""), x.get("id", "")), reverse=True)
-    for x in docs:
-        x["paras"] = [{"h2": s["h2"], "ps": [t for t in s["body"].split("\n") if t.strip()]} for s in x["sections"]]
     return docs

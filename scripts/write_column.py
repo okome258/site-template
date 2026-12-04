@@ -42,7 +42,7 @@ def next_topic(cfg: dict, mod, data: dict, cdir: Path):
     for t in columns.topic_list(order):
         if t["id"] in done:
             continue
-        made = columns.build_facts(t, byid[t["cat"]], data, changes, mod)
+        made = columns.build_facts(t, byid[t["cat"]], data, changes, mod, cfg.get("history_start", "2026-10-10"))
         if made:
             return columns, t, made
     return columns, None, None
@@ -79,12 +79,12 @@ def main(argv=None) -> int:
     p, probs = base, []
     for i in range(3):
         out = gemini.generate_json(p, model=model)
-        probs = columns.check(out, topic, made["facts"])
+        probs = columns.check(out, topic, made["facts"], made.get("labels"))
         if not probs:
             path = columns.save(cdir, topic, made, out, model, today)
             url = f"{cfg['site']['base_url']}/column/{topic['id']}/"
             print(f"保存: {path.relative_to(cfg['_dir'])}")
-            notify(f"📝 {cfg['site']['name']} 今日のコラムを公開\n{topic['title']}\n{url}")
+            notify(f"📝 {cfg['site']['name']} 今日のコラムを保存(このあとの更新で公開)\n{topic['title']}\n{url}")
             return 0
         print(f"{i + 1}回目の点検で不合格: {probs}")
         p = base + "\n前回の答えには次の問題がありました。直して書き直してください: " + " / ".join(probs)
@@ -92,5 +92,15 @@ def main(argv=None) -> int:
     return 1
 
 
+def run(argv=None) -> int:
+    """API の失敗(キー未登録・429が続く等)も Discord に出す。ステップは continue-on-error なので気づけるように。"""
+    try:
+        return main(argv)
+    except Exception as e:  # noqa: BLE001
+        print(f"::error::コラムを書けませんでした: {type(e).__name__}: {e}")
+        notify(f"⚠️ コラムを書けませんでした: {type(e).__name__}: {str(e)[:300]}")
+        return 1
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(run())

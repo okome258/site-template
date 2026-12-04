@@ -53,7 +53,7 @@ def pick_model(models: list[dict]) -> str:
 def model_name() -> str:
     env = os.environ.get("GEMINI_MODEL", "").strip()
     if env:
-        return env
+        return env.removeprefix("models/")
     r = requests.get(f"{API}/models", params={"pageSize": 200}, headers={"x-goog-api-key": _key()}, timeout=30)
     if r.status_code != 200:
         raise GeminiError(f"models.list が HTTP {r.status_code}")
@@ -82,5 +82,6 @@ def generate_json(prompt: str, model: str | None = None, temperature: float = 0.
             last = f"HTTP {r.status_code}"
             if r.status_code not in (429, 500, 503):
                 break
-        time.sleep(20 * (i + 1))
+        if i < retries:
+            time.sleep(20 * (i + 1))
     raise GeminiError(f"Gemini 呼び出し失敗: {last}(model={model})")
