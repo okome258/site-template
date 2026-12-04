@@ -1357,19 +1357,19 @@
     }
    ],
    "candidates": 155,
-   "ranked": 56,
+   "ranked": 55,
    "dropped": {
-    "選択式": 57,
+    "選択式": 58,
     "対象外の商品": 34,
     "量が複数": 6,
     "量なし": 2
    },
    "summary": {
     "median_per10k": 0.556,
-    "median_unit_price": 18333,
+    "median_unit_price": 18000,
     "min_unit_price": 7000,
-    "max_unit_price": 37500,
-    "towns": 44
+    "max_unit_price": 30000,
+    "towns": 43
    },
    "popularity": 2221
   },
@@ -2687,14 +2687,14 @@
      "market_pct": 12
     }
    ],
-   "candidates": 166,
+   "candidates": 168,
    "ranked": 33,
    "dropped": {
     "対象外の商品": 77,
     "選択式": 47,
     "量が複数": 5,
-    "量なし": 3,
-    "量が範囲外": 1
+    "量なし": 4,
+    "量が範囲外": 2
    },
    "summary": {
     "median_per10k": 1.818,
@@ -3407,6 +3407,26 @@
      "wakeari": false,
      "vs_median": 1.38,
      "market_yen": 3790.0,
+     "market_pct": 38
+    },
+    {
+     "code": "f012238-nemuro:10007431",
+     "name": "【12月13日決済確定分まで年内配送】 むきバナメイエビ約 800g × 2P ( 計約 1.6kg ) ( 背ワタ除去済み ) エビ えび 海老 むきえび 剥きえび 剥きエビ むきエビ 剥き海老 むき海老 お取り寄せ グルメ 海鮮 北海道 根室市 ふるさと納税 A-14262",
+     "price": 16000,
+     "qty": 1.6,
+     "evidence": "800g×2",
+     "per10k": 1.0,
+     "unit_price": 10000,
+     "shop": "北海道根室市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tif2o.ia330f2c.g00tif2o.ia33195b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff012238-nemuro%2Fa-14262%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff012238-nemuro%2Fi%2F10007431%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "根室市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f012238-nemuro/cabinet/kinenhin/r01/14/a-14262_r.jpg?_ex=240x240",
+     "review_avg": 0,
+     "review_count": 0,
+     "wakeari": false,
+     "vs_median": 1.38,
+     "market_yen": 6060.0,
      "market_pct": 38
     },
     {
@@ -5466,7 +5486,7 @@
      "review_avg": 4.77,
      "review_count": 64,
      "wakeari": false,
-     "vs_median": 1.8,
+     "vs_median": 2.12,
      "market_yen": 8360.0,
      "market_pct": 84
     },
@@ -5486,7 +5506,7 @@
      "review_avg": 4.45,
      "review_count": 11,
      "wakeari": true,
-     "vs_median": 1.5,
+     "vs_median": 1.77,
      "market_yen": 8360.0,
      "market_pct": 70
     },
@@ -5506,7 +5526,7 @@
      "review_avg": 4.38,
      "review_count": 21,
      "wakeari": false,
-     "vs_median": 1.38,
+     "vs_median": 1.63,
      "market_yen": 8360.0,
      "market_pct": 64
     },
@@ -5526,7 +5546,7 @@
      "review_avg": 4.73,
      "review_count": 11,
      "wakeari": true,
-     "vs_median": 1.38,
+     "vs_median": 1.63,
      "market_yen": 8360.0,
      "market_pct": 64
     },
@@ -5546,7 +5566,7 @@
      "review_avg": 3.8,
      "review_count": 204,
      "wakeari": false,
-     "vs_median": 1.35,
+     "vs_median": 1.59,
      "change": {
       "price": 7000,
       "qty": 6.0,
@@ -5556,26 +5576,6 @@
      },
      "market_yen": 5020.0,
      "market_pct": 63
-    },
-    {
-     "code": "f382035-uwajima:10000118",
-     "name": "【もうすぐ受付終了】 みかん 蜜柑 10kg 愛媛みかん 南柑20号 甘い 美味しい ワールドファーマーズ 温州 みかん うんしゅう 温州みかん 愛媛ミカン 愛媛蜜柑 mikan 果物 くだもの フルーツ 柑橘 数量限定 国産 愛媛 宇和島 【2026年12月発送】 B015-024002",
-     "price": 15000,
-     "qty": 10.0,
-     "evidence": "10kg",
-     "per10k": 6.667,
-     "unit_price": 1500,
-     "shop": "愛媛県宇和島市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u2fzo.ia3303fe.g00u2fzo.ia331b8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff382035-uwajima%2F53450110%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff382035-uwajima%2Fi%2F10000118%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "宇和島市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f382035-uwajima/cabinet/09437676/b010-024002_r_01.jpg?_ex=240x240",
-     "review_avg": 4.33,
-     "review_count": 27,
-     "wakeari": false,
-     "vs_median": 1.2,
-     "market_yen": 8360.0,
-     "market_pct": 56
     },
     {
      "code": "f303615-yuasa:10008243",
@@ -5593,7 +5593,7 @@
      "review_avg": 4.59,
      "review_count": 22,
      "wakeari": false,
-     "vs_median": 1.16,
+     "vs_median": 1.37,
      "market_yen": 7520.0,
      "market_pct": 54
     },
@@ -5613,7 +5613,7 @@
      "review_avg": 4.75,
      "review_count": 173,
      "wakeari": true,
-     "vs_median": 1.12,
+     "vs_median": 1.33,
      "market_yen": 4180.0,
      "market_pct": 52
     },
@@ -5633,7 +5633,7 @@
      "review_avg": 3.74,
      "review_count": 81,
      "wakeari": false,
-     "vs_median": 1.12,
+     "vs_median": 1.33,
      "market_yen": 8360.0,
      "market_pct": 52
     },
@@ -5653,7 +5653,7 @@
      "review_avg": 4.7,
      "review_count": 10,
      "wakeari": false,
-     "vs_median": 1.12,
+     "vs_median": 1.33,
      "market_yen": 4180.0,
      "market_pct": 52
     },
@@ -5673,7 +5673,7 @@
      "review_avg": 4.85,
      "review_count": 139,
      "wakeari": true,
-     "vs_median": 1.0,
+     "vs_median": 1.18,
      "market_yen": 4180.0,
      "market_pct": 46
     },
@@ -5693,7 +5693,7 @@
      "review_avg": 5.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 0.85,
+     "vs_median": 1.0,
      "market_yen": 13380.0,
      "market_pct": 39
     },
@@ -5713,7 +5713,7 @@
      "review_avg": 4.36,
      "review_count": 147,
      "wakeari": false,
-     "vs_median": 0.72,
+     "vs_median": 0.85,
      "market_yen": 6690.0,
      "market_pct": 33
     },
@@ -5733,7 +5733,7 @@
      "review_avg": 4.79,
      "review_count": 185,
      "wakeari": false,
-     "vs_median": 0.69,
+     "vs_median": 0.82,
      "market_yen": 4180.0,
      "market_pct": 32
     },
@@ -5753,7 +5753,7 @@
      "review_avg": 4.11,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 0.64,
+     "vs_median": 0.76,
      "market_yen": 4180.0,
      "market_pct": 30
     },
@@ -5773,7 +5773,7 @@
      "review_avg": 4.0,
      "review_count": 17,
      "wakeari": false,
-     "vs_median": 0.56,
+     "vs_median": 0.66,
      "market_yen": 8360.0,
      "market_pct": 26
     },
@@ -5793,7 +5793,7 @@
      "review_avg": 4.31,
      "review_count": 45,
      "wakeari": false,
-     "vs_median": 0.53,
+     "vs_median": 0.62,
      "market_yen": 8360.0,
      "market_pct": 25
     },
@@ -5813,7 +5813,7 @@
      "review_avg": 4.09,
      "review_count": 22,
      "wakeari": false,
-     "vs_median": 0.5,
+     "vs_median": 0.59,
      "market_yen": 4180.0,
      "market_pct": 23
     },
@@ -5833,7 +5833,7 @@
      "review_avg": 3.76,
      "review_count": 17,
      "wakeari": false,
-     "vs_median": 0.47,
+     "vs_median": 0.56,
      "market_yen": 4180.0,
      "market_pct": 22
     },
@@ -5853,7 +5853,7 @@
      "review_avg": 3.91,
      "review_count": 46,
      "wakeari": false,
-     "vs_median": 0.45,
+     "vs_median": 0.53,
      "market_yen": 4180.0,
      "market_pct": 21
     },
@@ -5873,7 +5873,7 @@
      "review_avg": 4.58,
      "review_count": 12,
      "wakeari": false,
-     "vs_median": 0.34,
+     "vs_median": 0.4,
      "market_yen": 2510.0,
      "market_pct": 16
     },
@@ -5893,28 +5893,28 @@
      "review_avg": 3.82,
      "review_count": 11,
      "wakeari": false,
-     "vs_median": 0.13,
+     "vs_median": 0.15,
      "market_yen": 2260.0,
      "market_pct": 6
     }
    ],
    "candidates": 106,
-   "ranked": 22,
+   "ranked": 21,
    "dropped": {
     "選択式": 46,
     "対象外の商品": 27,
     "量なし": 2,
-    "量が複数": 8,
+    "量が複数": 9,
     "量が範囲外": 1
    },
    "summary": {
-    "median_per10k": 5.556,
+    "median_per10k": 4.706,
     "median_unit_price": 2125,
     "min_unit_price": 1000,
     "max_unit_price": 14074,
     "towns": 11
    },
-   "popularity": 1276
+   "popularity": 1249
   },
   "apple": {
    "items": [
@@ -6782,7 +6782,7 @@
      "vs_median": 0.15
     }
    ],
-   "candidates": 88,
+   "candidates": 89,
    "ranked": 20,
    "dropped": {
     "量が複数": 9,
@@ -10062,8 +10062,8 @@
    "candidates": 90,
    "ranked": 29,
    "dropped": {
-    "対象外の商品": 19,
     "量が複数": 6,
+    "対象外の商品": 19,
     "選択式": 33,
     "量なし": 3
    },
@@ -10747,6 +10747,26 @@
      "market_pct": 88
     },
     {
+     "code": "f234451-minamichita:10000461",
+     "name": "牡蠣 殻付き 真牡蠣 2kg 生食用 冷凍 海鮮 貝 海産物 バーベキュー BBQ 魚貝類 海の幸 海のミルク 海鮮浜焼き 夏 おすすめ 人気 愛知県 南知多町 篠島【配送不可地域：北海道・沖縄県・離島】",
+     "price": 15000,
+     "qty": 2.0,
+     "evidence": "2kg",
+     "per10k": 1.333,
+     "unit_price": 7500,
+     "shop": "愛知県南知多町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00twb1o.ia330666.g00twb1o.ia3319fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff234451-minamichita%2F1410359%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff234451-minamichita%2Fi%2F10000461%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "南知多町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f234451-minamichita/cabinet/0286_1410359_01.jpg?_ex=240x240",
+     "review_avg": 5.0,
+     "review_count": 1,
+     "wakeari": false,
+     "vs_median": 1.73,
+     "market_yen": 10560.0,
+     "market_pct": 70
+    },
+    {
      "code": "f234451-minamichita:10000429",
      "name": "殻付き 真牡蠣 カキ [ 生食用 カキ 冷凍 カキ ] 1kg セット 海鮮 バーベキュー BBQ 浜焼き 夏 おすすめ 人気 愛知県 南知多町【配送不可地域：離島】",
      "price": 10000,
@@ -10969,11 +10989,11 @@
     }
    ],
    "candidates": 81,
-   "ranked": 12,
+   "ranked": 13,
    "dropped": {
     "選択式": 23,
     "対象外の商品": 25,
-    "量なし": 19,
+    "量なし": 18,
     "量が範囲外": 1,
     "量が複数": 1
    },
@@ -10984,7 +11004,7 @@
     "max_unit_price": 24444,
     "towns": 9
    },
-   "popularity": 37
+   "popularity": 38
   },
   "gyutan": {
    "items": [
@@ -11442,10 +11462,10 @@
      "vs_median": 0.24
     }
    ],
-   "candidates": 93,
+   "candidates": 94,
    "ranked": 24,
    "dropped": {
-    "選択式": 43,
+    "選択式": 44,
     "対象外の商品": 19,
     "量なし": 3,
     "量が複数": 3,
@@ -14126,7 +14146,7 @@
    "ranked": 7,
    "dropped": {
     "量なし": 27,
-    "選択式": 51,
+    "選択式": 50,
     "量が複数": 1,
     "対象外の商品": 11
    },
@@ -15876,12 +15896,12 @@
     }
    ],
    "candidates": 89,
-   "ranked": 41,
+   "ranked": 40,
    "dropped": {
     "量が範囲外": 16,
     "選択式": 16,
     "量なし": 5,
-    "対象外の商品": 9,
+    "対象外の商品": 10,
     "量が複数": 2
    },
    "summary": {
@@ -17359,5 +17379,5 @@
    }
   }
  },
- "fetched_at": "2026-12-04T22:09+09:00"
+ "fetched_at": "2026-12-04T22:21+09:00"
 }
