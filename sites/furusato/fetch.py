@@ -590,4 +590,30 @@ def pages(cfg: dict, data: dict) -> list[dict]:
                    "noindex": PREF_INDEX_MIN is None or n < PREF_INDEX_MIN})
     ps.append({"path": "about/index.html", "template": "about.html", "title": "このサイトについて・計算方法",
                "context": {"cats": cats, "nav": nav}, "changefreq": "monthly"})
+    ps += _column_pages(cfg, cats, nav, byid)
+    return ps
+
+
+def _column_pages(cfg: dict, cats: list, nav: dict, byid: dict) -> list[dict]:
+    """疑問に答えるコラム(columns.py)。書いた日の内容のまま出す(毎日作り直さない)。"""
+    import columns
+    docs = [x for x in columns.load(cfg["_dir"] / "columns") if x.get("cat") in byid]
+    nav["columns"] = docs
+    if not docs:
+        return []
+    site = cfg["site"]
+    ps = [{"path": "column/index.html", "template": "column_index.html",
+           "title": "ふるさと納税の疑問にデータで答えるコラム",
+           "description": "「ふるさと納税の米は1万円で何キロ？」のような疑問に、毎日集めている返礼品の量・寄付額・値上げの記録で答えるコラムの一覧。",
+           "context": {"cats": cats, "nav": nav, "docs": docs}}]
+    for x in docs:
+        c = byid[x["cat"]]
+        jsonld = {"@context": "https://schema.org", "@type": "Article", "headline": x["title"][:110],
+                  "datePublished": x["date"], "dateModified": x["date"], "description": x["summary"],
+                  "author": {"@type": "Organization", "name": site.get("operator") or site["name"], "url": site["base_url"] + "/about/"},
+                  "publisher": {"@type": "Organization", "name": site["name"]}}
+        ps.append({"path": f"column/{x['id']}/index.html", "template": "column.html", "title": x["title"],
+                   "description": x["summary"], "changefreq": "monthly",
+                   "context": {"cats": cats, "nav": nav, "doc": x, "ccat": c, "jsonld": jsonld,
+                               "related": [y for y in docs if y["cat"] == x["cat"] and y["id"] != x["id"]][:4]}})
     return ps

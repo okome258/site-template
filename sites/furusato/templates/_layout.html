@@ -17,6 +17,7 @@
   <a href="{{ page.root }}simulator/" class="sim-tab{% if page.path == 'simulator/index.html' %} on{% endif %}">上限シミュレーター</a>
   <a href="{{ page.root }}portals/" {% if page.path == 'portals/index.html' %}class="on"{% endif %}>サイト比較</a>
   <a href="{{ page.root }}changes/" {% if page.path == 'changes/index.html' %}class="on"{% endif %}>値上げ・減量</a>
+  {% if nav.columns %}<a href="{{ page.root }}column/" {% if page.path.startswith('column/') %}class="on"{% endif %}>コラム</a>{% endif %}
 </nav></div>
 {% endblock %}
 {% block side %}
@@ -48,6 +49,7 @@
     </ul>
   </details>
   <p class="side-note">右の数字は1万円あたりの最大量</p>
+  {% if nav.columns %}<a class="side-about" href="{{ page.root }}column/">疑問にデータで答えるコラム</a>{% endif %}
   <a class="side-about" href="{{ page.root }}about/">計算方法とこのサイトについて</a>
 </aside>
 {% endblock %}
