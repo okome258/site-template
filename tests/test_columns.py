@@ -75,3 +75,41 @@ def test_load_skips_broken(tmp_path):
     (tmp_path / "a.json").write_text(json.dumps(ok, ensure_ascii=False), encoding="utf-8")
     docs = columns.load(tmp_path)
     assert [d["id"] for d in docs] == ["a"] and docs[0]["paras"][0]["ps"] == ["b1", "b2"]
+
+
+def test_generate_retries_timeout_and_drops_thinking(monkeypatch):
+    import requests
+    from core import gemini
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(gemini.time, "sleep", lambda s: None)
+    calls = []
+
+    class R:
+        def __init__(self, code, body=None):
+            self.status_code, self._b = code, body
+
+        def json(self):
+            return self._b
+
+    def fake_post(url, json, headers, timeout):
+        calls.append("thinkingConfig" in json["generationConfig"])
+        if len(calls) == 1:
+            raise requests.ReadTimeout()
+        if len(calls) == 2:
+            return R(400)
+        return R(200, {"candidates": [{"content": {"parts": [{"text": '{"thinking": 1}', "thought": True},
+                                                                {"text": '{"ok": 1}'}]}}]})
+
+    monkeypatch.setattr(gemini.requests, "post", fake_post)
+    assert gemini.generate_json("p", model="m") == {"ok": 1}
+    assert calls == [True, True, False]
+
+
+def test_generate_gives_up_before_deadline(monkeypatch):
+    import time as _t
+    import pytest
+    from core import gemini
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setattr(gemini.requests, "post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("呼ばない")))
+    with pytest.raises(gemini.GeminiError):
+        gemini.generate_json("p", model="m", deadline=_t.monotonic() + 10)

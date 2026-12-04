@@ -13,6 +13,7 @@ import argparse
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -73,12 +74,13 @@ def main(argv=None) -> int:
         print(json.dumps(made["facts"], ensure_ascii=False, indent=1))
         return 0
 
+    deadline = time.monotonic() + 480  # ステップの上限10分より前に必ず終える(失敗の通知を出すため)
     model = gemini.model_name()
     print(f"モデル: {model}")
     base = columns.prompt(topic, made["facts"])
     p, probs = base, []
-    for i in range(3):
-        out = gemini.generate_json(p, model=model)
+    for i in range(2):  # 点検に落ちたら1回だけ書き直し(ステップの10分の上限に収める)
+        out = gemini.generate_json(p, model=model, deadline=deadline)
         probs = columns.check(out, topic, made["facts"], made.get("labels"))
         if not probs:
             path = columns.save(cdir, topic, made, out, model, today)
