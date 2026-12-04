@@ -60,28 +60,43 @@ def model_name() -> str:
     return pick_model(r.json().get("models", []))
 
 
-def generate_json(prompt: str, model: str | None = None, temperature: float = 0.6, retries: int = 2) -> dict:
-    """プロンプトを送り、JSONとして返ってきた答えを dict で返す。"""
+def generate_json(prompt: str, model: str | None = None, temperature: float = 0.6, retries: int = 1,
+                  timeout: int = 200) -> dict:
+    """プロンプトを送り、JSONとして返ってきた答えを dict で返す。
+
+    時間切れ・接続エラー・429/500/503 は待ってやり直す。考える量(thinking)は少なめを頼む
+    (新しい flash は考える時間が長く、2分で切れたことがある 2026-12-04)。その指定が通らない
+    モデル(HTTP 400)なら、指定を外してやり直す。
+    """
     model = model or model_name()
-    body = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
-    }
+    gen = {"temperature": temperature, "responseMimeType": "application/json",
+           "thinkingConfig": {"thinkingLevel": "low"}}
     last = ""
-    for i in range(retries + 1):
-        r = requests.post(f"{API}/models/{model}:generateContent", json=body,
-                          headers={"x-goog-api-key": _key()}, timeout=120)
-        if r.status_code == 200:
-            try:
-                parts = r.json()["candidates"][0]["content"]["parts"]
-                text = "".join(p.get("text", "") for p in parts)
-                return json.loads(text)
-            except (KeyError, IndexError, ValueError) as e:
-                last = f"答えを読めませんでした({type(e).__name__})"
+    i = 0
+    while i <= retries:
+        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen}
+        try:
+            r = requests.post(f"{API}/models/{model}:generateContent", json=body,
+                              headers={"x-goog-api-key": _key()}, timeout=timeout)
+        except requests.RequestException as e:
+            last = type(e).__name__
         else:
-            last = f"HTTP {r.status_code}"
-            if r.status_code not in (429, 500, 503):
-                break
+            if r.status_code == 200:
+                try:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                    return json.loads(text)
+                except (KeyError, IndexError, ValueError) as e:
+                    last = f"答えを読めませんでした({type(e).__name__})"
+            elif r.status_code == 400 and "thinkingConfig" in gen:
+                gen = {k: v for k, v in gen.items() if k != "thinkingConfig"}  # 回数に数えずにやり直す
+                last = "HTTP 400(thinkingConfig を外して再試行)"
+                continue
+            else:
+                last = f"HTTP {r.status_code}"
+                if r.status_code not in (429, 500, 503):
+                    break
         if i < retries:
             time.sleep(20 * (i + 1))
+        i += 1
     raise GeminiError(f"Gemini 呼び出し失敗: {last}(model={model})")

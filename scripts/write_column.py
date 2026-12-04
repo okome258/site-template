@@ -77,7 +77,7 @@ def main(argv=None) -> int:
     print(f"モデル: {model}")
     base = columns.prompt(topic, made["facts"])
     p, probs = base, []
-    for i in range(3):
+    for i in range(2):  # 点検に落ちたら1回だけ書き直し(ステップの10分の上限に収める)
         out = gemini.generate_json(p, model=model)
         probs = columns.check(out, topic, made["facts"], made.get("labels"))
         if not probs:
