@@ -16,6 +16,11 @@
 .trend .key { display: flex; gap: 14px; font-size: 12px; color: var(--muted); }
 .trend .k0 { background: var(--accent); } .trend .k1 { background: #b88a1e; } .trend .k2 { background: #6f655d; }
 .trend .key i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 4px; }
+.wk-wrap { overflow-x: auto; margin-top: 10px; }
+.wk { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+.wk caption { text-align: left; font-size: 12px; color: var(--muted); padding-bottom: 4px; }
+.wk th, .wk td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: right; white-space: nowrap; }
+.wk th[scope="row"], .wk thead th:first-child { text-align: left; font-weight: 500; }
 .since { font-size: 13px; background: var(--panel); border-radius: 8px; padding: 8px 12px; }
 </style>
 {% endblock %}

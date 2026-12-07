@@ -8,7 +8,7 @@ import csv
 import re
 import statistics
 from collections import defaultdict
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from core.qty import parse_quantity
@@ -222,6 +222,30 @@ def chart(cfg: dict, series: dict, w: int = 640, h: int = 200) -> dict | None:
     return {"w": w, "h": h, "lines": lines, "ticks": ticks, "xl": xl, "L": L, "R": R}
 
 
+def weekly(cfg: dict, series: dict, n: int = 8) -> dict | None:
+    """相場の週ごとの表(7日ごとの区切りで最後に記録した日の中央値)と、4週前との差。新しい週が上。"""
+    dates = sorted({d for s in series.values() for d, _ in s})
+    if len(dates) < 2:
+        return None
+    end = date.fromisoformat(dates[-1])
+    last = {}
+    for d in dates:  # 最新日から7日ずつ区切り、区切りごとに最後の記録日を残す
+        last[(end - date.fromisoformat(d)).days // 7] = d
+    picked = [last[k] for k in sorted(last, reverse=True)][-n:]
+    vals = {b: dict(s) for b, s in series.items()}
+    bands = [b for b in cfg["bands"] if b["id"] in vals]
+    rows = [{"date": d, "vals": [vals[b["id"]].get(d) for b in bands]} for d in reversed(picked)]
+    diffs = []
+    if 4 in last and last[4] in picked:
+        new, old = picked[-1], last[4]
+        for b in bands:
+            a, z = vals[b["id"]].get(old), vals[b["id"]].get(new)
+            if a and z:
+                diffs.append({"label": b["label"], "old": a, "new": z, "diff": z - a})
+    return {"labels": [b["label"] for b in bands], "rows": rows,
+            "base": last.get(4) if diffs else None, "diffs": diffs}
+
+
 def item_history(hist: list[dict], today: str) -> dict:
     """商品コード → {記録日数, 記録中の最安(1kg), 前回の1kg}"""
     by = defaultdict(dict)
@@ -268,7 +292,8 @@ def pages(cfg: dict, data: dict) -> list[dict]:
             "title": k["title"], "description": k["description"],
             "context": {"kind": k, "kinds": kinds, "bands": bands, "total": len(mine),
                         "postage_extra": len(mine) - len(ranked), "days": days,
-                        "chart": chart(cfg, mh.get(k["id"], {}))},
+                        "chart": chart(cfg, mh.get(k["id"], {})),
+                        "weekly": weekly(cfg, mh.get(k["id"], {}))},
         })
     out.append({"path": "about/index.html", "template": "about.html", "title": "このサイトについて",
                 "description": "お米の最安値ウォッチの集め方・比べ方・注意点。",

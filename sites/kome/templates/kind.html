@@ -24,7 +24,16 @@
     {% for l in chart.lines %}<polyline class="l{{ loop.index0 }}" fill="none" stroke-width="2.5" stroke-linejoin="round" points="{{ l.points }}"/>{% endfor %}
   </svg>
   <p class="key">{% for l in chart.lines %}<span><i class="k{{ loop.index0 }}"></i>{{ l.label }}</span>{% endfor %}</p>
-  {% else %}
+  {% endif %}
+  {% if weekly %}
+  {% if weekly.diffs %}<p class="summary">4週前（{{ weekly.base[5:] | replace('-', '/') }}）とくらべると、{% for d in weekly.diffs %}{{ d.label }}は{{ d.old | yen }}→{{ d.new | yen }}（{% if d.diff > 0 %}{{ d.diff | yen }}上がり{% elif d.diff < 0 %}{{ (0 - d.diff) | yen }}下がり{% else %}変わらず{% endif %}）{{ "、" if not loop.last else "です。" }}{% endfor %}</p>{% endif %}
+  <div class="wk-wrap"><table class="wk">
+    <caption>週ごとの1kgあたり相場（送料込み・中央値、7日ごと）</caption>
+    <thead><tr><th scope="col">日付</th>{% for l in weekly.labels %}<th scope="col">{{ l }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in weekly.rows %}<tr><th scope="row">{{ r.date[5:] | replace('-', '/') }}</th>{% for v in r.vals %}<td>{{ v | yen if v else "—" }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  {% if not chart %}
   <p class="since">値段の記録は{{ (days[0] if days else data.fetched_at[:10]) | replace('-', '/') }}から始めました。2日分たまったら、ここに1kgあたり相場の推移が出ます。</p>
   {% endif %}
 </section>
