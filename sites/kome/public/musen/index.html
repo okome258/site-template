@@ -31,6 +31,11 @@
 .trend .key { display: flex; gap: 14px; font-size: 12px; color: var(--muted); }
 .trend .k0 { background: var(--accent); } .trend .k1 { background: #b88a1e; } .trend .k2 { background: #6f655d; }
 .trend .key i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 4px; }
+.wk-wrap { overflow-x: auto; margin-top: 10px; }
+.wk { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+.wk caption { text-align: left; font-size: 12px; color: var(--muted); padding-bottom: 4px; }
+.wk th, .wk td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: right; white-space: nowrap; }
+.wk th[scope="row"], .wk thead th:first-child { text-align: left; font-weight: 500; }
 .since { font-size: 13px; background: var(--panel); border-radius: 8px; padding: 8px 12px; }
 </style>
 </head>
@@ -40,7 +45,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="../"><span class="logo-text">お米の最安値ウォッチ</span></a>
-<span class="tagline">そのお米、今が買い時？</span>    <span class="hdr-info"><span class="updated" data-ts="2026-12-07T09:25+09:00"><b>2026/12/07 09:25</b> 更新<span class="ago"></span></span></span>
+<span class="tagline">そのお米、今が買い時？</span>    <span class="hdr-info"><span class="updated" data-ts="2026-12-07T10:29+09:00"><b>2026/12/07 10:29</b> 更新<span class="ago"></span></span></span>
   </div>
 </header>
 <div class="tabs-wrap"><nav class="tabs" aria-label="種類">
@@ -58,7 +63,7 @@
 </aside>
 <main>
 <h1>無洗米、いま1kgいくら？</h1>
-<p class="lead">楽天市場の無洗米56件を、送料込みの1kgあたりの値段で安い順に並べました。毎朝取り直しています。</p>
+<p class="lead">楽天市場の無洗米54件を、送料込みの1kgあたりの値段で安い順に並べました。毎朝取り直しています。</p>
 
 <dl class="market" aria-label="今日の相場">
 <div><dt>5kg前後の相場</dt><dd>690円<small>/kg</small></dd></div><div><dt>10kg前後の相場</dt><dd>528円<small>/kg</small></dd></div><div><dt>20kg以上の相場</dt><dd>428円<small>/kg</small></dd></div></dl>
@@ -72,10 +77,15 @@
   <svg viewBox="0 0 640 200" role="img" aria-label="無洗米の1kgあたり相場の推移">
 <line class="ax" x1="48" x2="628" y1="155.30769230769232" y2="155.30769230769232"/><text x="42" y="159.30769230769232" text-anchor="end">360</text><line class="ax" x1="48" x2="628" y1="93.0" y2="93.0"/><text x="42" y="97.0" text-anchor="end">552</text><line class="ax" x1="48" x2="628" y1="30.692307692307697" y2="30.692307692307697"/><text x="42" y="34.69230769230769" text-anchor="end">743</text><text x="48.0" y="194" text-anchor="start">10/10</text><text x="628.0" y="194" text-anchor="end">12/07</text><polyline class="l0" fill="none" stroke-width="2.5" stroke-linejoin="round" points="48.0,37.9 58.0,53.1 68.0,62.3 78.0,62.3 88.0,62.3 98.0,62.3 108.0,62.3 118.0,65.5 128.0,47.9 138.0,47.9 148.0,47.9 158.0,47.9 168.0,46.0 178.0,46.0 188.0,30.7 198.0,51.8 208.0,47.9 218.0,47.9 228.0,47.9 238.0,51.8 248.0,51.8 258.0,47.9 268.0,46.0 278.0,60.6 288.0,56.7 298.0,46.0 308.0,69.1 318.0,46.0 328.0,43.7 338.0,55.7 348.0,55.7 358.0,47.9 368.0,63.2 378.0,73.6 388.0,77.2 398.0,63.2 408.0,63.2 418.0,47.9 428.0,81.1 438.0,81.1 448.0,78.5 458.0,78.5 468.0,63.2 478.0,63.2 488.0,51.8 498.0,67.1 508.0,63.2 518.0,77.2 528.0,46.0 538.0,55.7 548.0,42.4 558.0,47.9 568.0,51.8 578.0,47.9 588.0,47.9 598.0,47.9 608.0,47.9 618.0,47.9 628.0,47.9"/><polyline class="l1" fill="none" stroke-width="2.5" stroke-linejoin="round" points="48.0,99.0 58.0,97.4 68.0,99.0 78.0,85.4 88.0,85.4 98.0,91.9 108.0,97.4 118.0,90.9 128.0,94.1 138.0,89.6 148.0,89.6 158.0,90.9 168.0,94.1 178.0,97.4 188.0,97.4 198.0,97.4 208.0,100.6 218.0,97.4 228.0,94.1 238.0,97.4 248.0,97.4 258.0,97.4 268.0,97.4 278.0,97.4 288.0,97.4 298.0,97.4 308.0,99.0 318.0,95.8 328.0,94.1 338.0,97.4 348.0,97.4 358.0,97.4 368.0,97.4 378.0,97.4 388.0,97.4 398.0,97.4 408.0,97.4 418.0,97.4 428.0,95.8 438.0,97.4 448.0,97.4 458.0,99.0 468.0,97.4 478.0,97.4 488.0,97.4 498.0,97.4 508.0,97.4 518.0,100.6 528.0,97.4 538.0,97.4 548.0,103.9 558.0,97.4 568.0,100.6 578.0,97.4 588.0,100.6 598.0,103.9 608.0,100.6 618.0,97.4 628.0,100.6"/><polyline class="l2" fill="none" stroke-width="2.5" stroke-linejoin="round" points="48.0,117.6 58.0,122.8 68.0,122.8 78.0,119.5 88.0,122.8 98.0,122.8 108.0,135.1 118.0,127.3 128.0,146.2 138.0,130.6 148.0,137.4 158.0,142.3 168.0,134.2 178.0,137.4 188.0,122.8 198.0,132.5 208.0,136.4 218.0,138.4 228.0,135.8 238.0,126.0 248.0,116.3 258.0,127.3 268.0,120.8 278.0,132.5 288.0,132.5 298.0,132.5 308.0,122.8 318.0,148.1 328.0,122.8 338.0,132.5 348.0,132.5 358.0,122.8 368.0,135.1 378.0,127.3 388.0,131.6 398.0,132.5 408.0,132.5 418.0,122.8 428.0,122.8 438.0,122.8 448.0,132.5 458.0,118.9 468.0,132.5 478.0,122.8 488.0,120.2 498.0,142.3 508.0,155.3 518.0,155.3 528.0,127.3 538.0,129.3 548.0,130.6 558.0,129.3 568.0,122.8 578.0,133.2 588.0,124.1 598.0,124.1 608.0,142.3 618.0,131.6 628.0,133.2"/>  </svg>
   <p class="key"><span><i class="k0"></i>5kg前後</span><span><i class="k1"></i>10kg前後</span><span><i class="k2"></i>20kg以上</span></p>
+<p class="summary">4週前（11/09）とくらべると、5kg前後は666円→690円（24円上がり）、10kg前後は538円→528円（10円下がり）、20kg以上は430円→428円（2円下がり）です。</p>  <div class="wk-wrap"><table class="wk">
+    <caption>週ごとの1kgあたり相場（送料込み・中央値、7日ごと）</caption>
+    <thead><tr><th scope="col">日付</th><th scope="col">5kg前後</th><th scope="col">10kg前後</th><th scope="col">20kg以上</th></tr></thead>
+    <tbody><tr><th scope="row">12/07</th><td>690円</td><td>528円</td><td>428円</td></tr><tr><th scope="row">11/30</th><td>690円</td><td>538円</td><td>440円</td></tr><tr><th scope="row">11/23</th><td>678円</td><td>538円</td><td>468円</td></tr><tr><th scope="row">11/16</th><td>690円</td><td>538円</td><td>460円</td></tr><tr><th scope="row">11/09</th><td>666円</td><td>538円</td><td>430円</td></tr><tr><th scope="row">11/02</th><td>651円</td><td>538円</td><td>430円</td></tr><tr><th scope="row">10/26</th><td>690円</td><td>528円</td><td>418円</td></tr><tr><th scope="row">10/19</th><td>690円</td><td>562円</td><td>436円</td></tr></tbody>
+  </table></div>
 </section>
 
 <section class="band" id="b5">
-  <h2>5kg前後で安い順<small>送料込み6件中</small></h2>
+  <h2>5kg前後で安い順<small>送料込み5件中</small></h2>
   <ol class="rank-list">
     <li class="rank-item">
       <div class="rank-top">
@@ -157,34 +167,8 @@
     </li>
     <li class="rank-item">
       <div class="rank-top">
-        <a class="rank-thumb" href="https://hb.afl.rakuten.co.jp/hgc/g00q4kso.ia3305e6.g00q4kso.ia3310d9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmyyuk005%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fhseason%2Fi%2F10000771%2F&amp;rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7" target="_blank" rel="sponsored noopener">
-<img class="rank-img" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/06298676/muyukiwakas_5new.jpg?_ex=240x240" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">          <span class="rank-no">4</span>
-        </a>
-        <div class="rank-body">
-          <div class="rank-score">690円<small> / kg</small>
-          </div>
-          <p class="rank-name" title="新米 令和8年産無洗米 山形県産 雪若丸 ゆきわかまる 5kg【送料無料】 [北海道沖縄へのお届けは別途送料760円] 【コンビニ受取 コンビニ決済 後払い 可】">新米 令和8年産無洗米 山形県産 雪若丸 ゆきわかまる 5kg</p>
-          <div class="kome-tags">
-<span class="tag">雪若丸</span><span class="tag new">令和8年産</span>          </div>
-          <div class="rank-meta"><span>ハーベストシーズン</span><span>★4.67（66件）</span></div>
-        </div>
-      </div>
-      <dl class="stats">
-        <div><dt>値段</dt><dd>3,450円</dd></div>
-        <div><dt>量</dt><dd>5kg</dd></div>
-        <div><dt>ポイント</dt><dd>1倍</dd></div>
-      </dl>
-      <a class="btn btn-block" href="https://hb.afl.rakuten.co.jp/hgc/g00q4kso.ia3305e6.g00q4kso.ia3310d9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmyyuk005%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fhseason%2Fi%2F10000771%2F&amp;rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7" target="_blank" rel="sponsored noopener">楽天市場で見る</a>
-      <div class="others">
-        <span>ほかの店でも探す</span>
-        <a href="https://shopping.yahoo.co.jp/search?p=%E9%9B%AA%E8%8B%A5%E4%B8%B8%205kg" target="_blank" rel="noopener">Yahoo!ショッピング</a>
-        <a href="https://www.amazon.co.jp/s?k=%E9%9B%AA%E8%8B%A5%E4%B8%B8%205kg" target="_blank" rel="noopener">Amazon</a>
-      </div>
-    </li>
-    <li class="rank-item">
-      <div class="rank-top">
         <a class="rank-thumb" href="https://hb.afl.rakuten.co.jp/hgc/g00q4kso.ia3305e6.g00q4kso.ia3310d9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnhn005%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fhseason%2Fi%2F10000363%2F&amp;rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7" target="_blank" rel="sponsored noopener">
-<img class="rank-img" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/04362342/muhaenuki_5k1_s_r5.jpg?_ex=240x240" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">          <span class="rank-no">5</span>
+<img class="rank-img" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/04362342/muhaenuki_5k1_s_r5.jpg?_ex=240x240" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">          <span class="rank-no">4</span>
         </a>
         <div class="rank-body">
           <div class="rank-score">708円<small> / kg</small>
@@ -210,7 +194,7 @@
     <li class="rank-item">
       <div class="rank-top">
         <a class="rank-thumb" href="https://hb.afl.rakuten.co.jp/hgc/g00q4kso.ia3305e6.g00q4kso.ia3310d9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhseason%2Fmnhy005%2F&amp;m=http%3A%2F%2Fm.rakuten.co.jp%2Fhseason%2Fi%2F10000382%2F&amp;rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7" target="_blank" rel="sponsored noopener">
-<img class="rank-img" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/04352824/mu_yumepirika_h5k_s.jpg?_ex=240x240" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">          <span class="rank-no">6</span>
+<img class="rank-img" src="https://thumbnail.image.rakuten.co.jp/@0_mall/hseason/cabinet/00208353/04352824/mu_yumepirika_h5k_s.jpg?_ex=240x240" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">          <span class="rank-no">5</span>
         </a>
         <div class="rank-body">
           <div class="rank-score">740円<small> / kg</small>
@@ -898,7 +882,7 @@
 
 <h2>この並びについて</h2>
 <div class="note">
-  楽天市場の商品名から量を読み取り、値段 ÷ 量で1kgあたりを出しています。送料込みの商品だけを順位にしていて、送料別の22件は外しています（送料が地域で変わるため）。
+  楽天市場の商品名から量を読み取り、値段 ÷ 量で1kgあたりを出しています。送料込みの商品だけを順位にしていて、送料別の21件は外しています（送料が地域で変わるため）。
   送料込みでも北海道・沖縄・離島は別料金のことがあります。味や精米日は比べていないので、買う前にリンク先で確かめてください。<a href="../about/">集め方の詳細</a>
 </div>
 </main>
@@ -907,7 +891,7 @@
   <div class="wrap">
     <p class="small">姉妹サイト: <a href="https://furusato.otokuest.com/">ふるさと納税 量くらべ</a> ／ <a href="https://jikyu.otokuest.com/">業界別 実質時給ランキング</a> ／ <a href="https://luck.otokuest.com/">本気の「運」攻略戦略</a></p>
     <p class="small">当サイトはアフィリエイト広告（楽天アフィリエイト等）を利用しています。リンク先での購入・寄付により当サイトに収益が発生する場合があります。</p>
-    <p class="small">掲載情報は自動取得したものです。最新の価格・内容は必ずリンク先でご確認ください。最終更新: 2026/12/07 09:25</p>
+    <p class="small">掲載情報は自動取得したものです。最新の価格・内容は必ずリンク先でご確認ください。最終更新: 2026/12/07 10:29</p>
     <p class="small"><a href="https://developers.rakuten.com/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></p>
     <p class="small">&copy; 2026 お米の最安値ウォッチ</p>
   </div>
