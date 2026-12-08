@@ -113,3 +113,42 @@ def test_generate_gives_up_before_deadline(monkeypatch):
     monkeypatch.setattr(gemini.requests, "post", lambda *a, **k: (_ for _ in ()).throw(AssertionError("呼ばない")))
     with pytest.raises(gemini.GeminiError):
         gemini.generate_json("p", model="m", deadline=_t.monotonic() + 10)
+
+
+def test_rank_models_fallback_order():
+    from core.gemini import rank_models
+    ms = [{"name": "models/gemini-9.0-flash-lite", "supportedGenerationMethods": ["generateContent"]},
+          {"name": "models/gemini-3.5-flash", "supportedGenerationMethods": ["generateContent"]},
+          {"name": "models/gemini-3.8-flash", "supportedGenerationMethods": ["generateContent"]},
+          {"name": "models/gemini-4.0-flash-preview", "supportedGenerationMethods": ["generateContent"]}]
+    assert rank_models(ms) == ["gemini-3.8-flash", "gemini-3.5-flash", "gemini-9.0-flash-lite"]
+
+
+def test_429_per_day_switches_model(monkeypatch):
+    """1日の上限(429 PerDay)なら待たずに次のモデルで書く。"""
+    import importlib.util
+    import time as _t
+    from core import gemini
+    from pathlib import Path as _P
+    spec = importlib.util.spec_from_file_location("wc", _P(__file__).resolve().parent.parent / "scripts" / "write_column.py")
+    wc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wc)
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy")
+    slept = []
+    monkeypatch.setattr(gemini.time, "sleep", lambda s: slept.append(s))
+
+    class R:
+        def __init__(self, code, body):
+            self.status_code, self._b = code, body
+
+        def json(self):
+            return self._b
+
+    def fake_post(url, **k):
+        if "/models/a:" in url:
+            return R(429, {"error": {"status": "RESOURCE_EXHAUSTED", "details": [
+                {"violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}})
+        return R(200, {"candidates": [{"content": {"parts": [{"text": '{"ok": 1}'}]}}]})
+    monkeypatch.setattr(gemini.requests, "post", fake_post)
+    out, m = wc.ask("p", ["a", "b"], "a", _t.monotonic() + 300)
+    assert out == {"ok": 1} and m == "b" and slept == []

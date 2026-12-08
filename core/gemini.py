@@ -33,6 +33,24 @@ def _version(name: str) -> tuple:
     return (float(m.group(1)) if m else 0.0,)
 
 
+def rank_models(models: list[dict]) -> list[str]:
+    """models.list の結果から、使ってよいモデル名を優先順に並べる。
+
+    1番手は新しい flash(lite 等は除く)。2番手以降は古い flash、最後に lite。
+    無料枠の回数はモデルごとに別なので、1つが 429(使い切り)でも次のモデルで書ける(2026-12-09)。
+    """
+    main, lite = [], []
+    for m in models:
+        name = m.get("name", "").removeprefix("models/")
+        if "generateContent" not in (m.get("supportedGenerationMethods") or []) or "flash" not in name:
+            continue
+        if any(w in name for w in ("preview", "exp", "image", "tts", "live", "audio", "thinking")):
+            continue
+        (lite if "lite" in name else main).append(name)
+    key = lambda n: (_version(n), -len(n))  # noqa: E731
+    return sorted(main, key=key, reverse=True) + sorted(lite, key=key, reverse=True)
+
+
 def pick_model(models: list[dict]) -> str:
     """models.list の結果から使うモデル名(models/... の後ろ)を選ぶ。"""
     ok = []
@@ -58,6 +76,32 @@ def model_name() -> str:
     if r.status_code != 200:
         raise GeminiError(f"models.list が HTTP {r.status_code}")
     return pick_model(r.json().get("models", []))
+
+
+def model_names(limit: int = 3) -> list[str]:
+    """使うモデルを優先順に最大 limit 個。GEMINI_MODEL があればそれを先頭にする。"""
+    env = os.environ.get("GEMINI_MODEL", "").strip().removeprefix("models/")
+    try:
+        r = requests.get(f"{API}/models", params={"pageSize": 200}, headers={"x-goog-api-key": _key()}, timeout=30)
+        ranked = rank_models(r.json().get("models", [])) if r.status_code == 200 else []
+    except (requests.RequestException, ValueError):
+        ranked = []
+    names = ([env] if env else []) + [n for n in ranked if n != env]
+    if not names:
+        names = [model_name()]  # 理由つきの例外を出す
+    return names[:limit]
+
+
+def _reason(r) -> str:
+    """エラー応答から、原因が分かる短い説明(1日の上限か1分の上限か等)を取り出す。キーは含まれない。"""
+    try:
+        err = r.json().get("error", {})
+    except ValueError:
+        return ""
+    ids = [v.get("quotaId", "") for d in err.get("details", []) for v in d.get("violations", []) if v.get("quotaId")]
+    if ids:
+        return ids[0]
+    return (err.get("status") or "")[:60]
 
 
 def generate_json(prompt: str, model: str | None = None, temperature: float = 0.6, retries: int = 1,
@@ -100,9 +144,12 @@ def generate_json(prompt: str, model: str | None = None, temperature: float = 0.
                 last = "HTTP 400(thinkingConfig を外して再試行)"
                 continue
             else:
-                last = f"HTTP {r.status_code}"
+                why = _reason(r)
+                last = f"HTTP {r.status_code}" + (f" {why}" if why else "")
                 if r.status_code not in (429, 500, 503):
                     break
+                if r.status_code == 429 and "PerDay" in why:
+                    break  # 1日の上限を使い切った。待っても戻らないので次のモデルへ
         if i < retries:
             wait = 20 * (i + 1)
             if deadline and deadline - time.monotonic() - wait < 30:

@@ -49,6 +49,23 @@ def next_topic(cfg: dict, mod, data: dict, cdir: Path):
     return columns, None, None
 
 
+def ask(prompt: str, models: list[str], first: str, deadline: float):
+    """混雑(429/503)なら次のモデルで書く。無料枠の回数はモデルごとに別なので、1つ使い切っても書ける。"""
+    order = [first] + [m for m in models if m != first]
+    errs = []
+    for m in order:
+        try:
+            out = gemini.generate_json(prompt, model=m, deadline=deadline)
+            print(f"モデル: {m}")
+            return out, m
+        except gemini.GeminiError as e:
+            errs.append(str(e))
+            print(f"{m} で失敗: {e}")
+            if not any(c in str(e) for c in ("HTTP 429", "HTTP 503", "HTTP 500")):
+                break
+    raise gemini.GeminiError(" / ".join(errs))
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
@@ -75,12 +92,13 @@ def main(argv=None) -> int:
         return 0
 
     deadline = time.monotonic() + 480  # ステップの上限10分より前に必ず終える(失敗の通知を出すため)
-    model = gemini.model_name()
-    print(f"モデル: {model}")
+    models = gemini.model_names()
+    print(f"モデル候補: {models}")
+    model = models[0]
     base = columns.prompt(topic, made["facts"])
     p, probs = base, []
     for i in range(2):  # 点検に落ちたら1回だけ書き直し(ステップの10分の上限に収める)
-        out = gemini.generate_json(p, model=model, deadline=deadline)
+        out, model = ask(p, models, model, deadline)
         probs = columns.check(out, topic, made["facts"], made.get("labels"))
         if not probs:
             path = columns.save(cdir, topic, made, out, model, today)
