@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14 10:18",
+ "checked_at": "2026-12-14 19:10",
  "gsc": "ok",
  "sites": [
   {
@@ -67,9 +67,9 @@
     {
      "url": "https://furusato.otokuest.com/portals/",
      "verdict": "NEUTRAL",
-     "coverage": "URL が Google に認識されていません",
-     "last_crawl": null,
-     "google_canonical": null
+     "coverage": "クロール済み - インデックス未登録",
+     "last_crawl": "2026-12-14T05:21:32Z",
+     "google_canonical": "https://furusato.otokuest.com/portals/"
     },
     {
      "url": "https://furusato.otokuest.com/about/",
@@ -161,9 +161,9 @@
     {
      "url": "https://jikyu.otokuest.com/ai/",
      "verdict": "NEUTRAL",
-     "coverage": "URL が Google に認識されていません",
-     "last_crawl": null,
-     "google_canonical": null
+     "coverage": "クロール済み - インデックス未登録",
+     "last_crawl": "2026-12-14T05:00:59Z",
+     "google_canonical": "https://jikyu.otokuest.com/ai/"
     }
    ],
    "indexed": 0,
@@ -255,6 +255,15 @@
  ],
  "sitemaps": [
   {
+   "path": "https://kome.otokuest.com/sitemap.xml",
+   "last_submitted": "2026-12-14T01:52:54.638Z",
+   "last_downloaded": "2026-12-14T01:52:55.639Z",
+   "pending": false,
+   "errors": "0",
+   "warnings": "0",
+   "submitted": 5
+  },
+  {
    "path": "https://luck.otokuest.com/sitemap.xml",
    "last_submitted": "2026-11-16T06:43:14.886Z",
    "last_downloaded": "2026-12-13T17:45:01.962Z",
@@ -271,15 +280,6 @@
    "errors": "0",
    "warnings": "0",
    "submitted": 41
-  },
-  {
-   "path": "https://kome.otokuest.com/sitemap.xml",
-   "last_submitted": "2026-10-10T13:50:56.193Z",
-   "last_downloaded": "2026-11-19T16:15:08.763Z",
-   "pending": false,
-   "errors": "0",
-   "warnings": "0",
-   "submitted": 5
   },
   {
    "path": "https://jikyu.otokuest.com/sitemap.xml",
