@@ -49,7 +49,7 @@ Cloudflare 側(サイトごとに1回):
 ## 共通で入っているもの
 
 - 全ページ上部とリンクボタンに「PR」表記(ステマ規制対応)、フッターに広告の説明
-- `sitemap.xml` / `robots.txt` / `404.html` / canonical / OGP
+- `sitemap.xml`(lastmod は中身が変わった日。`data/_lastmod.json` にページごとのハッシュを記録) / `robots.txt` / `404.html` / canonical / OGP
 - Cloudflare Web Analytics(token を入れたときだけ読み込む)
 - 楽天のクレジット表記「Supported by Rakuten Developers」
 - 広告リンクは `rel="sponsored noopener"`

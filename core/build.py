@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import shutil
@@ -131,7 +132,37 @@ def default_pages(cfg: dict, data: dict) -> list[dict]:
     return [{"path": "index.html", "template": "index.html", "context": {}}]
 
 
-def write_sitemap(out: Path, site: dict, pages: list[dict], lastmod: str) -> None:
+# ---- sitemap の lastmod を「中身が変わった日」にする ----
+# 毎日の自動更新で全ページの lastmod が毎日「今日」になると、Google は lastmod を当てにしなくなる
+# (中身の変わらない about や年1更新の時給ページまで毎日更新扱い)。
+# 「最終更新: 〜」の時刻を固定して描いたHTMLのハッシュを data/_lastmod.json に残し、
+# ハッシュが前回と同じページは前回の lastmod を使い続ける。
+LASTMOD_FILE = "_lastmod.json"
+FIXED_BUILT_AT = "2000-01-01T00:00+09:00"
+
+
+def load_lastmod(cfg: dict) -> dict:
+    path = cfg["_dir"] / "data" / LASTMOD_FILE
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_lastmod(cfg: dict, rec: dict) -> None:
+    path = cfg["_dir"] / "data" / LASTMOD_FILE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rec, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def page_lastmod(prev: dict, path: str, digest: str, today: str) -> dict:
+    old = prev.get(path)
+    if isinstance(old, dict) and old.get("hash") == digest and old.get("lastmod"):
+        return old
+    return {"hash": digest, "lastmod": today}
+
+
+def write_sitemap(out: Path, site: dict, pages: list[dict], lastmod: str | dict) -> None:
     if not site["base_url"]:
         print("::warning::base_url が未設定なので sitemap.xml を出しません")
         return
@@ -140,7 +171,9 @@ def write_sitemap(out: Path, site: dict, pages: list[dict], lastmod: str) -> Non
         if p.get("noindex"):
             continue
         loc = site["base_url"] + "/" + p["path"].removesuffix("index.html")
-        rows.append(f"  <url><loc>{xml_escape(loc)}</loc><lastmod>{lastmod}</lastmod>"
+        lm = lastmod.get(p["path"], "") if isinstance(lastmod, dict) else lastmod
+        lm_tag = f"<lastmod>{lm}</lastmod>" if lm else ""
+        rows.append(f"  <url><loc>{xml_escape(loc)}</loc>{lm_tag}"
                     f"<changefreq>{p.get('changefreq', 'daily')}</changefreq></url>")
     (out / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -169,6 +202,9 @@ def build_site(slug: str, offline: bool = False) -> None:
             shutil.copytree(static, out, dirs_exist_ok=True)
 
     env = make_env(cfg)
+    today = built.strftime("%Y-%m-%d")
+    prev_lm = load_lastmod(cfg)
+    new_lm: dict = {}
     for p in pages:
         path = p["path"]
         depth = path.count("/")
@@ -181,14 +217,24 @@ def build_site(slug: str, offline: bool = False) -> None:
             "root": "/" if path == "404.html" else ("../" * depth or "./"),
             "noindex": p.get("noindex", False),
         }
-        html = env.get_template(p["template"]).render(
-            site=site, cfg=cfg, data=data, page=page, built_at=built.isoformat(timespec="minutes"),
-            **p.get("context", {}))
+        tmpl = env.get_template(p["template"])
+        ctx = dict(site=site, cfg=cfg, data=data, page=page, **p.get("context", {}))
+        html = tmpl.render(built_at=built.isoformat(timespec="minutes"), **ctx)
         dest = out / path
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(html, encoding="utf-8")
+        if not p.get("noindex"):
+            # 更新時刻だけ違う日は「変わっていない」とみなすため、時刻を固定して描き直して比べる
+            # (ヘッダーの「更新」は data.fetched_at を優先して出すので、そちらも固定する)
+            fctx = dict(ctx)
+            if isinstance(data, dict) and data.get("fetched_at"):
+                fctx["data"] = {**data, "fetched_at": FIXED_BUILT_AT}
+            fixed = tmpl.render(built_at=FIXED_BUILT_AT, **fctx)
+            digest = hashlib.sha256(fixed.encode("utf-8")).hexdigest()[:16]
+            new_lm[path] = page_lastmod(prev_lm, path, digest, today)
 
-    write_sitemap(out, site, pages, built.strftime("%Y-%m-%d"))
+    write_sitemap(out, site, pages, {k: v["lastmod"] for k, v in new_lm.items()})
+    save_lastmod(cfg, new_lm)
     print(f"[{slug}] {len(pages)}ページを生成 → {out.relative_to(ROOT)}")
 
 
