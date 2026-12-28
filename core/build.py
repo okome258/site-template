@@ -20,6 +20,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import re
 import shutil
 import sys
 import traceback
@@ -135,7 +136,9 @@ def default_pages(cfg: dict, data: dict) -> list[dict]:
 # ---- sitemap の lastmod を「中身が変わった日」にする ----
 # 毎日の自動更新で全ページの lastmod が毎日「今日」になると、Google は lastmod を当てにしなくなる
 # (中身の変わらない about や年1更新の時給ページまで毎日更新扱い)。
-# 「最終更新: 〜」の時刻を固定して描いたHTMLのハッシュを data/_lastmod.json に残し、
+# 比べるのは本文(<main>)とタイトル・説明文だけ。メニューの「1万円あたりの最大量」やフッターは全ページ共通で、
+# どこか1カテゴリの順位が動くだけで about やコラムまで毎日「更新」になってしまうため含めない。
+# 「最終更新: 〜」の時刻を固定して描いたHTMLから取ったハッシュを data/_lastmod.json に残し、
 # ハッシュが前回と同じページは前回の lastmod を使い続ける。
 LASTMOD_FILE = "_lastmod.json"
 FIXED_BUILT_AT = "2000-01-01T00:00+09:00"
@@ -153,6 +156,15 @@ def save_lastmod(cfg: dict, rec: dict) -> None:
     path = cfg["_dir"] / "data" / LASTMOD_FILE
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rec, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def content_digest(html: str) -> str:
+    """ページ固有の中身(タイトル・説明文・<main>)だけのハッシュ。<main> が無いページはHTML全体で比べる。"""
+    main = re.search(r"<main\b.*</main>", html, re.S)
+    if main:
+        head = re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', html, re.S)
+        html = "\n".join(head + [main.group(0)])
+    return hashlib.sha256(html.encode("utf-8")).hexdigest()[:16]
 
 
 def page_lastmod(prev: dict, path: str, digest: str, today: str) -> dict:
@@ -230,8 +242,7 @@ def build_site(slug: str, offline: bool = False) -> None:
             if isinstance(data, dict) and data.get("fetched_at"):
                 fctx["data"] = {**data, "fetched_at": FIXED_BUILT_AT}
             fixed = tmpl.render(built_at=FIXED_BUILT_AT, **fctx)
-            digest = hashlib.sha256(fixed.encode("utf-8")).hexdigest()[:16]
-            new_lm[path] = page_lastmod(prev_lm, path, digest, today)
+            new_lm[path] = page_lastmod(prev_lm, path, content_digest(fixed), today)
 
     write_sitemap(out, site, pages, {k: v["lastmod"] for k, v in new_lm.items()})
     save_lastmod(cfg, new_lm)
