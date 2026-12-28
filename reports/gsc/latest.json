@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-21 10:30",
+ "checked_at": "2026-12-28 10:42",
  "gsc": "ok",
  "sites": [
   {
    "slug": "furusato",
    "base": "https://furusato.otokuest.com",
-   "sitemap_urls": 51,
+   "sitemap_urls": 55,
    "indexnow": "HTTP 200",
    "inspect": [
     {
@@ -30,94 +30,94 @@
      "google_canonical": "https://furusato.otokuest.com/changes/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/rice/",
+     "url": "https://furusato.otokuest.com/c/tissue/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-11T22:43:26Z",
-     "google_canonical": "https://furusato.otokuest.com/c/rice/"
+     "last_crawl": "2026-10-12T02:05:55Z",
+     "google_canonical": "https://furusato.otokuest.com/c/tissue/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/beef/",
+     "url": "https://furusato.otokuest.com/c/water/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-11T21:58:07Z",
-     "google_canonical": "https://furusato.otokuest.com/c/beef/"
+     "last_crawl": "2026-10-26T15:54:03Z",
+     "google_canonical": "https://furusato.otokuest.com/c/water/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/pork/",
+     "url": "https://furusato.otokuest.com/c/egg/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-12T00:37:21Z",
-     "google_canonical": "https://furusato.otokuest.com/c/pork/"
+     "last_crawl": "2026-10-11T18:36:16Z",
+     "google_canonical": "https://furusato.otokuest.com/c/egg/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/crab/",
+     "url": "https://furusato.otokuest.com/c/mentaiko/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-26T12:13:55Z",
-     "google_canonical": "https://furusato.otokuest.com/c/crab/"
+     "last_crawl": "2026-10-26T14:43:57Z",
+     "google_canonical": "https://furusato.otokuest.com/c/mentaiko/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/scallop/",
+     "url": "https://furusato.otokuest.com/c/tuna/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-13T01:50:20Z",
-     "google_canonical": "https://furusato.otokuest.com/c/scallop/"
+     "last_crawl": "2026-10-13T16:40:50Z",
+     "google_canonical": "https://furusato.otokuest.com/c/tuna/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/unagi/",
+     "url": "https://furusato.otokuest.com/c/gyutan/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-11T19:31:35Z",
-     "google_canonical": "https://furusato.otokuest.com/c/unagi/"
+     "last_crawl": "2026-10-11T20:26:19Z",
+     "google_canonical": "https://furusato.otokuest.com/c/gyutan/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/chicken/",
+     "url": "https://furusato.otokuest.com/c/gyoza/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-27T12:14:16Z",
-     "google_canonical": "https://furusato.otokuest.com/c/chicken/"
+     "last_crawl": "2026-10-26T14:06:29Z",
+     "google_canonical": "https://furusato.otokuest.com/c/gyoza/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/toilet/",
+     "url": "https://furusato.otokuest.com/c/shine/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-26T05:18:44Z",
-     "google_canonical": "https://furusato.otokuest.com/c/toilet/"
+     "last_crawl": "2026-10-11T18:54:42Z",
+     "google_canonical": "https://furusato.otokuest.com/c/shine/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/beer/",
+     "url": "https://furusato.otokuest.com/c/strawberry/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-11T11:27:04Z",
-     "google_canonical": "https://furusato.otokuest.com/c/beer/"
+     "last_crawl": "2026-10-12T03:35:00Z",
+     "google_canonical": "https://furusato.otokuest.com/c/strawberry/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/shrimp/",
+     "url": "https://furusato.otokuest.com/c/peach/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-12T01:43:42Z",
-     "google_canonical": "https://furusato.otokuest.com/c/shrimp/"
+     "last_crawl": "2026-10-26T13:28:58Z",
+     "google_canonical": "https://furusato.otokuest.com/c/peach/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/salmon/",
+     "url": "https://furusato.otokuest.com/c/udon/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-11T15:32:43Z",
-     "google_canonical": "https://furusato.otokuest.com/c/salmon/"
+     "last_crawl": "2026-10-13T21:13:53Z",
+     "google_canonical": "https://furusato.otokuest.com/c/udon/"
     },
     {
-     "url": "https://furusato.otokuest.com/c/mikan/",
+     "url": "https://furusato.otokuest.com/c/soba/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-10-12T00:59:30Z",
-     "google_canonical": "https://furusato.otokuest.com/c/mikan/"
+     "last_crawl": "2026-10-27T10:51:42Z",
+     "google_canonical": "https://furusato.otokuest.com/c/soba/"
     }
    ],
    "indexed": 0,
    "analytics": {
-    "from": "2026-11-21",
-    "to": "2026-12-18",
+    "from": "2026-11-28",
+    "to": "2026-12-25",
     "clicks": 0,
     "impressions": 0,
     "position": 0,
@@ -138,20 +138,6 @@
      "google_canonical": "https://jikyu.otokuest.com/"
     },
     {
-     "url": "https://jikyu.otokuest.com/yosoku/",
-     "verdict": "NEUTRAL",
-     "coverage": "URL が Google に認識されていません",
-     "last_crawl": null,
-     "google_canonical": null
-    },
-    {
-     "url": "https://jikyu.otokuest.com/ai/",
-     "verdict": "NEUTRAL",
-     "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-12-14T05:00:59Z",
-     "google_canonical": "https://jikyu.otokuest.com/ai/"
-    },
-    {
      "url": "https://jikyu.otokuest.com/chiiki/",
      "verdict": "NEUTRAL",
      "coverage": "URL が Google に認識されていません",
@@ -164,12 +150,26 @@
      "coverage": "URL が Google に認識されていません",
      "last_crawl": null,
      "google_canonical": null
+    },
+    {
+     "url": "https://jikyu.otokuest.com/yosoku/",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "last_crawl": null,
+     "google_canonical": null
+    },
+    {
+     "url": "https://jikyu.otokuest.com/ai/",
+     "verdict": "NEUTRAL",
+     "coverage": "クロール済み - インデックス未登録",
+     "last_crawl": "2026-12-14T05:00:59Z",
+     "google_canonical": "https://jikyu.otokuest.com/ai/"
     }
    ],
    "indexed": 0,
    "analytics": {
-    "from": "2026-11-21",
-    "to": "2026-12-18",
+    "from": "2026-11-28",
+    "to": "2026-12-25",
     "clicks": 0,
     "impressions": 0,
     "position": 0,
@@ -190,20 +190,6 @@
      "google_canonical": "https://kome.otokuest.com/"
     },
     {
-     "url": "https://kome.otokuest.com/musen/",
-     "verdict": "NEUTRAL",
-     "coverage": "URL が Google に認識されていません",
-     "last_crawl": null,
-     "google_canonical": null
-    },
-    {
-     "url": "https://kome.otokuest.com/genmai/",
-     "verdict": "NEUTRAL",
-     "coverage": "クロール済み - インデックス未登録",
-     "last_crawl": "2026-11-03T09:32:47Z",
-     "google_canonical": "https://kome.otokuest.com/genmai/"
-    },
-    {
      "url": "https://kome.otokuest.com/mochi/",
      "verdict": "NEUTRAL",
      "coverage": "クロール済み - インデックス未登録",
@@ -216,12 +202,26 @@
      "coverage": "クロール済み - インデックス未登録",
      "last_crawl": "2026-11-03T08:04:30Z",
      "google_canonical": "https://kome.otokuest.com/about/"
+    },
+    {
+     "url": "https://kome.otokuest.com/musen/",
+     "verdict": "NEUTRAL",
+     "coverage": "URL が Google に認識されていません",
+     "last_crawl": null,
+     "google_canonical": null
+    },
+    {
+     "url": "https://kome.otokuest.com/genmai/",
+     "verdict": "NEUTRAL",
+     "coverage": "クロール済み - インデックス未登録",
+     "last_crawl": "2026-11-03T09:32:47Z",
+     "google_canonical": "https://kome.otokuest.com/genmai/"
     }
    ],
    "indexed": 0,
    "analytics": {
-    "from": "2026-11-21",
-    "to": "2026-12-18",
+    "from": "2026-11-28",
+    "to": "2026-12-25",
     "clicks": 0,
     "impressions": 0,
     "position": 0,
@@ -244,8 +244,8 @@
    ],
    "indexed": 0,
    "analytics": {
-    "from": "2026-11-21",
-    "to": "2026-12-18",
+    "from": "2026-11-28",
+    "to": "2026-12-25",
     "clicks": 0,
     "impressions": 0,
     "position": 0,
