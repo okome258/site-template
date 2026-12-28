@@ -38,12 +38,33 @@
   {% endif %}
 </section>
 
+{% if named %}
+<section class="named">
+  <h2>銘柄がわかるお米だけで見ると</h2>
+  <p>安い順の上のほうには、いくつかのお米を混ぜたブレンド米や、銘柄の書かれていないお米も入ります。商品名に銘柄が書いてあり、ブレンドでないものだけで、量ごとにいちばん安いものを抜き出しました。右の列は、ブレンド米なども含めた全体1位との1kgあたりの差です。</p>
+  <div class="wk-wrap"><table class="wk">
+    <thead><tr><th scope="col">量</th><th scope="col">いちばん安い銘柄米</th><th scope="col">1kgあたり</th><th scope="col">1位との差</th></tr></thead>
+    <tbody>{% for n in named %}<tr><th scope="row">{{ n.band.label }}</th><td>{% if n.rank <= n.band["items"] | length %}<a href="#b{{ n.band.id }}-{{ n.rank }}">{{ n.item.brand }}</a>{% else %}{{ n.item.brand }}{% endif %}{% if n.item.crop %}<br><small>{{ n.item.crop }}</small>{% endif %}</td><td>{{ n.item.per_kg | yen }}</td><td>{% if n.diff %}+{{ n.diff | yen }}<br><small>{{ n.rank }}位</small>{% else %}1位と同じ{% endif %}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% if brands %}
+  {% set lo = brands.rows[0] %}{% set hi = brands.rows[-1] %}
+  <h3>銘柄ごとの相場（{{ brands.label }}）</h3>
+  <p>{{ brands.label }}で3件以上そろった銘柄の1kgあたりの値段です。{% if hi.median > lo.median %}まんなかの値段（中央値）は、{{ lo.brand }}の{{ lo.median | yen }}から{{ hi.brand }}の{{ hi.median | yen }}まで開きがあります。{% endif %}</p>
+  <div class="wk-wrap"><table class="wk">
+    <thead><tr><th scope="col">銘柄</th><th scope="col">中央値</th><th scope="col">いちばん安い</th><th scope="col">件数</th></tr></thead>
+    <tbody>{% for r in brands.rows %}<tr><th scope="row">{{ r.brand }}</th><td>{{ r.median | yen }}</td><td>{{ r.min | yen }}</td><td>{{ r.count }}件</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+  <p class="since">銘柄は商品名から読み取っています。産地や産年、送料の条件は商品ごとに違うので、値段の差がそのまま銘柄の差とは限りません。</p>
+</section>
+{% endif %}
+
 {% for b in bands %}
 <section class="band" id="b{{ b.id }}">
   <h2>{{ b.label }}で安い順<small>送料込み{{ b.count }}件中</small></h2>
   <ol class="rank-list">
   {% for it in b["items"] %}{% set h = it.hist %}
-    <li class="rank-item">
+    <li class="rank-item" id="b{{ b.id }}-{{ loop.index }}">
       <div class="rank-top">
         <a class="rank-thumb" href="{{ it.url }}" target="_blank" rel="sponsored noopener">
           {% if it.image %}<img class="rank-img" src="{{ it.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" width="96" height="96">{% else %}<span class="rank-img"></span>{% endif %}

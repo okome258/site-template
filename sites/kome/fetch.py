@@ -27,7 +27,7 @@ def kind_of(name: str) -> tuple[str, str]:
     無洗米と白米が両方書いてあるものは、白米に入れて「無洗米も選べる」と添える。
     """
     has = lambda *ws: any(w in name for w in ws)
-    if has("もち米", "餅米", "糯米"):
+    if has("もち米", "餅米", "糯米", "もち白米", "もち精米", "もち玄米"):
         return "mochi", ""
     if has("玄米"):
         return "genmai", ("精米も選べる" if has("白米", "精米", "無洗米", "分づき") else "")
@@ -246,6 +246,39 @@ def weekly(cfg: dict, series: dict, n: int = 8) -> dict | None:
             "base": last.get(4) if diffs else None, "diffs": diffs}
 
 
+MIN_BRAND = 3   # 銘柄ごとの相場は、この件数以上そろった銘柄だけ出す(1〜2件では相場と言えないため)
+
+
+def named_best(bands: list[dict]) -> list[dict]:
+    """量の帯ごとに、商品名に銘柄が書いてあるお米(ブレンド米を除く)のいちばん安い1件と、全体1位との差。
+
+    安い順の上位はブレンド米が多く「銘柄がわかるお米だとどこから?」が読み取りにくいため。
+    """
+    out = []
+    for b in bands:
+        rows = b["all"]
+        i = next((i for i, it in enumerate(rows) if it["brand"] and not it["blend"]), None)
+        if i is not None:
+            out.append({"band": b, "item": rows[i], "rank": i + 1, "top": rows[0],
+                        "diff": rows[i]["per_kg"] - rows[0]["per_kg"]})
+    return out
+
+
+def brand_market(bands: list[dict]) -> dict | None:
+    """銘柄ごとの1kgあたり相場。量で単価が変わるので、銘柄米がいちばん多くそろう量の帯1つだけで比べる。"""
+    best = None
+    for b in bands:
+        by = defaultdict(list)
+        for it in b["all"]:
+            if it["brand"] and not it["blend"]:
+                by[it["brand"]].append(it["per_kg"])
+        rows = [{"brand": n, "count": len(v), "min": min(v), "median": _median(v)}
+                for n, v in by.items() if len(v) >= MIN_BRAND]
+        if len(rows) >= 2 and (best is None or sum(r["count"] for r in rows) > sum(r["count"] for r in best["rows"])):
+            best = {"label": b["label"], "rows": sorted(rows, key=lambda r: (r["median"], r["brand"]))}
+    return best
+
+
 def item_history(hist: list[dict], today: str) -> dict:
     """商品コード → {記録日数, 記録中の最安(1kg), 前回の1kg}"""
     by = defaultdict(dict)
@@ -285,7 +318,7 @@ def pages(cfg: dict, data: dict) -> list[dict]:
             rows = sorted((it for it in ranked if band_of(cfg, it["qty_kg"]) == b["id"]),
                           key=lambda it: (it["per_kg"], -it["review_count"]))
             if rows:
-                bands.append({**b, "items": rows[:cfg["top_n"]], "count": len(rows),
+                bands.append({**b, "all": rows, "items": rows[:cfg["top_n"]], "count": len(rows),
                               "median": _median([it["per_kg"] for it in rows])})
         out.append({
             "path": k["path"], "template": "kind.html",
@@ -293,7 +326,8 @@ def pages(cfg: dict, data: dict) -> list[dict]:
             "context": {"kind": k, "kinds": kinds, "bands": bands, "total": len(mine),
                         "postage_extra": len(mine) - len(ranked), "days": days,
                         "chart": chart(cfg, mh.get(k["id"], {})),
-                        "weekly": weekly(cfg, mh.get(k["id"], {}))},
+                        "weekly": weekly(cfg, mh.get(k["id"], {})),
+                        "named": named_best(bands), "brands": brand_market(bands)},
         })
     out.append({"path": "about/index.html", "template": "about.html", "title": "このサイトについて",
                 "description": "お米の最安値ウォッチの集め方・比べ方・注意点。",
