@@ -319,6 +319,33 @@
      "market_pct": 49
     },
     {
+     "code": "f082295-inashiki:10000195",
+     "name": "【令和8年産】ミルキークイーンのふるさと『稲敷市』からふっくらもっちりミルキークイーン10kg_ 米 こめ お米 精米 精白米 白米 ミルキークイーン ブランド米 人気 おすすめ 送料無料 贈答【配送不可地域：離島・沖縄県】【1083437】",
+     "price": 15000,
+     "qty": 10.0,
+     "evidence": "10kg",
+     "per10k": 6.667,
+     "unit_price": 1500,
+     "shop": "茨城県稲敷市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00so86o.ia330577.g00so86o.ia331f7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082295-inashiki%2F1083437%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082295-inashiki%2Fi%2F10000195%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "稲敷市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082295-inashiki/cabinet/0148_1083437_01.jpg?_ex=240x240",
+     "review_avg": 4.47,
+     "review_count": 85,
+     "wakeari": false,
+     "vs_median": 1.13,
+     "change": {
+      "price": 14000,
+      "qty": 10.0,
+      "since": "2026-10-10",
+      "changed": "2026-12-14",
+      "per10k_pct": -7
+     },
+     "market_yen": 7090.0,
+     "market_pct": 47
+    },
+    {
      "code": "f333468-wake:10000581",
      "name": "【令和8年産】無洗米こしひかり10kg(5kg×2袋)岡山県産のおいしい米【1788850】",
      "price": 15000,
@@ -438,33 +465,6 @@
      },
      "market_yen": 10630.0,
      "market_pct": 47
-    },
-    {
-     "code": "f204811-ikeda:10000349",
-     "name": "米 令和8年 俺のれんげ米 コシヒカリ 11kg [田中学 長野県 池田町 48110685] 令和8年産 米 お米 こしひかり 11キロ 白米 精米 ごはん ご飯",
-     "price": 17000,
-     "qty": 11.0,
-     "evidence": "11キロ",
-     "per10k": 6.471,
-     "unit_price": 1545,
-     "shop": "長野県池田町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t8b4o.ia330d9f.g00t8b4o.ia331780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff204811-ikeda%2F48110084%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff204811-ikeda%2Fi%2F10000349%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "池田町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f204811-ikeda/cabinet/yui2022/48110084.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 1.1,
-     "change": {
-      "price": 16000,
-      "qty": 11.0,
-      "since": "2026-10-10",
-      "changed": "2026-12-31",
-      "per10k_pct": -6
-     },
-     "market_yen": 7800.0,
-     "market_pct": 46
     },
     {
      "code": "f333468-wake:10000586",
@@ -705,8 +705,8 @@
    "ranked": 46,
    "dropped": {
     "対象外の商品": 13,
-    "選択式": 98,
-    "量が複数": 9,
+    "選択式": 97,
+    "量が複数": 10,
     "量なし": 1
    },
    "summary": {
@@ -716,7 +716,7 @@
     "max_unit_price": 3385,
     "towns": 32
    },
-   "popularity": 2093
+   "popularity": 2178
   },
   "beef": {
    "items": [
@@ -736,7 +736,7 @@
      "review_avg": 3.67,
      "review_count": 3,
      "wakeari": true,
-     "vs_median": 1.75,
+     "vs_median": 1.8,
      "market_yen": 11860.0,
      "market_pct": 91
     },
@@ -756,7 +756,7 @@
      "review_avg": 4.67,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 1.73,
+     "vs_median": 1.77,
      "change": {
       "price": 10000,
       "qty": 1.0,
@@ -783,7 +783,7 @@
      "review_avg": 4.42,
      "review_count": 66,
      "wakeari": false,
-     "vs_median": 1.63,
+     "vs_median": 1.67,
      "market_yen": 11860.0,
      "market_pct": 85
     },
@@ -803,7 +803,7 @@
      "review_avg": 5.0,
      "review_count": 7,
      "wakeari": false,
-     "vs_median": 1.58,
+     "vs_median": 1.62,
      "market_yen": 9880.0,
      "market_pct": 82
     },
@@ -823,7 +823,7 @@
      "review_avg": 4.0,
      "review_count": 1,
      "wakeari": false,
-     "vs_median": 1.58,
+     "vs_median": 1.62,
      "market_yen": 9880.0,
      "market_pct": 82
     },
@@ -843,7 +843,7 @@
      "review_avg": 4.0,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 1.51,
+     "vs_median": 1.55,
      "market_yen": 17290.0,
      "market_pct": 79
     },
@@ -863,7 +863,7 @@
      "review_avg": 4.31,
      "review_count": 75,
      "wakeari": true,
-     "vs_median": 1.46,
+     "vs_median": 1.5,
      "change": {
       "price": 15000,
       "qty": 1.0,
@@ -890,7 +890,7 @@
      "review_avg": 4.82,
      "review_count": 11,
      "wakeari": false,
-     "vs_median": 1.46,
+     "vs_median": 1.5,
      "market_yen": 29640.0,
      "market_pct": 76
     },
@@ -910,7 +910,7 @@
      "review_avg": 4.67,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 1.46,
+     "vs_median": 1.5,
      "market_yen": 9880.0,
      "market_pct": 76
     },
@@ -930,7 +930,7 @@
      "review_avg": 4.79,
      "review_count": 14,
      "wakeari": false,
-     "vs_median": 1.45,
+     "vs_median": 1.48,
      "change": {
       "price": 12500,
       "qty": 0.8,
@@ -957,7 +957,7 @@
      "review_avg": 4.08,
      "review_count": 24,
      "wakeari": false,
-     "vs_median": 1.36,
+     "vs_median": 1.39,
      "change": {
       "price": 13000,
       "qty": 1.0,
@@ -984,7 +984,7 @@
      "review_avg": 4.44,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 1.27,
+     "vs_median": 1.3,
      "market_yen": 11860.0,
      "market_pct": 66
     },
@@ -1004,7 +1004,7 @@
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": false,
-     "vs_median": 1.2,
+     "vs_median": 1.23,
      "market_yen": 11860.0,
      "market_pct": 62
     },
@@ -1024,7 +1024,7 @@
      "review_avg": 4.37,
      "review_count": 165,
      "wakeari": false,
-     "vs_median": 1.19,
+     "vs_median": 1.22,
      "market_yen": 15810.0,
      "market_pct": 62
     },
@@ -1044,7 +1044,7 @@
      "review_avg": 4.72,
      "review_count": 144,
      "wakeari": false,
-     "vs_median": 1.19,
+     "vs_median": 1.22,
      "market_yen": 9880.0,
      "market_pct": 62
     },
@@ -1064,7 +1064,7 @@
      "review_avg": 2.83,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 1.19,
+     "vs_median": 1.22,
      "market_yen": 9880.0,
      "market_pct": 62
     },
@@ -1084,7 +1084,7 @@
      "review_avg": 4.83,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 1.17,
+     "vs_median": 1.2,
      "market_yen": 7900.0,
      "market_pct": 61
     },
@@ -1104,7 +1104,7 @@
      "review_avg": 4.25,
      "review_count": 4,
      "wakeari": true,
-     "vs_median": 1.14,
+     "vs_median": 1.17,
      "change": {
       "price": 23000,
       "qty": 1.5,
@@ -1131,7 +1131,7 @@
      "review_avg": 4.25,
      "review_count": 4,
      "wakeari": true,
-     "vs_median": 1.07,
+     "vs_median": 1.09,
      "change": {
       "price": 23000,
       "qty": 1.35,
@@ -1158,7 +1158,7 @@
      "review_avg": 4.65,
      "review_count": 71,
      "wakeari": false,
-     "vs_median": 1.06,
+     "vs_median": 1.08,
      "change": {
       "price": 16500,
       "qty": 1.0,
@@ -1185,7 +1185,7 @@
      "review_avg": 4.38,
      "review_count": 39,
      "wakeari": false,
-     "vs_median": 1.06,
+     "vs_median": 1.08,
      "market_yen": 14820.0,
      "market_pct": 55
     },
@@ -1205,7 +1205,7 @@
      "review_avg": 4.32,
      "review_count": 56,
      "wakeari": false,
-     "vs_median": 1.04,
+     "vs_median": 1.06,
      "market_yen": 5930.0,
      "market_pct": 54
     },
@@ -1225,7 +1225,7 @@
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": false,
-     "vs_median": 1.04,
+     "vs_median": 1.06,
      "market_yen": 5930.0,
      "market_pct": 54
     },
@@ -1245,7 +1245,7 @@
      "review_avg": 4.5,
      "review_count": 10,
      "wakeari": false,
-     "vs_median": 1.01,
+     "vs_median": 1.04,
      "market_yen": 15810.0,
      "market_pct": 53
     },
@@ -1265,7 +1265,7 @@
      "review_avg": 3.76,
      "review_count": 157,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 1.02,
      "change": {
       "price": 15000,
       "qty": 1.0,
@@ -1292,7 +1292,7 @@
      "review_avg": 4.67,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 0.98,
+     "vs_median": 1.0,
      "change": {
       "price": 12000,
       "qty": 0.9,
@@ -1319,7 +1319,7 @@
      "review_avg": 4.77,
      "review_count": 310,
      "wakeari": true,
-     "vs_median": 0.95,
+     "vs_median": 0.97,
      "market_yen": 4940.0,
      "market_pct": 49
     },
@@ -1339,7 +1339,7 @@
      "review_avg": 4.25,
      "review_count": 169,
      "wakeari": true,
-     "vs_median": 0.95,
+     "vs_median": 0.97,
      "market_yen": 6920.0,
      "market_pct": 49
     },
@@ -1359,7 +1359,7 @@
      "review_avg": 4.63,
      "review_count": 57,
      "wakeari": false,
-     "vs_median": 0.95,
+     "vs_median": 0.97,
      "market_yen": 9880.0,
      "market_pct": 49
     },
@@ -1379,27 +1379,27 @@
      "review_avg": 4.86,
      "review_count": 50,
      "wakeari": true,
-     "vs_median": 0.95,
+     "vs_median": 0.97,
      "market_yen": 5930.0,
      "market_pct": 49
     }
    ],
    "candidates": 153,
-   "ranked": 50,
+   "ranked": 51,
    "dropped": {
+    "対象外の商品": 35,
     "選択式": 60,
-    "対象外の商品": 36,
     "量が複数": 5,
     "量なし": 2
    },
    "summary": {
-    "median_per10k": 0.526,
+    "median_per10k": 0.514,
     "median_unit_price": 19444,
     "min_unit_price": 10833,
     "max_unit_price": 30000,
-    "towns": 41
+    "towns": 42
    },
-   "popularity": 2072
+   "popularity": 2079
   },
   "pork": {
    "items": [
@@ -1786,6 +1786,26 @@
      "market_pct": 61
     },
     {
+     "code": "f015784-shiraoi:10001525",
+     "name": "北海道産 白老豚 ウデ 小間切れ スライス 400g×6パックウデ うで肉 豚スライス 豚肉 白老豚 白老 北海道 北海道ふるさと納税 白老 ふるさと納税 北海道",
+     "price": 12000,
+     "qty": 2.4,
+     "evidence": "400g×6",
+     "per10k": 2.0,
+     "unit_price": 5000,
+     "shop": "北海道白老町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tga9o.ia330b83.g00tga9o.ia331012/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff015784-shiraoi%2Fbv013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff015784-shiraoi%2Fi%2F10001525%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "白老町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f015784-shiraoi/cabinet/item6/imgrc0090778756.jpg?_ex=240x240",
+     "review_avg": 4.75,
+     "review_count": 4,
+     "wakeari": false,
+     "vs_median": 1.25,
+     "market_yen": 7270.0,
+     "market_pct": 61
+    },
+    {
      "code": "f452017-miyazaki:10001831",
      "name": "宮崎県産 豚しゃぶ セット 合計4kg 豚肉 肉 豚 精肉 セット 詰め合わせ 食べ比べ 国産 国産豚 しゃぶしゃぶ ロース 肩ロース バラ こま切れ 小分け 便利 ストック パック 小分けパック 使い勝手 普段使い 料理 アレンジ 豚汁 キムチ鍋 炒め物 グルメ 宮崎市",
      "price": 20000,
@@ -2052,33 +2072,13 @@
      "vs_median": 0.96,
      "market_yen": 6060.0,
      "market_pct": 47
-    },
-    {
-     "code": "f324493-ohnan:10000043",
-     "name": "豚肉 石見ポークミンチ・小間切れセット合計2kg（ミンチ500g×2P、小間切れ500g×2P）",
-     "price": 13000,
-     "qty": 2.0,
-     "evidence": "合計2kg",
-     "per10k": 1.538,
-     "unit_price": 6500,
-     "shop": "島根県邑南町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tgmwo.ia330b58.g00tgmwo.ia331439/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff324493-ohnan%2F010-002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff324493-ohnan%2Fi%2F10000043%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "邑南町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f324493-ohnan/cabinet/pork/010002_01ss.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 4,
-     "wakeari": false,
-     "vs_median": 0.96,
-     "market_yen": 6060.0,
-     "market_pct": 47
     }
    ],
-   "candidates": 148,
-   "ranked": 54,
+   "candidates": 149,
+   "ranked": 55,
    "dropped": {
-    "対象外の商品": 35,
-    "選択式": 50,
+    "対象外の商品": 36,
+    "選択式": 49,
     "量が複数": 7,
     "量なし": 2
    },
@@ -2087,9 +2087,9 @@
     "median_unit_price": 6250,
     "min_unit_price": 2500,
     "max_unit_price": 18000,
-    "towns": 38
+    "towns": 39
    },
-   "popularity": 2397
+   "popularity": 2401
   },
   "chicken": {
    "items": [
@@ -2109,7 +2109,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 3.21,
+     "vs_median": 2.95,
      "change": {
       "price": 18000,
       "qty": 10.5,
@@ -2136,7 +2136,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 2.67,
+     "vs_median": 2.44,
      "market_yen": 6680.0,
      "market_pct": 74
     },
@@ -2156,7 +2156,7 @@
      "review_avg": 4.25,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 2.57,
+     "vs_median": 2.36,
      "market_yen": 20040.0,
      "market_pct": 72
     },
@@ -2176,7 +2176,7 @@
      "review_avg": 4.4,
      "review_count": 10,
      "wakeari": false,
-     "vs_median": 2.36,
+     "vs_median": 2.17,
      "market_yen": 13360.0,
      "market_pct": 66
     },
@@ -2196,7 +2196,7 @@
      "review_avg": 4.6,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 2.29,
+     "vs_median": 2.1,
      "market_yen": 10860.0,
      "market_pct": 64
     },
@@ -2216,7 +2216,7 @@
      "review_avg": 4.67,
      "review_count": 127,
      "wakeari": false,
-     "vs_median": 2.29,
+     "vs_median": 2.1,
      "market_yen": 13360.0,
      "market_pct": 64
     },
@@ -2236,7 +2236,7 @@
      "review_avg": 4.45,
      "review_count": 11,
      "wakeari": false,
-     "vs_median": 2.0,
+     "vs_median": 1.83,
      "market_yen": 6680.0,
      "market_pct": 56
     },
@@ -2256,7 +2256,7 @@
      "review_avg": 4.56,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 1.94,
+     "vs_median": 1.77,
      "market_yen": 16700.0,
      "market_pct": 54
     },
@@ -2276,7 +2276,7 @@
      "review_avg": 4.73,
      "review_count": 22,
      "wakeari": false,
-     "vs_median": 1.64,
+     "vs_median": 1.5,
      "market_yen": 5010.0,
      "market_pct": 46
     },
@@ -2296,7 +2296,7 @@
      "review_avg": 4.56,
      "review_count": 18,
      "wakeari": false,
-     "vs_median": 1.64,
+     "vs_median": 1.5,
      "market_yen": 5010.0,
      "market_pct": 46
     },
@@ -2316,7 +2316,7 @@
      "review_avg": 4.33,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 1.6,
+     "vs_median": 1.47,
      "market_yen": 13360.0,
      "market_pct": 45
     },
@@ -2336,7 +2336,7 @@
      "review_avg": 4.88,
      "review_count": 83,
      "wakeari": false,
-     "vs_median": 1.2,
+     "vs_median": 1.1,
      "market_yen": 5680.0,
      "market_pct": 33
     },
@@ -2356,7 +2356,7 @@
      "review_avg": 5.0,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 1.2,
+     "vs_median": 1.1,
      "market_yen": 5010.0,
      "market_pct": 33
     },
@@ -2376,7 +2376,7 @@
      "review_avg": 4.75,
      "review_count": 67,
      "wakeari": false,
-     "vs_median": 1.09,
+     "vs_median": 1.0,
      "market_yen": 5010.0,
      "market_pct": 30
     },
@@ -2396,7 +2396,7 @@
      "review_avg": 4.73,
      "review_count": 436,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 0.92,
      "market_yen": 5010.0,
      "market_pct": 28
     },
@@ -2416,7 +2416,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.92,
+     "vs_median": 0.85,
      "market_yen": 3340.0,
      "market_pct": 26
     },
@@ -2436,7 +2436,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.9,
+     "vs_median": 0.83,
      "change": {
       "price": 18000,
       "qty": 3.0,
@@ -2463,7 +2463,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.9,
+     "vs_median": 0.83,
      "change": {
       "price": 18000,
       "qty": 3.0,
@@ -2490,7 +2490,7 @@
      "review_avg": 4.73,
      "review_count": 44,
      "wakeari": false,
-     "vs_median": 0.87,
+     "vs_median": 0.8,
      "market_yen": 2670.0,
      "market_pct": 24
     },
@@ -2510,7 +2510,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.8,
+     "vs_median": 0.73,
      "change": {
       "price": 13000,
       "qty": 2.0,
@@ -2537,7 +2537,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.77,
+     "vs_median": 0.71,
      "market_yen": 6680.0,
      "market_pct": 22
     },
@@ -2557,29 +2557,9 @@
      "review_avg": 4.96,
      "review_count": 25,
      "wakeari": false,
-     "vs_median": 0.77,
+     "vs_median": 0.71,
      "market_yen": 3010.0,
      "market_pct": 21
-    },
-    {
-     "code": "f342025-kure:10001797",
-     "name": "職人技 しっとりチキン 1.5kg 冷凍 小分け パック 肉 鶏むね肉 鶏肉 健康 おつまみ おかず サラダ お取り寄せ グルメ 送料無料 大容量 広島県 呉市",
-     "price": 12500,
-     "qty": 1.5,
-     "evidence": "1.5kg",
-     "per10k": 1.2,
-     "unit_price": 8333,
-     "shop": "広島県呉市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00thzho.ia330e62.g00thzho.ia33166f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff342025-kure%2Fku008-011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff342025-kure%2Fi%2F10001797%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "呉市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f342025-kure/cabinet/ku008/imgrc0111477166.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 0.72,
-     "market_yen": 2500.0,
-     "market_pct": 20
     },
     {
      "code": "f342041-mihara:10000848",
@@ -2597,7 +2577,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.71,
+     "vs_median": 0.65,
      "change": {
       "price": 14000,
       "qty": 2.0,
@@ -2624,7 +2604,7 @@
      "review_avg": 4.85,
      "review_count": 117,
      "wakeari": false,
-     "vs_median": 0.6,
+     "vs_median": 0.55,
      "change": {
       "price": 11000,
       "qty": 1.0,
@@ -2651,7 +2631,7 @@
      "review_avg": 4.77,
      "review_count": 70,
      "wakeari": false,
-     "vs_median": 0.6,
+     "vs_median": 0.55,
      "market_yen": 3340.0,
      "market_pct": 17
     },
@@ -2671,7 +2651,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.46,
+     "vs_median": 0.42,
      "market_yen": 1670.0,
      "market_pct": 13
     },
@@ -2691,7 +2671,7 @@
      "review_avg": 4.4,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 0.37,
+     "vs_median": 0.34,
      "market_yen": 1670.0,
      "market_pct": 10
     },
@@ -2711,26 +2691,26 @@
      "review_avg": 4.5,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 0.32,
+     "vs_median": 0.29,
      "market_yen": 1670.0,
      "market_pct": 9
     }
    ],
-   "candidates": 162,
-   "ranked": 29,
+   "candidates": 163,
+   "ranked": 28,
    "dropped": {
     "対象外の商品": 78,
-    "選択式": 48,
+    "選択式": 49,
     "量が複数": 3,
-    "量なし": 3,
+    "量なし": 4,
     "量が範囲外": 1
    },
    "summary": {
-    "median_per10k": 1.667,
+    "median_per10k": 1.818,
     "median_unit_price": 6000,
     "min_unit_price": 1867,
     "max_unit_price": 19000,
-    "towns": 20
+    "towns": 19
    },
    "popularity": 1066
   },
@@ -2752,7 +2732,7 @@
      "review_avg": 4.29,
      "review_count": 110,
      "wakeari": true,
-     "vs_median": 4.5,
+     "vs_median": 4.2,
      "market_yen": 14160.0,
      "market_pct": 71
     },
@@ -2772,7 +2752,7 @@
      "review_avg": 4.82,
      "review_count": 272,
      "wakeari": false,
-     "vs_median": 3.1,
+     "vs_median": 2.89,
      "market_yen": 7550.0,
      "market_pct": 49
     },
@@ -2792,7 +2772,7 @@
      "review_avg": 4.84,
      "review_count": 317,
      "wakeari": true,
-     "vs_median": 2.31,
+     "vs_median": 2.15,
      "market_yen": 4720.0,
      "market_pct": 36
     },
@@ -2812,7 +2792,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.74,
+     "vs_median": 1.63,
      "market_yen": 11800.0,
      "market_pct": 27
     },
@@ -2832,7 +2812,7 @@
      "review_avg": 4.0,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 1.73,
+     "vs_median": 1.62,
      "market_yen": 7080.0,
      "market_pct": 27
     },
@@ -2852,7 +2832,7 @@
      "review_avg": 4.5,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 1.67,
+     "vs_median": 1.56,
      "change": {
       "price": 24000,
       "qty": 1.0,
@@ -2879,7 +2859,7 @@
      "review_avg": 4.38,
      "review_count": 29,
      "wakeari": false,
-     "vs_median": 1.5,
+     "vs_median": 1.4,
      "market_yen": 4720.0,
      "market_pct": 24
     },
@@ -2899,7 +2879,7 @@
      "review_avg": 4.76,
      "review_count": 190,
      "wakeari": false,
-     "vs_median": 1.43,
+     "vs_median": 1.33,
      "market_yen": 4720.0,
      "market_pct": 22
     },
@@ -2919,7 +2899,7 @@
      "review_avg": 4.68,
      "review_count": 87,
      "wakeari": true,
-     "vs_median": 1.43,
+     "vs_median": 1.33,
      "market_yen": 4720.0,
      "market_pct": 22
     },
@@ -2939,7 +2919,7 @@
      "review_avg": 4.93,
      "review_count": 44,
      "wakeari": false,
-     "vs_median": 1.37,
+     "vs_median": 1.27,
      "market_yen": 4720.0,
      "market_pct": 21
     },
@@ -2959,7 +2939,7 @@
      "review_avg": 4.09,
      "review_count": 11,
      "wakeari": true,
-     "vs_median": 1.24,
+     "vs_median": 1.15,
      "market_yen": 4720.0,
      "market_pct": 19
     },
@@ -2979,7 +2959,7 @@
      "review_avg": 4.63,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 1.2,
+     "vs_median": 1.12,
      "change": {
       "price": 26000,
       "qty": 1.0,
@@ -3006,7 +2986,7 @@
      "review_avg": 3.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 1.16,
+     "vs_median": 1.08,
      "market_yen": 4720.0,
      "market_pct": 18
     },
@@ -3026,7 +3006,7 @@
      "review_avg": 4.78,
      "review_count": 49,
      "wakeari": false,
-     "vs_median": 1.07,
+     "vs_median": 1.0,
      "market_yen": 4720.0,
      "market_pct": 17
     },
@@ -3046,7 +3026,7 @@
      "review_avg": 4.79,
      "review_count": 182,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 0.93,
      "market_yen": 4720.0,
      "market_pct": 16
     },
@@ -3066,7 +3046,7 @@
      "review_avg": 5.0,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 0.93,
      "market_yen": 4720.0,
      "market_pct": 16
     },
@@ -3086,7 +3066,7 @@
      "review_avg": 4.8,
      "review_count": 15,
      "wakeari": false,
-     "vs_median": 0.98,
+     "vs_median": 0.92,
      "market_yen": 4720.0,
      "market_pct": 15
     },
@@ -3106,7 +3086,7 @@
      "review_avg": 4.84,
      "review_count": 25,
      "wakeari": false,
-     "vs_median": 0.91,
+     "vs_median": 0.85,
      "market_yen": 4720.0,
      "market_pct": 14
     },
@@ -3126,7 +3106,7 @@
      "review_avg": 4.88,
      "review_count": 469,
      "wakeari": true,
-     "vs_median": 0.88,
+     "vs_median": 0.82,
      "market_yen": 2360.0,
      "market_pct": 14
     },
@@ -3146,7 +3126,7 @@
      "review_avg": 4.87,
      "review_count": 187,
      "wakeari": true,
-     "vs_median": 0.88,
+     "vs_median": 0.82,
      "market_yen": 2360.0,
      "market_pct": 14
     },
@@ -3166,7 +3146,7 @@
      "review_avg": 4.67,
      "review_count": 27,
      "wakeari": true,
-     "vs_median": 0.88,
+     "vs_median": 0.82,
      "market_yen": 2360.0,
      "market_pct": 14
     },
@@ -3186,7 +3166,7 @@
      "review_avg": 4.87,
      "review_count": 69,
      "wakeari": false,
-     "vs_median": 0.83,
+     "vs_median": 0.78,
      "market_yen": 2360.0,
      "market_pct": 13
     },
@@ -3206,7 +3186,7 @@
      "review_avg": 4.76,
      "review_count": 37,
      "wakeari": false,
-     "vs_median": 0.83,
+     "vs_median": 0.78,
      "market_yen": 4720.0,
      "market_pct": 13
     },
@@ -3226,28 +3206,8 @@
      "review_avg": 5.0,
      "review_count": 9,
      "wakeari": true,
-     "vs_median": 0.77,
+     "vs_median": 0.72,
      "market_yen": 4720.0,
-     "market_pct": 12
-    },
-    {
-     "code": "f023078-sotogahama:10000021",
-     "name": "冷凍ほたて貝柱 350g | 帆立 海鮮 海の幸 刺身 さしみ 海鮮丼 焼き 料理 調理 バター 醤油 ごちそう ごはん ご飯 夕食 晩ご飯 お取り寄せ グルメ 人気 おすすめ 青森県 外ヶ浜町",
-     "price": 14000,
-     "qty": 0.35,
-     "evidence": "350g",
-     "per10k": 0.25,
-     "unit_price": 40000,
-     "shop": "青森県外ヶ浜町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tyxyo.ia33068d.g00tyxyo.ia331c38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff023078-sotogahama%2Fag01-r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff023078-sotogahama%2Fi%2F10000021%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "外ヶ浜町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f023078-sotogahama/cabinet/item/1/imgrc0086263656.jpg?_ex=240x240",
-     "review_avg": 4.6,
-     "review_count": 5,
-     "wakeari": false,
-     "vs_median": 0.75,
-     "market_yen": 1650.0,
      "market_pct": 12
     },
     {
@@ -3266,7 +3226,7 @@
      "review_avg": 4.58,
      "review_count": 40,
      "wakeari": false,
-     "vs_median": 0.69,
+     "vs_median": 0.65,
      "market_yen": 1420.0,
      "market_pct": 11
     },
@@ -3286,7 +3246,7 @@
      "review_avg": 4.38,
      "review_count": 47,
      "wakeari": false,
-     "vs_median": 0.66,
+     "vs_median": 0.62,
      "market_yen": 1980.0,
      "market_pct": 10
     },
@@ -3306,7 +3266,7 @@
      "review_avg": 5.0,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 0.38,
+     "vs_median": 0.35,
      "market_yen": 1420.0,
      "market_pct": 6
     },
@@ -3326,13 +3286,13 @@
      "review_avg": 4.71,
      "review_count": 72,
      "wakeari": false,
-     "vs_median": 0.23,
+     "vs_median": 0.21,
      "market_yen": 1420.0,
      "market_pct": 4
     }
    ],
-   "candidates": 108,
-   "ranked": 29,
+   "candidates": 107,
+   "ranked": 28,
    "dropped": {
     "選択式": 51,
     "量が複数": 6,
@@ -3341,13 +3301,13 @@
     "量が範囲外": 2
    },
    "summary": {
-    "median_per10k": 0.333,
+    "median_per10k": 0.357,
     "median_unit_price": 30000,
     "min_unit_price": 6667,
     "max_unit_price": 133333,
-    "towns": 14
+    "towns": 13
    },
-   "popularity": 2320
+   "popularity": 2315
   },
   "shrimp": {
    "items": [
@@ -3975,6 +3935,24 @@
   "crab": {
    "items": [
     {
+     "code": "f016098-erimo:10000643",
+     "name": "高評価 訳あり 北海道産 活 オオズワイガニ 姿 2kg 冷蔵 | 蟹 カニ かに 大ズワイ 大ズワイガニ ズワイガニ ズワイ 味噌 カニ味噌 訳アリ 不揃い 規格外 魚介類 魚介 海鮮 海の幸 海産物 生 姿 国産 送料無料 えりも産 北海道 えりも町",
+     "price": 17500,
+     "qty": 2.0,
+     "evidence": "2kg",
+     "per10k": 1.143,
+     "unit_price": 8750,
+     "shop": "北海道えりも町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tdrso.ia330b25.g00tdrso.ia331bdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff016098-erimo%2Fer004-043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff016098-erimo%2Fi%2F10000643%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "えりも町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f016098-erimo/cabinet/er004/er004-043-01rrv2.jpg?_ex=240x240",
+     "review_avg": 4.58,
+     "review_count": 91,
+     "wakeari": true,
+     "vs_median": 2.86
+    },
+    {
      "code": "f052116-katagami:10000219",
      "name": "【2027年3月以降発送】冷蔵 訳あり ズワイガニ 約 3kg 紅ズワイガニ ベニズワイガニ ずわい ズワイ蟹 ずわいがに ずわい蟹 姿 ボイル 蟹 カニ かに かに爪 カニ爪 国産 蟹 不揃い 潟上市 ランキング【安田水産】",
      "price": 27000,
@@ -4523,49 +4501,24 @@
      "review_count": 3,
      "wakeari": false,
      "vs_median": 0.62
-    },
-    {
-     "code": "f162116-imizu:10000472",
-     "name": "【おすすめ】本ずわいがに約700g×2尾（孫七タグ付き）｜ずわい蟹 ずわいガニ ズワイガニ 本ズワイガニ 蟹 かに カニ 国産 カニしゃぶ カニ刺し 刺身 カニ雑炊 カニ焼き 旬 人気 おすすめ 贅沢 食品 海鮮 魚介類 水産物 【ボイル済】 ※2026年11月～発送",
-     "price": 92400,
-     "qty": 1.4,
-     "evidence": "700g×2",
-     "per10k": 0.152,
-     "unit_price": 66000,
-     "shop": "富山県射水市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjyao.ia3306a0.g00sjyao.ia3310f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff162116-imizu%2F56830456%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff162116-imizu%2Fi%2F10000472%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "射水市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f162116-imizu/cabinet/magoshichi/127762-40024356-01a.jpg?_ex=240x240",
-     "review_avg": 4.67,
-     "review_count": 3,
-     "wakeari": false,
-     "vs_median": 0.38,
-     "change": {
-      "price": 96000,
-      "qty": 1.4,
-      "since": "2026-10-20",
-      "changed": "2026-12-03",
-      "per10k_pct": 4
-     }
     }
    ],
    "candidates": 135,
-   "ranked": 33,
+   "ranked": 34,
    "dropped": {
     "対象外の商品": 16,
-    "選択式": 69,
+    "選択式": 68,
     "量が複数": 5,
     "量なし": 12
    },
    "summary": {
     "median_per10k": 0.4,
     "median_unit_price": 25000,
-    "min_unit_price": 9000,
+    "min_unit_price": 8750,
     "max_unit_price": 105263,
-    "towns": 16
+    "towns": 17
    },
-   "popularity": 2523
+   "popularity": 2614
   },
   "ikura": {
    "items": [
@@ -5433,12 +5386,12 @@
      "market_pct": 17
     }
    ],
-   "candidates": 151,
+   "candidates": 150,
    "ranked": 33,
    "dropped": {
     "選択式": 66,
     "量が複数": 12,
-    "量なし": 18,
+    "量なし": 17,
     "対象外の商品": 22
    },
    "summary": {
@@ -5468,7 +5421,7 @@
      "review_avg": 3.64,
      "review_count": 67,
      "wakeari": true,
-     "vs_median": 3.25,
+     "vs_median": 2.86,
      "market_yen": 12800.0,
      "market_pct": 107
     },
@@ -5488,9 +5441,29 @@
      "review_avg": 4.5,
      "review_count": 14,
      "wakeari": true,
-     "vs_median": 2.17,
+     "vs_median": 1.9,
      "market_yen": 8530.0,
      "market_pct": 71
+    },
+    {
+     "code": "f382141-seiyo:10001264",
+     "name": "＜愛媛県西予市産 大粒みかん 約4kg＞ 果物 くだもの フルーツ 柑橘 みかん 蜜柑 ミカン オレンジ 温州みかん 大粒 サイズ混合 食べて応援 特産品 宇都宮物産 愛媛県 西予市【常温】『2026年10月中旬〜2027年1月下旬頃迄に順次出荷予定』",
+     "price": 5000,
+     "qty": 4.0,
+     "evidence": "4kg",
+     "per10k": 8.0,
+     "unit_price": 1250,
+     "shop": "愛媛県西予市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00te1oo.ia3309ab.g00te1oo.ia3315d8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff382141-seiyo%2F1120_ut%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff382141-seiyo%2Fi%2F10001264%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "西予市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f382141-seiyo/cabinet/ut/1120_ut_01.jpg?_ex=240x240",
+     "review_avg": 0,
+     "review_count": 0,
+     "wakeari": false,
+     "vs_median": 1.83,
+     "market_yen": 3410.0,
+     "market_pct": 68
     },
     {
      "code": "f431001-kumamoto:10000851",
@@ -5508,7 +5481,7 @@
      "review_avg": 3.78,
      "review_count": 213,
      "wakeari": false,
-     "vs_median": 1.95,
+     "vs_median": 1.71,
      "change": {
       "price": 7000,
       "qty": 6.0,
@@ -5518,6 +5491,46 @@
      },
      "market_yen": 5120.0,
      "market_pct": 64
+    },
+    {
+     "code": "f221007-shizuoka:10001539",
+     "name": "【2026年12月下旬より順次発送】至福の青島みかん 約5kg 望月自然農園 静岡県貯蔵ミカン品評会優秀賞 フルーツ 柑橘 オレンジ みかん◆ | 果物類 みかん 柑橘類 フルーツ 静岡県 青島みかん 柑橘 オレンジ 自然農園 貯蔵ミカン 品評会 優秀賞",
+     "price": 9000,
+     "qty": 5.0,
+     "evidence": "5kg",
+     "per10k": 5.556,
+     "unit_price": 1800,
+     "shop": "静岡県静岡市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00thano.ia3307ac.g00thano.ia331ffe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff221007-shizuoka%2F55501700%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff221007-shizuoka%2Fi%2F10001539%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "静岡市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f221007-shizuoka/cabinet/d_202404/55501700_01_web_s.jpg?_ex=240x240",
+     "review_avg": 3.0,
+     "review_count": 1,
+     "wakeari": false,
+     "vs_median": 1.27,
+     "market_yen": 4260.0,
+     "market_pct": 47
+    },
+    {
+     "code": "f442101-kitsuki:10000600",
+     "name": "杵築産 温州みかん5kg（秀品） ／ ミカン 柑橘 温州 5kg 送料無料 大分県 杵築市 10000円＜132-001＞",
+     "price": 10000,
+     "qty": 5.0,
+     "evidence": "5kg",
+     "per10k": 5.0,
+     "unit_price": 2000,
+     "shop": "大分県杵築市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00slhoo.ia3302a5.g00slhoo.ia3319cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff442101-kitsuki%2F06-a0068%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff442101-kitsuki%2Fi%2F10000600%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "杵築市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f442101-kitsuki/cabinet/kitsuki/06_jasenkajyou/132-001_r8_01.jpg?_ex=240x240",
+     "review_avg": 4.73,
+     "review_count": 15,
+     "wakeari": false,
+     "vs_median": 1.14,
+     "market_yen": 4260.0,
+     "market_pct": 43
     },
     {
      "code": "f303615-yuasa:10007061",
@@ -5535,7 +5548,7 @@
      "review_avg": 4.29,
      "review_count": 101,
      "wakeari": true,
-     "vs_median": 1.18,
+     "vs_median": 1.04,
      "market_yen": 4260.0,
      "market_pct": 39
     },
@@ -5555,7 +5568,7 @@
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": true,
-     "vs_median": 1.14,
+     "vs_median": 1.0,
      "market_yen": 5970.0,
      "market_pct": 37
     },
@@ -5575,7 +5588,7 @@
      "review_avg": 4.79,
      "review_count": 189,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 0.88,
      "market_yen": 4260.0,
      "market_pct": 33
     },
@@ -5595,7 +5608,7 @@
      "review_avg": 4.21,
      "review_count": 14,
      "wakeari": false,
-     "vs_median": 0.93,
+     "vs_median": 0.82,
      "market_yen": 4260.0,
      "market_pct": 30
     },
@@ -5615,7 +5628,7 @@
      "review_avg": 4.11,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 0.93,
+     "vs_median": 0.82,
      "market_yen": 4260.0,
      "market_pct": 30
     },
@@ -5635,7 +5648,7 @@
      "review_avg": 4.67,
      "review_count": 3,
      "wakeari": true,
-     "vs_median": 0.93,
+     "vs_median": 0.82,
      "market_yen": 2130.0,
      "market_pct": 30
     },
@@ -5655,7 +5668,7 @@
      "review_avg": 4.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 0.76,
+     "vs_median": 0.67,
      "market_yen": 4260.0,
      "market_pct": 25
     },
@@ -5675,7 +5688,7 @@
      "review_avg": 4.56,
      "review_count": 36,
      "wakeari": false,
-     "vs_median": 0.73,
+     "vs_median": 0.64,
      "market_yen": 3840.0,
      "market_pct": 24
     },
@@ -5695,28 +5708,28 @@
      "review_avg": 3.65,
      "review_count": 34,
      "wakeari": false,
-     "vs_median": 0.46,
+     "vs_median": 0.4,
      "market_yen": 2560.0,
      "market_pct": 15
     }
    ],
-   "candidates": 104,
-   "ranked": 12,
+   "candidates": 105,
+   "ranked": 15,
    "dropped": {
-    "対象外の商品": 39,
-    "選択式": 41,
+    "選択式": 40,
+    "対象外の商品": 38,
     "量が複数": 9,
     "量なし": 2,
     "量が範囲外": 1
    },
    "summary": {
-    "median_per10k": 3.846,
-    "median_unit_price": 2800,
+    "median_per10k": 4.375,
+    "median_unit_price": 2286,
     "min_unit_price": 800,
     "max_unit_price": 5667,
-    "towns": 5
+    "towns": 8
    },
-   "popularity": 683
+   "popularity": 699
   },
   "apple": {
    "items": [
@@ -5968,6 +5981,26 @@
      "market_pct": 27
     },
     {
+     "code": "f202118-nakano:10000821",
+     "name": "〈信州中野まつじるし農園〉やんちゃな訳あり完熟ふじ 約3kg_ りんご 林檎 完熟 ふじ フルーツ 果物 くだもの 人気 おすすめ 送料無料 家庭用 傷 規格外 不揃い 訳あり 産地直送 長野 お取り寄せ 【1521678】",
+     "price": 8000,
+     "qty": 3.0,
+     "evidence": "3kg",
+     "per10k": 3.75,
+     "unit_price": 2667,
+     "shop": "長野県中野市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tzvbo.ia3302a0.g00tzvbo.ia331e3e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff202118-nakano%2F1521678%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff202118-nakano%2Fi%2F10000821%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "中野市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f202118-nakano/cabinet/0789_1521678_01.jpg?_ex=240x240",
+     "review_avg": 4.73,
+     "review_count": 11,
+     "wakeari": true,
+     "vs_median": 1.0,
+     "market_yen": 2130.0,
+     "market_pct": 27
+    },
+    {
      "code": "f052078-yuzawa:10001056",
      "name": "三関産りんご晩生種詰め合わせ 3kg満杯詰め 三関りんご 晩生種 りんご 詰め合わせ ふじ 王林 はるか 秋田県産 湯沢市産 果物 フルーツ 産地直送 甘い ジューシー【奥山農園】[L104002]",
      "price": 8000,
@@ -6115,26 +6148,6 @@
      "market_pct": 18
     },
     {
-     "code": "f023817-itayanagi:10000078",
-     "name": "1月 特A 蜜入りサンふじ 約5kg　糖度13度以上 【青森りんご・マルコウアップル】 果物類 林檎 リンゴ 　お届け：2027年1月中",
-     "price": 20000,
-     "qty": 5.0,
-     "evidence": "5kg",
-     "per10k": 2.5,
-     "unit_price": 4000,
-     "shop": "青森県板柳町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0k1o.ia3301c7.g00u0k1o.ia331259/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff023817-itayanagi%2F55261150%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff023817-itayanagi%2Fi%2F10000078%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "板柳町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f023817-itayanagi/cabinet/d_202012/55261150_01_web_s.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 0.67,
-     "market_yen": 3560.0,
-     "market_pct": 18
-    },
-    {
      "code": "f063029-nakayama:10000402",
      "name": "《令和9年産先行受付》山形県中山町産蜜入りんご高徳・こうとく【秀品】約5kg リンゴ 林檎 山形県産 フルーツ 果物 くだもの F4A-0316",
      "price": 26000,
@@ -6240,9 +6253,9 @@
    "ranked": 24,
    "dropped": {
     "量が複数": 7,
-    "選択式": 48,
+    "選択式": 49,
     "対象外の商品": 10,
-    "量なし": 3
+    "量なし": 2
    },
    "summary": {
     "median_per10k": 3.75,
@@ -6251,7 +6264,7 @@
     "max_unit_price": 8000,
     "towns": 14
    },
-   "popularity": 834
+   "popularity": 845
   },
   "toilet": {
    "items": [
@@ -6271,7 +6284,7 @@
      "review_avg": 4.15,
      "review_count": 34,
      "wakeari": false,
-     "vs_median": 2.39,
+     "vs_median": 2.27,
      "change": {
       "price": 13000,
       "qty": 144.0,
@@ -6296,7 +6309,7 @@
      "review_avg": 4.7,
      "review_count": 205,
      "wakeari": false,
-     "vs_median": 2.17,
+     "vs_median": 2.06,
      "change": {
       "price": 12000,
       "qty": 96.0,
@@ -6321,7 +6334,7 @@
      "review_avg": 4.63,
      "review_count": 76,
      "wakeari": false,
-     "vs_median": 1.84,
+     "vs_median": 1.74,
      "change": {
       "price": 14000,
       "qty": 96.0,
@@ -6346,7 +6359,7 @@
      "review_avg": 4.55,
      "review_count": 84,
      "wakeari": false,
-     "vs_median": 1.79
+     "vs_median": 1.7
     },
     {
      "code": "f222101-fuji:10000928",
@@ -6364,7 +6377,7 @@
      "review_avg": 4.46,
      "review_count": 80,
      "wakeari": false,
-     "vs_median": 1.77,
+     "vs_median": 1.68,
      "change": {
       "price": 14000,
       "qty": 96.0,
@@ -6389,7 +6402,25 @@
      "review_avg": 4.74,
      "review_count": 178,
      "wakeari": false,
-     "vs_median": 1.49
+     "vs_median": 1.42
+    },
+    {
+     "code": "f442011-oita:10001800",
+     "name": "ふんわりやさしい 吸水力3倍シャワートイレ用（12ロール×6パック 計 72ロール）ダブル 1ロール25m トイレットペーパー 国産 破れにくい 肌に優しい 肌につきにくい 2枚重ね シャワートイレ 大容量 消耗品 日用品 防災 備蓄 ウォシュレット R18002",
+     "price": 12000,
+     "qty": 72.0,
+     "evidence": "計72ロール",
+     "per10k": 60.0,
+     "unit_price": 167,
+     "shop": "大分県大分市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tmq0o.ia330d41.g00tmq0o.ia331eb9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff442011-oita%2Fr18002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff442011-oita%2Fi%2F10001800%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "大分市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f442011-oita/cabinet/14/r18002_s.jpg?_ex=240x240",
+     "review_avg": 4.65,
+     "review_count": 17,
+     "wakeari": false,
+     "vs_median": 1.42
     },
     {
      "code": "f401005-kitakyushu:10000350",
@@ -6407,7 +6438,7 @@
      "review_avg": 4.71,
      "review_count": 117,
      "wakeari": false,
-     "vs_median": 1.05
+     "vs_median": 1.0
     },
     {
      "code": "f401005-kitakyushu:10000351",
@@ -6425,7 +6456,7 @@
      "review_avg": 4.66,
      "review_count": 82,
      "wakeari": false,
-     "vs_median": 1.05
+     "vs_median": 1.0
     },
     {
      "code": "f222071-fujinomiya:10000718",
@@ -6443,7 +6474,7 @@
      "review_avg": 4.74,
      "review_count": 72,
      "wakeari": false,
-     "vs_median": 1.0
+     "vs_median": 0.95
     },
     {
      "code": "f212148-kani:10000737",
@@ -6461,7 +6492,7 @@
      "review_avg": 4.67,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 0.97
+     "vs_median": 0.92
     },
     {
      "code": "f052019-akita:10004124",
@@ -6479,7 +6510,7 @@
      "review_avg": 4.95,
      "review_count": 41,
      "wakeari": false,
-     "vs_median": 0.66
+     "vs_median": 0.63
     },
     {
      "code": "f222071-fujinomiya:10000750",
@@ -6497,7 +6528,7 @@
      "review_avg": 4.4,
      "review_count": 15,
      "wakeari": false,
-     "vs_median": 0.53
+     "vs_median": 0.51
     },
     {
      "code": "f112216-soka:10000344",
@@ -6515,7 +6546,7 @@
      "review_avg": 4.9,
      "review_count": 355,
      "wakeari": false,
-     "vs_median": 0.43
+     "vs_median": 0.4
     },
     {
      "code": "f112216-soka:10000345",
@@ -6533,7 +6564,7 @@
      "review_avg": 4.86,
      "review_count": 109,
      "wakeari": false,
-     "vs_median": 0.43
+     "vs_median": 0.4
     },
     {
      "code": "f382132-shikokuchuo:10000247",
@@ -6551,7 +6582,7 @@
      "review_avg": 4.97,
      "review_count": 29,
      "wakeari": false,
-     "vs_median": 0.35,
+     "vs_median": 0.33,
      "change": {
       "price": 10000,
       "qty": 12.0,
@@ -6598,22 +6629,22 @@
     }
    ],
    "candidates": 87,
-   "ranked": 17,
+   "ranked": 18,
    "dropped": {
-    "選択式": 44,
     "量が複数": 12,
+    "選択式": 44,
     "量が範囲外": 9,
     "量なし": 1,
-    "対象外の商品": 4
+    "対象外の商品": 3
    },
    "summary": {
-    "median_per10k": 40.223,
+    "median_per10k": 42.353,
     "median_unit_price": 249,
     "min_unit_price": 104,
     "max_unit_price": 1625,
-    "towns": 12
+    "towns": 13
    },
-   "popularity": 1561
+   "popularity": 1578
   },
   "tissue": {
    "items": [
@@ -7048,24 +7079,6 @@
      "vs_median": 0.68
     },
     {
-     "code": "f432024-yatsushiro:10003732",
-     "name": "令和8年熊本地震復興支援 【スコッティ】 ティシュー フラワーボックス 250組 10箱 ティッシュ 日用品 生活必需品 防災備蓄 ストック 備蓄 新生活 防災 消耗品 生活用品 日用消耗品 箱ティッシュ 送料無料",
-     "price": 7000,
-     "qty": 10.0,
-     "evidence": "10箱",
-     "per10k": 14.286,
-     "unit_price": 700,
-     "shop": "熊本県八代市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3k8o.ia330ac0.g00t3k8o.ia3315a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff432024-yatsushiro%2F186-6424%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff432024-yatsushiro%2Fi%2F10003732%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "八代市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f432024-yatsushiro/cabinet/09711498/09809712/r186-6424_01b.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 5,
-     "wakeari": false,
-     "vs_median": 0.63
-    },
-    {
      "code": "f222071-fujinomiya:10000017",
      "name": "エリエール 贅沢保湿 ローションティシュー 200組×3箱×10パック (30箱)　ティッシュ ボックス ローション 保湿 パルプ100% 日用品 消耗品 送料無料 静岡県 富士宮市",
      "price": 23900,
@@ -7163,22 +7176,22 @@
      "vs_median": 0.34
     }
    ],
-   "candidates": 76,
-   "ranked": 26,
+   "candidates": 74,
+   "ranked": 25,
    "dropped": {
+    "選択式": 24,
     "量が複数": 7,
-    "選択式": 25,
     "対象外の商品": 11,
     "量なし": 7
    },
    "summary": {
     "median_per10k": 22.642,
-    "median_unit_price": 483,
+    "median_unit_price": 442,
     "min_unit_price": 233,
     "max_unit_price": 1300,
     "towns": 11
    },
-   "popularity": 2560
+   "popularity": 2555
   },
   "water": {
    "items": [
@@ -8273,11 +8286,11 @@
      "market_pct": 23
     }
    ],
-   "candidates": 125,
+   "candidates": 124,
    "ranked": 21,
    "dropped": {
     "対象外の商品": 77,
-    "選択式": 18,
+    "選択式": 17,
     "量が範囲外": 6,
     "量なし": 3
    },
@@ -9366,11 +9379,11 @@
      "vs_median": 0.52
     }
    ],
-   "candidates": 90,
+   "candidates": 89,
    "ranked": 20,
    "dropped": {
     "選択式": 40,
-    "量なし": 25,
+    "量なし": 24,
     "量が複数": 2,
     "対象外の商品": 3
    },
@@ -9778,24 +9791,6 @@
      "vs_median": 0.73
     },
     {
-     "code": "f402192-onojo:10000016",
-     "name": "【冷凍配送】やまやのうちのめんたい切子込(150g×5個セット)(大野城市)_ 明太子 めんたいこ 辛子明太子 切子 破れ 国産 博多めんたいこ 福岡 博多 産地直送 ブランド やまや 冷凍 ご飯のお供 つまみ 家庭用 小分け 【配送不可地域：離島】【1026857】",
-     "price": 17000,
-     "qty": 750.0,
-     "evidence": "150g×5",
-     "per10k": 441.176,
-     "unit_price": 23,
-     "shop": "福岡県大野城市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tqjpo.ia330047.g00tqjpo.ia3313f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff402192-onojo%2F1026857%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff402192-onojo%2Fi%2F10000016%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "大野城市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f402192-onojo/cabinet/07776756/1026857_s.jpg?_ex=240x240",
-     "review_avg": 4.67,
-     "review_count": 12,
-     "wakeari": false,
-     "vs_median": 0.71
-    },
-    {
      "code": "f403458-shingu:10000466",
      "name": "【訳あり】無着色辛子明太子切れ子300g【辛子明太子】.ZG334",
      "price": 7000,
@@ -9945,10 +9940,28 @@
      "review_count": 117,
      "wakeari": true,
      "vs_median": 0.5
+    },
+    {
+     "code": "f406104-fukuchi:10001030",
+     "name": "稚加榮 辛子明太子（化粧箱入）445g MA4 | ちかえ 稚加栄 めんたいこ 老舗 料亭 博多 福岡県 福智町 送料無料",
+     "price": 23000,
+     "qty": 445.0,
+     "evidence": "445g",
+     "per10k": 193.478,
+     "unit_price": 52,
+     "shop": "福岡県福智町",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sr1do.ia33029a.g00sr1do.ia331f82/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff406104-fukuchi%2Fh81-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff406104-fukuchi%2Fi%2F10001030%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "福智町",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f406104-fukuchi/cabinet/2022/h81/h81-02_r-main.jpg?_ex=240x240",
+     "review_avg": 5.0,
+     "review_count": 7,
+     "wakeari": false,
+     "vs_median": 0.31
     }
    ],
-   "candidates": 83,
-   "ranked": 32,
+   "candidates": 82,
+   "ranked": 31,
    "dropped": {
     "選択式": 28,
     "対象外の商品": 18,
@@ -9962,7 +9975,7 @@
     "max_unit_price": 63,
     "towns": 18
    },
-   "popularity": 2080
+   "popularity": 2068
   },
   "tuna": {
    "items": [
@@ -10574,8 +10587,8 @@
      "market_pct": 36
     }
    ],
-   "candidates": 152,
-   "ranked": 60,
+   "candidates": 151,
+   "ranked": 59,
    "dropped": {
     "選択式": 62,
     "対象外の商品": 18,
@@ -10585,10 +10598,10 @@
    },
    "summary": {
     "median_per10k": 0.606,
-    "median_unit_price": 17500,
+    "median_unit_price": 16500,
     "min_unit_price": 6250,
     "max_unit_price": 82500,
-    "towns": 24
+    "towns": 23
    },
    "popularity": 3556
   },
@@ -10633,26 +10646,6 @@
      "vs_median": 2.13,
      "market_yen": 11360.0,
      "market_pct": 76
-    },
-    {
-     "code": "f234451-minamichita:10000429",
-     "name": "殻付き 真牡蠣 カキ [ 生食用 カキ 冷凍 カキ ] 1kg セット 海鮮 バーベキュー BBQ 浜焼き 夏 おすすめ 人気 愛知県 南知多町【配送不可地域：離島】",
-     "price": 10000,
-     "qty": 1.0,
-     "evidence": "1kg",
-     "per10k": 1.0,
-     "unit_price": 10000,
-     "shop": "愛知県南知多町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00twb1o.ia330666.g00twb1o.ia3319fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff234451-minamichita%2F1405142%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff234451-minamichita%2Fi%2F10000429%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "南知多町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f234451-minamichita/cabinet/0286_1405142_01.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 1.6,
-     "market_yen": 5680.0,
-     "market_pct": 57
     },
     {
      "code": "f282081-aioi:10000024",
@@ -10876,8 +10869,8 @@
      "market_pct": 19
     }
    ],
-   "candidates": 84,
-   "ranked": 13,
+   "candidates": 83,
+   "ranked": 12,
    "dropped": {
     "対象外の商品": 31,
     "選択式": 19,
@@ -10887,7 +10880,7 @@
    },
    "summary": {
     "median_per10k": 0.625,
-    "median_unit_price": 16000,
+    "median_unit_price": 17059,
     "min_unit_price": 6000,
     "max_unit_price": 30000,
     "towns": 8
@@ -11224,10 +11217,10 @@
      "vs_median": 0.24
     }
    ],
-   "candidates": 89,
+   "candidates": 88,
    "ranked": 17,
    "dropped": {
-    "選択式": 50,
+    "選択式": 49,
     "対象外の商品": 19,
     "量が複数": 1,
     "量なし": 2
@@ -12287,7 +12280,7 @@
      "review_avg": 4.05,
      "review_count": 19,
      "wakeari": false,
-     "vs_median": 1.9,
+     "vs_median": 2.0,
      "market_yen": 13140.0,
      "market_pct": 53
     },
@@ -12307,7 +12300,7 @@
      "review_avg": 4.22,
      "review_count": 82,
      "wakeari": true,
-     "vs_median": 1.58,
+     "vs_median": 1.67,
      "market_yen": 5260.0,
      "market_pct": 44
     },
@@ -12327,7 +12320,7 @@
      "review_avg": 4.36,
      "review_count": 157,
      "wakeari": false,
-     "vs_median": 1.5,
+     "vs_median": 1.58,
      "market_yen": 7890.0,
      "market_pct": 42
     },
@@ -12347,29 +12340,9 @@
      "review_avg": 3.83,
      "review_count": 12,
      "wakeari": false,
-     "vs_median": 1.48,
+     "vs_median": 1.56,
      "market_yen": 13140.0,
      "market_pct": 41
-    },
-    {
-     "code": "f192082-minamiarupusu:10001268",
-     "name": "＜2027年発送先行予約＞南アルプス市産シャインマスカット家庭用　粒1kg ふるさと納税 おすすめ 山梨県 南アルプス市 送料無料 ALPAG012",
-     "price": 7000,
-     "qty": 1.0,
-     "evidence": "1kg",
-     "per10k": 1.429,
-     "unit_price": 7000,
-     "shop": "山梨県南アルプス市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbuao.ia33082a.g00tbuao.ia33119f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff192082-minamiarupusu%2Falpag012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff192082-minamiarupusu%2Fi%2F10001268%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "南アルプス市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f192082-minamiarupusu/cabinet/12529449/alpag012-s-r_su_2027.jpg?_ex=240x240",
-     "review_avg": 4.13,
-     "review_count": 8,
-     "wakeari": false,
-     "vs_median": 1.36,
-     "market_yen": 2630.0,
-     "market_pct": 38
     },
     {
      "code": "f192082-minamiarupusu:10000402",
@@ -12387,7 +12360,7 @@
      "review_avg": 4.63,
      "review_count": 24,
      "wakeari": false,
-     "vs_median": 1.2,
+     "vs_median": 1.26,
      "change": {
       "price": 11000,
       "qty": 1.2,
@@ -12414,7 +12387,7 @@
      "review_avg": 4.54,
      "review_count": 921,
      "wakeari": false,
-     "vs_median": 1.19,
+     "vs_median": 1.25,
      "change": {
       "price": 17000,
       "qty": 1.1,
@@ -12441,7 +12414,7 @@
      "review_avg": 5.0,
      "review_count": 5,
      "wakeari": true,
-     "vs_median": 1.19,
+     "vs_median": 1.25,
      "market_yen": 2630.0,
      "market_pct": 33
     },
@@ -12461,7 +12434,7 @@
      "review_avg": 4.75,
      "review_count": 8,
      "wakeari": true,
-     "vs_median": 1.14,
+     "vs_median": 1.2,
      "market_yen": 3150.0,
      "market_pct": 32
     },
@@ -12481,7 +12454,7 @@
      "review_avg": 4.77,
      "review_count": 96,
      "wakeari": true,
-     "vs_median": 1.1,
+     "vs_median": 1.15,
      "market_yen": 3940.0,
      "market_pct": 30
     },
@@ -12501,7 +12474,7 @@
      "review_avg": 4.46,
      "review_count": 37,
      "wakeari": false,
-     "vs_median": 1.03,
+     "vs_median": 1.08,
      "market_yen": 5260.0,
      "market_pct": 28
     },
@@ -12521,7 +12494,7 @@
      "review_avg": 5.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 1.02,
+     "vs_median": 1.07,
      "market_yen": 3940.0,
      "market_pct": 28
     },
@@ -12541,7 +12514,7 @@
      "review_avg": 4.58,
      "review_count": 24,
      "wakeari": true,
-     "vs_median": 1.0,
+     "vs_median": 1.05,
      "change": {
       "price": 15000,
       "qty": 2.0,
@@ -12568,7 +12541,27 @@
      "review_avg": 4.83,
      "review_count": 12,
      "wakeari": false,
-     "vs_median": 0.95,
+     "vs_median": 1.0,
+     "market_yen": 5260.0,
+     "market_pct": 26
+    },
+    {
+     "code": "f202053-iida:10000785",
+     "name": "【2027先行予約】南信州産 シャインマスカット 秀品 約2kg 2〜6房 ＜2027年9月中旬〜10月中旬発送予定＞| JAみなみ信州 DMセンター飯田市 シャイン ぶどう マスカット フルーツ 果物 ブドウ 葡萄 南信州 送料無料 ふるさと納税 長野県 飯田市 K12",
+     "price": 20000,
+     "qty": 2.0,
+     "evidence": "2kg",
+     "per10k": 1.0,
+     "unit_price": 10000,
+     "shop": "長野県飯田市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0ryo.ia330130.g00u0ryo.ia3313ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff202053-iida%2Fk12%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff202053-iida%2Fi%2F10000785%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "飯田市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f202053-iida/cabinet/item/k/12622154/imgrc0135397851.jpg?_ex=240x240",
+     "review_avg": 0,
+     "review_count": 0,
+     "wakeari": false,
+     "vs_median": 1.0,
      "market_yen": 5260.0,
      "market_pct": 26
     },
@@ -12588,7 +12581,7 @@
      "review_avg": 4.53,
      "review_count": 51,
      "wakeari": false,
-     "vs_median": 0.9,
+     "vs_median": 0.94,
      "change": {
       "price": 55000,
       "qty": 5.0,
@@ -12615,7 +12608,7 @@
      "review_avg": 5.0,
      "review_count": 13,
      "wakeari": false,
-     "vs_median": 0.83,
+     "vs_median": 0.87,
      "market_yen": 5260.0,
      "market_pct": 23
     },
@@ -12635,7 +12628,7 @@
      "review_avg": 4.88,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 0.8,
+     "vs_median": 0.84,
      "market_yen": 5520.0,
      "market_pct": 22
     },
@@ -12655,7 +12648,7 @@
      "review_avg": 4.92,
      "review_count": 12,
      "wakeari": false,
-     "vs_median": 0.79,
+     "vs_median": 0.83,
      "change": {
       "price": 13000,
       "qty": 1.0,
@@ -12682,7 +12675,7 @@
      "review_avg": 4.88,
      "review_count": 147,
      "wakeari": false,
-     "vs_median": 0.63,
+     "vs_median": 0.67,
      "market_yen": 3150.0,
      "market_pct": 18
     },
@@ -12702,7 +12695,7 @@
      "review_avg": 4.15,
      "review_count": 75,
      "wakeari": false,
-     "vs_median": 0.63,
+     "vs_median": 0.67,
      "market_yen": 3680.0,
      "market_pct": 18
     },
@@ -12722,7 +12715,7 @@
      "review_avg": 5.0,
      "review_count": 7,
      "wakeari": false,
-     "vs_median": 0.63,
+     "vs_median": 0.67,
      "market_yen": 2630.0,
      "market_pct": 18
     },
@@ -12742,7 +12735,7 @@
      "review_avg": 4.68,
      "review_count": 25,
      "wakeari": true,
-     "vs_median": 0.6,
+     "vs_median": 0.63,
      "market_yen": 3150.0,
      "market_pct": 17
     },
@@ -12762,7 +12755,7 @@
      "review_avg": 4.69,
      "review_count": 87,
      "wakeari": false,
-     "vs_median": 0.55,
+     "vs_median": 0.58,
      "market_yen": 1970.0,
      "market_pct": 15
     },
@@ -12782,7 +12775,7 @@
      "review_avg": 4.87,
      "review_count": 15,
      "wakeari": false,
-     "vs_median": 0.53,
+     "vs_median": 0.56,
      "market_yen": 1310.0,
      "market_pct": 15
     },
@@ -12802,27 +12795,27 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.38,
+     "vs_median": 0.4,
      "market_yen": 5260.0,
      "market_pct": 11
     }
    ],
-   "candidates": 94,
+   "candidates": 92,
    "ranked": 25,
    "dropped": {
     "選択式": 36,
-    "量なし": 18,
+    "量なし": 19,
     "量が複数": 8,
-    "対象外の商品": 7
+    "対象外の商品": 4
    },
    "summary": {
-    "median_per10k": 1.053,
-    "median_unit_price": 9500,
+    "median_per10k": 1.0,
+    "median_unit_price": 10000,
     "min_unit_price": 5000,
     "max_unit_price": 25000,
-    "towns": 17
+    "towns": 18
    },
-   "popularity": 1847
+   "popularity": 1839
   },
   "strawberry": {
    "items": [
@@ -12842,7 +12835,7 @@
      "review_avg": 4.67,
      "review_count": 63,
      "wakeari": false,
-     "vs_median": 2.09,
+     "vs_median": 2.5,
      "change": {
       "price": 11000,
       "qty": 2.0,
@@ -12869,7 +12862,7 @@
      "review_avg": 3.21,
      "review_count": 14,
      "wakeari": true,
-     "vs_median": 1.83,
+     "vs_median": 2.19,
      "market_yen": 3580.0,
      "market_pct": 33
     },
@@ -12889,36 +12882,9 @@
      "review_avg": 4.75,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 1.77,
+     "vs_median": 2.12,
      "market_yen": 3450.0,
      "market_pct": 31
-    },
-    {
-     "code": "f222143-fujieda:10001842",
-     "name": "【先行予約 2027年4月より順次発送予定】 いちご 2kg 以上 おまかせ 苺 旬 産地 直送 フレッシュ イチゴ 紅ほっぺ きらぴ香 かおりの フルーツ 果物 国産 ジャパン ベリー 旬 フルーツ 果物 くだもの 春 ichigo strawberry itigo 静岡県 藤枝市",
-     "price": 14000,
-     "qty": 2.0,
-     "evidence": "2kg",
-     "per10k": 1.429,
-     "unit_price": 7000,
-     "shop": "静岡県藤枝市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sjjbo.ia330bb1.g00sjjbo.ia33173f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff222143-fujieda%2F58094090%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff222143-fujieda%2Fi%2F10001842%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "藤枝市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f222143-fujieda/cabinet/d_202007/imgrc0096664080.jpg?_ex=240x240",
-     "review_avg": 3.68,
-     "review_count": 28,
-     "wakeari": false,
-     "vs_median": 1.72,
-     "change": {
-      "price": 12000,
-      "qty": 2.0,
-      "since": "2026-10-11",
-      "changed": "2026-11-13",
-      "per10k_pct": -14
-     },
-     "market_yen": 4260.0,
-     "market_pct": 30
     },
     {
      "code": "f092134-nasushiobara:10001019",
@@ -12936,7 +12902,7 @@
      "review_avg": 4.28,
      "review_count": 87,
      "wakeari": false,
-     "vs_median": 1.5,
+     "vs_median": 1.8,
      "change": {
       "price": 13000,
       "qty": 1.0,
@@ -12963,7 +12929,7 @@
      "review_avg": 3.23,
      "review_count": 102,
      "wakeari": true,
-     "vs_median": 1.39,
+     "vs_median": 1.66,
      "market_yen": 3200.0,
      "market_pct": 25
     },
@@ -12983,7 +12949,7 @@
      "review_avg": 4.06,
      "review_count": 31,
      "wakeari": false,
-     "vs_median": 1.3,
+     "vs_median": 1.55,
      "market_yen": 3450.0,
      "market_pct": 23
     },
@@ -13003,29 +12969,9 @@
      "review_avg": 4.71,
      "review_count": 17,
      "wakeari": false,
-     "vs_median": 1.24,
+     "vs_median": 1.48,
      "market_yen": 1540.0,
      "market_pct": 22
-    },
-    {
-     "code": "f372072-higashikagawa:10001165",
-     "name": "いちご さぬきひめ 香川県オリジナル品種 2kg 大粒 高糖度 贈答用 ギフト プレゼント 手土産 お祝い デザート スイーツ 苺 さぬき姫 ストロベリー フルーツ 果物 くだもの 冷蔵 五色青果 香川県 東かがわ市 46312083　お届け：2027年1月下旬～6月上旬",
-     "price": 21000,
-     "qty": 2.0,
-     "evidence": "2kg",
-     "per10k": 0.952,
-     "unit_price": 10500,
-     "shop": "香川県東かがわ市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sm00o.ia330b1a.g00sm00o.ia331055/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff372072-higashikagawa%2F46312083%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff372072-higashikagawa%2Fi%2F10001165%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "東かがわ市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f372072-higashikagawa/cabinet/d_202011/46312083_01_web_s.jpg?_ex=240x240",
-     "review_avg": 4.67,
-     "review_count": 24,
-     "wakeari": false,
-     "vs_median": 1.14,
-     "market_yen": 4260.0,
-     "market_pct": 20
     },
     {
      "code": "f092142-sakura:10000490",
@@ -13043,7 +12989,7 @@
      "review_avg": 4.5,
      "review_count": 80,
      "wakeari": false,
-     "vs_median": 1.03,
+     "vs_median": 1.23,
      "market_yen": 2470.0,
      "market_pct": 18
     },
@@ -13063,7 +13009,7 @@
      "review_avg": 5.0,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 1.03,
+     "vs_median": 1.23,
      "market_yen": 2470.0,
      "market_pct": 18
     },
@@ -13083,7 +13029,7 @@
      "review_avg": 3.75,
      "review_count": 93,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 1.2,
      "market_yen": 2130.0,
      "market_pct": 18
     },
@@ -13103,7 +13049,7 @@
      "review_avg": 4.8,
      "review_count": 15,
      "wakeari": false,
-     "vs_median": 1.0,
+     "vs_median": 1.2,
      "change": {
       "price": 10000,
       "qty": 1.0,
@@ -13130,7 +13076,7 @@
      "review_avg": 4.67,
      "review_count": 127,
      "wakeari": false,
-     "vs_median": 0.84,
+     "vs_median": 1.0,
      "market_yen": 3410.0,
      "market_pct": 15
     },
@@ -13150,7 +13096,7 @@
      "review_avg": 4.81,
      "review_count": 67,
      "wakeari": false,
-     "vs_median": 0.8,
+     "vs_median": 0.96,
      "market_yen": 2560.0,
      "market_pct": 14
     },
@@ -13170,7 +13116,7 @@
      "review_avg": 4.56,
      "review_count": 63,
      "wakeari": false,
-     "vs_median": 0.72,
+     "vs_median": 0.86,
      "market_yen": 2300.0,
      "market_pct": 13
     },
@@ -13190,7 +13136,7 @@
      "review_avg": 4.78,
      "review_count": 9,
      "wakeari": false,
-     "vs_median": 0.67,
+     "vs_median": 0.8,
      "market_yen": 1190.0,
      "market_pct": 12
     },
@@ -13210,7 +13156,7 @@
      "review_avg": 4.53,
      "review_count": 15,
      "wakeari": true,
-     "vs_median": 0.55,
+     "vs_median": 0.65,
      "market_yen": 2130.0,
      "market_pct": 10
     },
@@ -13230,7 +13176,7 @@
      "review_avg": 4.43,
      "review_count": 7,
      "wakeari": false,
-     "vs_median": 0.53,
+     "vs_median": 0.63,
      "market_yen": 1490.0,
      "market_pct": 9
     },
@@ -13250,7 +13196,7 @@
      "review_avg": 4.76,
      "review_count": 17,
      "wakeari": false,
-     "vs_median": 0.43,
+     "vs_median": 0.51,
      "market_yen": 1070.0,
      "market_pct": 8
     },
@@ -13270,7 +13216,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.42,
+     "vs_median": 0.5,
      "change": {
       "price": 22000,
       "qty": 0.8,
@@ -13297,7 +13243,7 @@
      "review_avg": 3.87,
      "review_count": 60,
      "wakeari": false,
-     "vs_median": 0.41,
+     "vs_median": 0.49,
      "change": {
       "price": 13500,
       "qty": 0.44,
@@ -13324,7 +13270,7 @@
      "review_avg": 5.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 0.38,
+     "vs_median": 0.46,
      "market_yen": 1710.0,
      "market_pct": 7
     },
@@ -13344,7 +13290,7 @@
      "review_avg": 2.33,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 0.15,
+     "vs_median": 0.18,
      "market_yen": 1070.0,
      "market_pct": 3
     },
@@ -13364,7 +13310,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.14,
+     "vs_median": 0.17,
      "market_yen": 960.0,
      "market_pct": 2
     },
@@ -13384,27 +13330,27 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.07,
+     "vs_median": 0.09,
      "market_yen": 1070.0,
      "market_pct": 1
     }
    ],
-   "candidates": 106,
-   "ranked": 26,
+   "candidates": 103,
+   "ranked": 24,
    "dropped": {
-    "選択式": 40,
+    "選択式": 38,
     "量なし": 12,
-    "対象外の商品": 25,
+    "対象外の商品": 26,
     "量が複数": 3
    },
    "summary": {
-    "median_per10k": 0.833,
-    "median_unit_price": 14375,
+    "median_per10k": 0.696,
+    "median_unit_price": 15000,
     "min_unit_price": 5750,
     "max_unit_price": 160000,
     "towns": 21
    },
-   "popularity": 933
+   "popularity": 881
   },
   "peach": {
    "items": [
@@ -13785,7 +13731,7 @@
      "review_avg": 4.71,
      "review_count": 7,
      "wakeari": false,
-     "vs_median": 1.15
+     "vs_median": 1.11
     },
     {
      "code": "f012220-mikasa:10000002",
@@ -13803,24 +13749,6 @@
      "review_avg": 3.64,
      "review_count": 45,
      "wakeari": false,
-     "vs_median": 1.04
-    },
-    {
-     "code": "f082341-hokota:10000144",
-     "name": "メロン 先行予約 訳あり 食べ比べ イバラキング レッドメロン 3Lサイズ 各1玉 計2玉 セット 約2.5kg めろん 赤肉 青肉 ギフト プレゼント メロン 国産 フルーツ 果物 メロン 産地直送 ふるさと納税 meron melon 茨城県 鉾田市 メロンファームかたばみ",
-     "price": 10000,
-     "qty": 2.5,
-     "evidence": "2.5kg",
-     "per10k": 2.5,
-     "unit_price": 4000,
-     "shop": "茨城県鉾田市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00trh9o.ia330944.g00trh9o.ia3313f6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082341-hokota%2F42445%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082341-hokota%2Fi%2F10000144%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "鉾田市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082341-hokota/cabinet/14411353/imgrc0092432040.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 1,
-     "wakeari": true,
      "vs_median": 1.0
     },
     {
@@ -13839,7 +13767,7 @@
      "review_avg": 5.0,
      "review_count": 2,
      "wakeari": false,
-     "vs_median": 0.75
+     "vs_median": 0.72
     },
     {
      "code": "f014605-kamifurano:10000211",
@@ -13857,25 +13785,25 @@
      "review_avg": 5.0,
      "review_count": 5,
      "wakeari": false,
-     "vs_median": 0.44
+     "vs_median": 0.43
     }
    ],
    "candidates": 92,
-   "ranked": 5,
+   "ranked": 4,
    "dropped": {
-    "量なし": 27,
-    "選択式": 49,
+    "量なし": 25,
+    "選択式": 52,
     "量が複数": 1,
     "対象外の商品": 10
    },
    "summary": {
-    "median_per10k": 2.5,
-    "median_unit_price": 4000,
+    "median_per10k": 2.6,
+    "median_unit_price": 5312,
     "min_unit_price": 3478,
     "max_unit_price": 9000,
-    "towns": 5
+    "towns": 4
    },
-   "popularity": 60
+   "popularity": 59
   },
   "udon": {
    "items": [
@@ -13895,7 +13823,7 @@
      "review_avg": 4.38,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 2.15
+     "vs_median": 2.08
     },
     {
      "code": "f372056-kanonji:10001224",
@@ -13913,7 +13841,7 @@
      "review_avg": 5.0,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 2.15
+     "vs_median": 2.08
     },
     {
      "code": "f424111-shinkamigoto:10000481",
@@ -13931,7 +13859,7 @@
      "review_avg": 4.96,
      "review_count": 25,
      "wakeari": false,
-     "vs_median": 2.01
+     "vs_median": 1.95
     },
     {
      "code": "f372056-kanonji:10000755",
@@ -13949,7 +13877,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.76
+     "vs_median": 1.7
     },
     {
      "code": "f052159-semboku:10001368",
@@ -13967,7 +13895,7 @@
      "review_avg": 4.42,
      "review_count": 118,
      "wakeari": true,
-     "vs_median": 1.55,
+     "vs_median": 1.5,
      "change": {
       "price": 15500,
       "qty": 4.8,
@@ -13992,7 +13920,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 1.55,
+     "vs_median": 1.5,
      "change": {
       "price": 24000,
       "qty": 7.5,
@@ -14017,7 +13945,7 @@
      "review_avg": 4.88,
      "review_count": 8,
      "wakeari": false,
-     "vs_median": 1.41
+     "vs_median": 1.36
     },
     {
      "code": "f052141-nikaho:10000248",
@@ -14035,7 +13963,7 @@
      "review_avg": 4.61,
      "review_count": 23,
      "wakeari": false,
-     "vs_median": 1.21,
+     "vs_median": 1.18,
      "change": {
       "price": 8500,
       "qty": 2.2,
@@ -14060,7 +13988,7 @@
      "review_avg": 4.74,
      "review_count": 34,
      "wakeari": false,
-     "vs_median": 1.16
+     "vs_median": 1.12
     },
     {
      "code": "f374067-manno:10000085",
@@ -14078,7 +14006,7 @@
      "review_avg": 4.64,
      "review_count": 11,
      "wakeari": false,
-     "vs_median": 1.03
+     "vs_median": 1.0
     },
     {
      "code": "f052159-semboku:10001420",
@@ -14096,7 +14024,7 @@
      "review_avg": 4.81,
      "review_count": 16,
      "wakeari": false,
-     "vs_median": 1.0
+     "vs_median": 0.97
     },
     {
      "code": "f424111-shinkamigoto:10000618",
@@ -14114,7 +14042,7 @@
      "review_avg": 4.87,
      "review_count": 39,
      "wakeari": true,
-     "vs_median": 0.97
+     "vs_median": 0.94
     },
     {
      "code": "f424111-shinkamigoto:10000041",
@@ -14132,7 +14060,7 @@
      "review_avg": 5.0,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 0.84
+     "vs_median": 0.82
     },
     {
      "code": "f424111-shinkamigoto:10000484",
@@ -14150,7 +14078,7 @@
      "review_avg": 5.0,
      "review_count": 4,
      "wakeari": false,
-     "vs_median": 0.81,
+     "vs_median": 0.79,
      "change": {
       "price": 18000,
       "qty": 3.0,
@@ -14175,25 +14103,7 @@
      "review_avg": 4.72,
      "review_count": 99,
      "wakeari": false,
-     "vs_median": 0.77
-    },
-    {
-     "code": "f424111-shinkamigoto:10000619",
-     "name": "【訳あり】びっつんみじょか 五島手延うどん 300g×4袋 スープ×6袋 うどん 乾麺 麺 麺類 あご あごだし だし 出汁 スープ 五島 手延うどん 長崎 【ますだ製麺】[RAM039]",
-     "price": 8000,
-     "qty": 1.2,
-     "evidence": "300g×4",
-     "per10k": 1.5,
-     "unit_price": 6667,
-     "shop": "長崎県新上五島町",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00u7nao.ia330772.g00u7nao.ia331785/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff424111-shinkamigoto%2Fram039%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff424111-shinkamigoto%2Fi%2F10000619%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "新上五島町",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f424111-shinkamigoto/cabinet/item/ram/ram039.jpg?_ex=240x240",
-     "review_avg": 4.82,
-     "review_count": 17,
-     "wakeari": true,
-     "vs_median": 0.77
+     "vs_median": 0.75
     },
     {
      "code": "f424111-shinkamigoto:10000375",
@@ -14211,7 +14121,7 @@
      "review_avg": 4.76,
      "review_count": 49,
      "wakeari": false,
-     "vs_median": 0.7
+     "vs_median": 0.68
     },
     {
      "code": "f052078-yuzawa:10000050",
@@ -14229,7 +14139,7 @@
      "review_avg": 4.86,
      "review_count": 14,
      "wakeari": false,
-     "vs_median": 0.62
+     "vs_median": 0.6
     },
     {
      "code": "f162051-himi:10000026",
@@ -14247,7 +14157,7 @@
      "review_avg": 5.0,
      "review_count": 3,
      "wakeari": false,
-     "vs_median": 0.6
+     "vs_median": 0.58
     },
     {
      "code": "f052078-yuzawa:10000618",
@@ -14265,7 +14175,7 @@
      "review_avg": 0,
      "review_count": 0,
      "wakeari": false,
-     "vs_median": 0.56
+     "vs_median": 0.55
     },
     {
      "code": "f373877-ayagawa:10000017",
@@ -14283,7 +14193,7 @@
      "review_avg": 4.83,
      "review_count": 6,
      "wakeari": false,
-     "vs_median": 0.54,
+     "vs_median": 0.53,
      "change": {
       "price": 16000,
       "qty": 2.0,
@@ -14293,8 +14203,8 @@
      }
     }
    ],
-   "candidates": 97,
-   "ranked": 21,
+   "candidates": 96,
+   "ranked": 20,
    "dropped": {
     "量なし": 30,
     "選択式": 16,
@@ -14303,13 +14213,13 @@
     "量が範囲外": 1
    },
    "summary": {
-    "median_per10k": 1.939,
+    "median_per10k": 2.0,
     "median_unit_price": 5156,
     "min_unit_price": 2400,
     "max_unit_price": 9500,
     "towns": 8
    },
-   "popularity": 484
+   "popularity": 467
   },
   "soba": {
    "items": [
@@ -14788,24 +14698,6 @@
      "vs_median": 3.14
     },
     {
-     "code": "f412031-tosu:10002051",
-     "name": "炭酸 CRYSTAL SPARK クリスタルスパーク 炭酸水 無糖 レモン 500ml×24本 飲料 ※配送不可：沖縄、離島",
-     "price": 5500,
-     "qty": 12.0,
-     "evidence": "500ml×24",
-     "per10k": 21.818,
-     "unit_price": 458,
-     "shop": "佐賀県鳥栖市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxazo.ia3309ef.g00sxazo.ia3316db/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff412031-tosu%2F53530533%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff412031-tosu%2Fi%2F10002051%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "鳥栖市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f412031-tosu/cabinet/d_202409/53530533_01_web_s.jpg?_ex=240x240",
-     "review_avg": 0,
-     "review_count": 0,
-     "wakeari": false,
-     "vs_median": 2.0
-    },
-    {
      "code": "f444626-kusu:10000368",
      "name": "強炭酸シリカ水 MyMadonnA (マイマドンナ) 500ml × 24 or 40本 1ケース 強炭酸水 国産 シリカ炭酸水 シリカ水炭酸 シリカ水500 炭酸水飲料 お水の通販 ペットボトル500水 炭酸水500ミリ 炭酸水500ml ケース お水500 強炭酸水500 水 ラベルなし ラベルレス",
      "price": 8000,
@@ -14989,8 +14881,8 @@
      "vs_median": 0.55
     }
    ],
-   "candidates": 96,
-   "ranked": 11,
+   "candidates": 95,
+   "ranked": 10,
    "dropped": {
     "量が範囲外": 8,
     "対象外の商品": 57,
@@ -15002,7 +14894,7 @@
     "median_unit_price": 917,
     "min_unit_price": 292,
     "max_unit_price": 1667,
-    "towns": 8
+    "towns": 7
    },
    "popularity": 52
   },
@@ -15086,6 +14978,24 @@
      "review_count": 0,
      "wakeari": false,
      "vs_median": 1.43
+    },
+    {
+     "code": "f262072-joyo:10000248",
+     "name": "サントリーやさしい麦茶600ml×24本 ペットボトル カフェインゼロ 子どもとのお出かけに安心_ 麦茶 むぎ茶 お茶 飲料 ペットボトル ノンカフェイン カフェインゼロ グリーンダカラ 人気 【配送不可地域：離島・沖縄県】【1289007】",
+     "price": 8500,
+     "qty": 14.4,
+     "evidence": "600ml×24",
+     "per10k": 16.941,
+     "unit_price": 590,
+     "shop": "京都府城陽市",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/g00tr6qo.ia330981.g00tr6qo.ia3311ef/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff262072-joyo%2F1289007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff262072-joyo%2Fi%2F10000248%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
+     "portal": "楽天ふるさと納税",
+     "town": "城陽市",
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f262072-joyo/cabinet/0249_1289007_01.jpg?_ex=240x240",
+     "review_avg": 4.67,
+     "review_count": 12,
+     "wakeari": false,
+     "vs_median": 1.41
     },
     {
      "code": "f222267-makinohara:10001301",
@@ -15186,8 +15096,8 @@
      "portal": "楽天ふるさと納税",
      "town": "山梨市",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f192058-yamanashi/cabinet/12216663/0175_1478180_01.jpg?_ex=240x240",
-     "review_avg": 4.71,
-     "review_count": 7,
+     "review_avg": 4.75,
+     "review_count": 8,
      "wakeari": false,
      "vs_median": 1.25
     },
@@ -15348,24 +15258,6 @@
      "portal": "楽天ふるさと納税",
      "town": "花巻市",
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f032051-hanamaki/cabinet/cora/09052035/imgrc0087917891.jpg?_ex=240x240",
-     "review_avg": 5.0,
-     "review_count": 1,
-     "wakeari": false,
-     "vs_median": 1.0
-    },
-    {
-     "code": "f431001-kumamoto:10001332",
-     "name": "お茶 熊本のお茶 計12L（500ml×24本） 緑茶 茶 500ml ペットボトル 飲料 国産 熊本県 熊本市 常温保存 常温 送料無料",
-     "price": 10000,
-     "qty": 12.0,
-     "evidence": "計12L",
-     "per10k": 12.0,
-     "unit_price": 833,
-     "shop": "熊本県熊本市",
-     "url": "https://hb.afl.rakuten.co.jp/hgc/g00twhjo.ia3301fe.g00twhjo.ia331bf8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff431001-kumamoto%2F136-1588%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff431001-kumamoto%2Fi%2F10001332%2F&rafcid=wsc_i_is_c97936bc-f041-4b0e-92cf-fe80e86499f7",
-     "portal": "楽天ふるさと納税",
-     "town": "熊本市",
-     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f431001-kumamoto/cabinet/08720921/136-1588_00.jpg?_ex=240x240",
      "review_avg": 5.0,
      "review_count": 1,
      "wakeari": false,
@@ -15594,8 +15486,8 @@
    "candidates": 89,
    "ranked": 35,
    "dropped": {
-    "量が範囲外": 21,
     "選択式": 16,
+    "量が範囲外": 21,
     "量なし": 4,
     "対象外の商品": 11,
     "量が複数": 2
@@ -15607,7 +15499,7 @@
     "max_unit_price": 6190,
     "towns": 20
    },
-   "popularity": 184
+   "popularity": 196
   },
   "sake": {
    "items": [
@@ -16737,13 +16629,13 @@
      }
     }
    ],
-   "candidates": 76,
+   "candidates": 74,
    "ranked": 24,
    "dropped": {
-    "選択式": 18,
-    "対象外の商品": 20,
-    "量なし": 12,
-    "量が複数": 2
+    "選択式": 17,
+    "対象外の商品": 22,
+    "量なし": 10,
+    "量が複数": 1
    },
    "summary": {
     "median_per10k": 1.897,
@@ -17237,5 +17129,5 @@
    }
   }
  },
- "fetched_at": "2026-12-31T04:17+09:00"
+ "fetched_at": "2026-12-31T08:44+09:00"
 }
