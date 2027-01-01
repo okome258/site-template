@@ -366,7 +366,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,okomeabe:10000024,hakumai,12480,30.0,True,1,3431,4.63,True,阿部ベイコク
 2027-01-02,komean-sugasawa:10000013,genmai,8399,20.0,True,1,201,4.75,True,こめ庵
 2027-01-02,okomeabe:10000023,hakumai,8480,20.0,True,1,2583,4.68,True,阿部ベイコク
-2027-01-02,okadabeikoku:10000031,hakumai,4280,10.0,True,1,24,4.83,True,岡田米穀店 楽天市場店
 2027-01-02,anzai-rice:10000527,genmai,4280,10.0,True,1,436,4.68,True,まんま屋
 2027-01-02,komeminori:10000016,mochi,12900,30.0,True,1,0,0,True,米のみのり屋
 2027-01-02,okomeabe:10000360,musen,12980,30.0,True,1,71,4.75,True,阿部ベイコク
@@ -385,7 +384,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,ricey-miyagi:10000159,hakumai,4590,10.0,True,1,35,4.66,True,株式会社ライシー宮城
 2027-01-02,fujisports-r:10059494,genmai,13800,30.0,True,1,99,4.82,True,富士スポーツ楽天市場店
 2027-01-02,hseason:10000783,musen,2330,5.0,True,1,75,4.73,True,ハーベストシーズン
-2027-01-02,rs-takeo:10000120,hakumai,4680,10.0,True,1,253,4.45,True,有限会社 佐藤米穀商店楽天市場店
+2027-01-02,rs-takeo:10000120,hakumai,4680,10.0,True,1,254,4.45,True,有限会社 佐藤米穀商店楽天市場店
 2027-01-02,okomeabe:10000291,musen,4680,10.0,True,1,1881,4.61,True,阿部ベイコク
 2027-01-02,tenma-farm:10000002,hakumai,4710,10.0,True,1,569,4.8,True,天間ファーム 楽天市場店
 2027-01-02,komean-sugasawa:10000181,musen,11799,25.0,True,1,20,4.5,True,こめ庵
@@ -409,6 +408,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,rice-life-eto:10000004,genmai,4980,10.0,False,1,56,4.61,True,お米の専門店 【rice-lifeえとう】
 2027-01-02,rice-life-eto:10000025,genmai,4980,10.0,False,1,24,4.58,True,お米の専門店 【rice-lifeえとう】
 2027-01-02,marukichi-kayano:10000021,genmai,14980,30.0,True,1,2982,4.66,True,丸吉 茅野商店 北海道
+2027-01-02,auc-inouebeikoku:10000013,hakumai,4990,10.0,False,1,101,4.64,True,井上米穀
 2027-01-02,okomeabe:10000035,genmai,9980,20.0,True,1,472,4.59,True,阿部ベイコク
 2027-01-02,fuchigami:10000172,mochi,14980,30.0,True,1,165,4.61,True,こめたつ
 2027-01-02,hseason:10000180,musen,4999,10.0,False,1,3564,4.64,True,ハーベストシーズン
@@ -475,7 +475,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,kururinokome:10000543,genmai,5498,10.0,True,1,1207,4.51,True,くるりのお米屋
 2027-01-02,kururinokome:10000507,genmai,5499,10.0,True,1,646,4.46,True,くるりのお米屋
 2027-01-02,ricey-miyagi:10000053,hakumai,5500,10.0,True,1,598,4.72,True,株式会社ライシー宮城
-2027-01-02,okadabeikoku:10000001,hakumai,2780,5.0,True,1,16,4.56,True,岡田米穀店 楽天市場店
 2027-01-02,kimsho:10000920,genmai,5580,10.0,True,1,893,4.49,True,近江の国から木村商店
 2027-01-02,kimsho:10000144,genmai,5580,10.0,True,1,863,4.55,True,近江の国から木村商店
 2027-01-02,fuchigami:10000109,mochi,5580,10.0,True,1,149,4.73,True,こめたつ
@@ -528,6 +527,7 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,marukichi-kayano:10000110,genmai,6180,10.0,True,1,970,4.72,True,丸吉 茅野商店 北海道
 2027-01-02,hseason:10000349,musen,6280,10.0,False,1,6940,4.6,True,ハーベストシーズン
 2027-01-02,hseason:10000190,musen,6280,10.0,False,1,4699,4.6,True,ハーベストシーズン
+2027-01-02,marukichi-kayano:10000006,hakumai,6280,10.0,True,1,981,4.74,True,丸吉 茅野商店 北海道
 2027-01-02,rice-akita:10000018,genmai,6280,10.0,False,1,522,4.68,True,ライス秋田
 2027-01-02,yokogoshi:10001024,hakumai,6300,10.0,False,1,1576,4.6,True,越後雪国地酒連峰(新潟店)
 2027-01-02,yamamotoyasuo-saketen:10000040,mochi,3150,5.0,False,1,19,4.53,True,山本靖雄酒店 楽天市場店
@@ -542,7 +542,6 @@ date,code,kind,price,qty_kg,postage_included,point_rate,review_count,review_avg,
 2027-01-02,mizuhonokuni:10002441,hakumai,6480,10.0,False,1,1660,4.66,True,純米処 瑞穂の国
 2027-01-02,adachi-umai:10000188,hakumai,6499,10.0,True,1,20775,4.66,True,あだちねっと 美米屋
 2027-01-02,tendofoods:10000012,hakumai,3280,5.0,False,1,222,4.59,True,てんどうフーズうまいもの通販
-2027-01-02,adachi-umai:10057644,mochi,9189,14.0,True,1,3,5.0,True,あだちねっと 美米屋
 2027-01-02,eekome:10000072,genmai,6580,10.0,True,1,5296,4.8,True,京の米職人
 2027-01-02,marukichi-kayano:10000131,genmai,6580,10.0,True,1,1096,4.71,True,丸吉 茅野商店 北海道
 2027-01-02,myoko-koide:10000060,genmai,6600,10.0,True,1,838,4.7,True,こしひかりの郷 小出農場
